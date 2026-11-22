@@ -56,7 +56,7 @@ We use two names for queue designs throughout. The \emph{open-only queue} of a q
 The cap is applied when the queue is built, before any scoring: candidates are ordered by how recently they were created and only the 200 most recent are kept, with ties broken arbitrarily, and every strategy then ranks the same candidate list. Uncapped live queues hold a median of 40 PRs (90th percentile 314, maximum 1{,}900), so the cap binds only in the tail. It still removes \capAll{} pairs whose duplicate was still open but past the cut (\capCross{} cross-author); a deployed tool would miss these, so we also report Recall@1 with them counted as misses. To measure false alarms we add \nNeg{} \emph{no-duplicate queries}: merged PRs from the same repositories with no duplicate-like comment. These are \emph{silver negatives}: ``no known duplicate comment'' is not a human-verified clean negative, so we report false-alarm rates on them as silver-negative benchmark rates. Link signals use only the query's own title and description, because the older PR's text in the dataset may have been edited after the duplicate was found.
 
 \begin{table}[t]\centering\caption{Query counts at each stage. The 7-day and open-only queues differ in which candidates they hold (Section~3.3); the 311-pair subset feeds the cost and replay analyses (RQ1), and the Haiku judge scored a random sample of the no-duplicate queries (RQ4).}\label{tab:flow}
-\small\begin{tabular}{@{}lcc@{}}\toprule
+\footnotesize\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lcc@{}}\toprule
 Stage & Cross-author pairs & No-duplicate queries\\\midrule
 Duplicate in the 7-day queue & \nCrossGseven & --\\
 Duplicate in the open-only queue & \nCross & --\\
@@ -64,7 +64,7 @@ Measurable detection delay (cost, replay) & \dupN & --\\
 Collected (merged PRs, no duplicate comment) & -- & \nNeg\\
 Non-empty open-only queue & -- & \haikuNegTotal\\
 Scored by the Haiku judge (random, seed 7) & -- & \haikuNegN\\\bottomrule
-\end{tabular}\end{table}
+\end{tabular}}\end{table}
 
 In RQ3 we compare with the 7-day queue ($n=\nPairsGseven$ pairs, \nCrossGseven{} cross-author).
 
