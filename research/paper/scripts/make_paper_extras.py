@@ -162,5 +162,20 @@ if HC and os.path.exists(os.path.join(SUBD, "false_alarms.csv")):
         if m != JINX:
             q = PS[(PS.reference == JINX) & (PS.method == m)].iloc[0]
             nm("dFARsub" + tag, f"{100 * q.dFAR:+.1f}"); nm("dFARsub" + tag + "Lo", f"{100 * q['dFAR lo']:+.1f}"); nm("dFARsub" + tag + "Hi", f"{100 * q['dFAR hi']:+.1f}")
+# denominators and extra baselines named in the text
+FA = pd.read_csv(os.path.join(RES, "false_alarms.csv")).set_index("method")
+LEX, LINKS = "Jinx lexical, LR", "Links only (same issue / #ref)"
+_nneg = round(FA.loc[LEX, "FAR"] * HC["n_neg_total"]) if HC else None
+assert HC is None or abs(_nneg / HC["n_neg_total"] - FA.loc[LEX, "FAR"]) < 1e-9  # rates are over the non-empty-queue negatives
+nm("ROnelinksClassD", f"{float(S[(S.group == 'cross-author, class D. no shared files (intent-level)') & (S.method == LINKS)]['R@1'].iloc[0]):.2f}")
+nm("ROnejinxlexClassD", f"{float(S[(S.group == 'cross-author, class D. no shared files (intent-level)') & (S.method == LEX)]['R@1'].iloc[0]):.2f}")
+for tag, m in [("simili", "Simili-bot (bot, re-impl)"), ("prsense", "PRSense (bot, re-impl)")]:
+    nm("ROne" + tag, r1(CA, m)); nm("FARx" + tag, f"{100 * FA.loc[m, 'FAR']:.1f}")
+nm("dFARcgLex", f"{100 * (FA.loc[CG, 'FAR'] - FA.loc[LEX, 'FAR']):+.1f}")
+P = pd.read_csv(os.path.join(RES, "paired_cross_author.csv"))
+_eq = P[(P.reference == JINX) & P.method.isin([INTR, CG, LINKS, "TF-IDF raw text (Li et al. 2017)"])]
+nm("eqMargin", f"{100 * max(_eq['dR@1 lo'].abs().max(), _eq['dR@1 hi'].abs().max()):.1f}")
+if HC:
+    nm("costHaikuPerCall", f"{100 * HC['new_usd'] / HC['new_pairs']:.2f}"); nm("haikuNewPairs", f"{HC['new_pairs']:,}".replace(",", "{,}"))
 pathlib.Path(OUT, "numbers_extra.tex").write_text("\n".join(mac) + "\n")
 print(len(mac), "macros")
