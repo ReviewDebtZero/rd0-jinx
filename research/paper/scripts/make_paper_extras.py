@@ -177,5 +177,34 @@ _eq = P[(P.reference == JINX) & P.method.isin([INTR, CG, LINKS, "TF-IDF raw text
 nm("eqMargin", f"{100 * max(_eq['dR@1 lo'].abs().max(), _eq['dR@1 hi'].abs().max()):.1f}")
 if HC:
     nm("costHaikuPerCall", f"{100 * HC['new_usd'] / HC['new_pairs']:.2f}"); nm("haikuNewPairs", f"{HC['new_pairs']:,}".replace(",", "{,}"))
+# tool paper: default (lexical) mode against INTRUDE + time, operating points, boilerplate stripping
+_q = P[(P.reference == INTR) & (P.method == LEX)].iloc[0]
+nm("dROnelexIntrude", f"{100 * _q['dR@1']:+.1f}"); nm("dROnelexIntrudeLo", f"{100 * _q['dR@1 lo']:+.1f}"); nm("dROnelexIntrudeHi", f"{100 * _q['dR@1 hi']:+.1f}")
+OC = pd.read_csv(os.path.join(RES, "operating_curve.csv")); _oc = OC.columns[2]
+for tag, m in [("lex", LEX), ("links", LINKS)]:
+    for t, tt in [(0.01, "One"), (0.05, "Five")]:
+        nm("OC" + tt + tag, f"{100 * float(OC[(OC.method == m) & (OC['FAR target'] == t)][_oc].iloc[0]):.0f}")
+for tag, m in [("Raw", "TF-IDF raw text (Li et al. 2017)"), ("Strip", "TF-IDF template-stripped")]:
+    nm("ROnetfidf" + tag + "X", r1(CA, m)); nm("FARtfidf" + tag, f"{100 * FA.loc[m, 'FAR']:.1f}")
+# tool paper: dry-run of the Action's code path on two busy repositories (experiments/prospective)
+PROS = os.path.join(EXP, "prospective")
+for tag, fn in [("Old", "action_runtime_v010.json"), ("New", "action_runtime_main.json")]:
+    if os.path.exists(os.path.join(PROS, fn)):
+        for k, row in zip("AB", json.loads(pathlib.Path(PROS, fn).read_text())):
+            nm(f"rt{tag}Calls{k}", row["api_get_calls"]); nm(f"rt{tag}Sec{k}", f"{row['seconds']:.0f}")
+# tool paper: frozen shipped weights on post-cutoff GitHub PRs (experiments/prospective/summary.json)
+if os.path.exists(os.path.join(PROS, "summary.json")):
+    PS2 = json.loads(pathlib.Path(PROS, "summary.json").read_text())
+    for k in ["n_cross", "n_cross_capped", "n_repos_pos", "n_neg", "n_repos_neg", "n_fa", "n_warnings", "reasons_listed", "reasons_raising_score",
+              "warnings_top_feature_listed", "warnings_surviving_without_listed", "median_queue_pos", "median_queue_neg", "n_pairs_found", "n_cross_noqueue", "n_other_dup", "n_neg_sampled"]:
+        if k in PS2: nm("pc" + k.replace("_", "").replace("ncross", "Cross").replace("nneg", "Neg"), PS2[k])
+    for k, tag in [("R1", "ROne"), ("link_R1", "LinkROne"), ("R1_any", "ROneany")]:
+        nm("pc" + tag, f"{PS2[k]:.2f}"); nm("pc" + tag + "Lo", f"{PS2[k + '_ci'][0]:.2f}"); nm("pc" + tag + "Hi", f"{PS2[k + '_ci'][1]:.2f}")
+    nm("pcRFive", f"{PS2['R5']:.2f}")
+    for k in ["flagged", "FAR"]:
+        nm("pc" + k, f"{100 * PS2[k]:.0f}" if k == "flagged" else f"{100 * PS2[k]:.1f}")
+        nm("pc" + k + "Lo", f"{100 * PS2[k + '_ci'][0]:.0f}" if k == "flagged" else f"{100 * PS2[k + '_ci'][0]:.1f}")
+        nm("pc" + k + "Hi", f"{100 * PS2[k + '_ci'][1]:.0f}" if k == "flagged" else f"{100 * PS2[k + '_ci'][1]:.1f}")
+    nm("pclinkwarn", f"{100 * PS2['link_warn_rate_neg']:.1f}")
 pathlib.Path(OUT, "numbers_extra.tex").write_text("\n".join(mac) + "\n")
 print(len(mac), "macros")
