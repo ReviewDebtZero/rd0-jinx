@@ -1,0 +1,45 @@
+{
+ "n_neg_sampled": 250,
+ "n_cross_noqueue": 10,
+ "n_cross": 55,
+ "n_cross_capped": 0,
+ "n_repos_pos": 45,
+ "n_neg": 186,
+ "n_repos_neg": 32,
+ "R1": 0.6181818181818182,
+ "R1_ci": [
+  0.47540983606557374,
+  0.7755102040816326
+ ],
+ "flagged": 0.2545454545454545,
+ "flagged_ci": [
+  0.1320754716981132,
+  0.39215686274509803
+ ],
+ "R1_any": 0.8909090909090909,
+ "R1_any_ci": [
+  0.7884615384615384,
+  0.9803921568627451
+ ],
+ "n_other_dup": 15,
+ "R5": 0.9636363636363636,
+ "link_R1": 0.6363636363636364,
+ "link_R1_ci": [
+  0.5081967213114754,
+  0.7843137254901961
+ ],
+ "FAR": 0.043010752688172046,
+ "FAR_ci": [
+  0.015873015873015872,
+  0.07462686567164178
+ ],
+ "n_fa": 8,
+ "link_warn_rate_neg": 0.26881720430107525,
+ "median_queue_pos": 5,
+ "median_queue_neg": 11,
+ "n_warnings": 25,
+ "reasons_listed": 127,
+ "reasons_raising_score": 103,
+ "warnings_top_feature_listed": 25,
+ "warnings_surviving_without_listed": 0
+}
