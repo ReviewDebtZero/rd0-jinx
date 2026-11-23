@@ -206,5 +206,13 @@ if os.path.exists(os.path.join(PROS, "summary.json")):
         nm("pc" + k + "Lo", f"{100 * PS2[k + '_ci'][0]:.0f}" if k == "flagged" else f"{100 * PS2[k + '_ci'][0]:.1f}")
         nm("pc" + k + "Hi", f"{100 * PS2[k + '_ci'][1]:.0f}" if k == "flagged" else f"{100 * PS2[k + '_ci'][1]:.1f}")
     nm("pclinkwarn", f"{100 * PS2['link_warn_rate_neg']:.1f}")
+    nm("pcRandROne", f"{PS2['random_R1']:.2f}"); nm("pcRandRFive", f"{PS2['random_R5']:.2f}"); nm("pcLinkROneany", f"{PS2['link_R1_any']:.2f}")
+    if os.path.exists(os.path.join(PROS, "baselines_matched.json")):
+        BM = json.loads(pathlib.Path(PROS, "baselines_matched.json").read_text())
+        for m in ["jinx", "link", "cg"]:
+            nm("pcMatchFAR" + m, f"{100 * BM[m + '_FAR_matched']:.1f}"); nm("pcMatchROne" + m, f"{BM[m + '_R1']:.2f}")
+for tag, m in [("lex", LEX), ("links", LINKS)]:
+    nm("ROneself" + tag, r1("self-replacement", m))
+nm("nSelfPairs", int(S[(S.group == "self-replacement") & (S.method == LEX)].n.iloc[0]))
 pathlib.Path(OUT, "numbers_extra.tex").write_text("\n".join(mac) + "\n")
 print(len(mac), "macros")

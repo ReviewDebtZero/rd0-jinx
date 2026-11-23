@@ -49,3 +49,11 @@ def test_pages_stops_after_short_page():
     calls.clear()
     gh.call = lambda m, p, b=None: calls.append(p) or [{"n": 1}]
     assert len(gh.pages("/pulls/2/files", 300)) == 1 and len(calls) == 1
+
+
+def test_render_escapes_pr_controlled_text():
+    from rd0_jinx.scorer import Match
+
+    m = Match(7, 0.9, ["shares 1 of 1 changed files ([x](http://evil) @org/team `a`\nb)"])
+    body = action.render(None, [m], 0.5)
+    assert "[x](http" not in body and "@org" not in body and "\\`a\\`" in body and "\n- #7" in body

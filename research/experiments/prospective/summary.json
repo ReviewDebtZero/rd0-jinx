@@ -41,5 +41,8 @@
  "reasons_listed": 127,
  "reasons_raising_score": 103,
  "warnings_top_feature_listed": 25,
- "warnings_surviving_without_listed": 0
+ "warnings_surviving_without_listed": 0,
+ "random_R1": 0.27943568483312575,
+ "random_R5": 0.6911178181050228,
+ "link_R1_any": 0.9090909090909091
 }
