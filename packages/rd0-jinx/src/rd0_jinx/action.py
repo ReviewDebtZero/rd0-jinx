@@ -52,11 +52,19 @@ def pr_from_api(gh: GitHub, d: dict) -> PR:
     return PR.from_dict({**d, "diff": diff, "files": [f["filename"] for f in files]})
 
 
+_MD = str.maketrans({c: "\\" + c for c in "\\`*_[]()<>#|!~"})
+
+
+def _safe(text: str) -> str:
+    """Escape Markdown and break @-mentions so PR-controlled text (file names, titles) cannot inject markup."""
+    return " ".join(text.split()).translate(_MD).replace("@", "@\u200b")
+
+
 def render(new: PR, matches, threshold: float) -> str:
     rows = [m for m in matches if m.score >= threshold]
     lines = [MARKER, f"**Jinx:** this PR may duplicate {len(rows)} open PR(s).", ""]
     for m in rows:
-        lines.append(f"- #{m.number} (score {m.score:.2f}): " + "; ".join(m.reasons))
+        lines.append(f"- #{m.number} (score {m.score:.2f}): " + "; ".join(_safe(r) for r in m.reasons))
     lines += ["", "_Automated hint, not a decision. A maintainer should confirm before closing anything._"]
     return "\n".join(lines)
 
