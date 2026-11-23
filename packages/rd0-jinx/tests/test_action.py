@@ -57,3 +57,13 @@ def test_render_escapes_pr_controlled_text():
     m = Match(7, 0.9, ["shares 1 of 1 changed files ([x](http://evil) @org/team `a`\nb)"])
     body = action.render(None, [m], 0.5)
     assert "[x](http" not in body and "@org" not in body and "\\`a\\`" in body and "\n- #7" in body
+
+
+def test_reasons_only_list_score_raising_signals():
+    from rd0_jinx.scorer import PR, explain
+
+    a = PR(1, "t", "b", files={"x.py"}, linked_issues=set())
+    f = {"mention_ref": 0, "hunk_overlap": 0.5, "line_contain": 0.5, "text_tfidf": 0.0, "same_author": 0}
+    assert len(explain(a, a, f)) == 3
+    r = explain(a, a, f, {"file_jacc": 1.0, "hunk_overlap": 0.4, "line_contain": -0.2})
+    assert len(r) == 2 and not any("identical" in x for x in r)

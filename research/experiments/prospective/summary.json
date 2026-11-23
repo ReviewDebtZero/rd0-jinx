@@ -44,5 +44,9 @@
  "warnings_surviving_without_listed": 0,
  "random_R1": 0.27943568483312575,
  "random_R5": 0.6911178181050228,
- "link_R1_any": 0.9090909090909091
+ "link_R1_any": 0.9090909090909091,
+ "v2_reasons_listed": 103,
+ "v2_reasons_dropped": 24,
+ "v2_top_listed": 25,
+ "v2_surviving": 0
 }
