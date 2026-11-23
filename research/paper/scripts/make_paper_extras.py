@@ -206,6 +206,7 @@ if os.path.exists(os.path.join(PROS, "summary.json")):
         nm("pc" + k + "Lo", f"{100 * PS2[k + '_ci'][0]:.0f}" if k == "flagged" else f"{100 * PS2[k + '_ci'][0]:.1f}")
         nm("pc" + k + "Hi", f"{100 * PS2[k + '_ci'][1]:.0f}" if k == "flagged" else f"{100 * PS2[k + '_ci'][1]:.1f}")
     nm("pclinkwarn", f"{100 * PS2['link_warn_rate_neg']:.1f}")
+    nm("pcreasonsdropped", PS2["v2_reasons_dropped"]); nm("pcreasonskept", PS2["v2_reasons_listed"]); nm("pcsurvivingvtwo", PS2["v2_surviving"])
     nm("pcRandROne", f"{PS2['random_R1']:.2f}"); nm("pcRandRFive", f"{PS2['random_R5']:.2f}"); nm("pcLinkROneany", f"{PS2['link_R1_any']:.2f}")
     if os.path.exists(os.path.join(PROS, "baselines_matched.json")):
         BM = json.loads(pathlib.Path(PROS, "baselines_matched.json").read_text())

@@ -119,12 +119,16 @@ class Detector:
         queue = [c for c in queue if c.number != new.number]
         rows = self.featurize(new, queue)
         scores = self.score_rows(rows)
+        names, coef, mean, scale = self.w["features"], self.w["coef"], self.w["mean"], self.w["scale"]
+        contrib = [
+            {n: c * (f.get(n, 0.0) - m) / s for n, c, m, s in zip(names, coef, mean, scale)} for f in rows
+        ]
         order = sorted(range(len(queue)), key=lambda i: -scores[i])[:top]
         return [
             Match(
                 queue[i].number,
                 scores[i],
-                explain(new, queue[i], rows[i]),
+                explain(new, queue[i], rows[i], contrib[i]),
                 rows[i],
                 queue[i].title,
                 queue[i].url,
@@ -133,24 +137,29 @@ class Detector:
         ]
 
 
-def explain(new: PR, cand: PR, f: dict) -> list[str]:
+def explain(new: PR, cand: PR, f: dict, contrib: dict | None = None) -> list[str]:
+    """One sentence per matching signal; with ``contrib``, only signals that raise this pair's score are listed."""
+
+    def up(*feats):
+        return contrib is None or sum(contrib.get(n, 0.0) for n in feats) > 0
+
     r = []
-    if f["mention_ref"]:
+    if f["mention_ref"] and up("mention_ref"):
         r.append(f"one PR links to the other (#{cand.number})")
     shared_issue = sorted(new.linked_issues & cand.linked_issues)
-    if shared_issue:
+    if shared_issue and up("same_issue"):
         r.append("same linked issue: " + ", ".join(f"#{i}" for i in shared_issue[:3]))
     shared = sorted(new.files & cand.files)
-    if shared:
+    if shared and up("file_jacc", "file_contain"):
         names = ", ".join(shared[:3]) + (" ..." if len(shared) > 3 else "")
         r.append(f"shares {len(shared)} of {len(new.files)} changed files ({names})")
-    if f["hunk_overlap"] > 0:
+    if f["hunk_overlap"] > 0 and up("hunk_overlap"):
         r.append(f"{f['hunk_overlap']:.0%} of changed line ranges overlap")
-    if f["line_contain"] > 0:
+    if f["line_contain"] > 0 and up("line_contain"):
         r.append(f"{f['line_contain']:.0%} of added lines are identical")
     sim = max(f["text_tfidf"], f.get("emb_cos", 0.0))
-    if sim >= 0.3:
+    if sim >= 0.3 and up("text_tfidf", "title_tfidf", "emb_cos"):
         r.append(f"similar title/description after removing agent template text ({sim:.2f})")
-    if f["same_author"]:
+    if f["same_author"] and up("same_author"):
         r.append("same author (possible re-opened or replacement PR)")
     return r or ["weak match"]
