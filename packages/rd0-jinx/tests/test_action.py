@@ -34,3 +34,18 @@ def test_action_posts_comment():
     gh = FakeGH([pr(1, "Fix timeout", "Fixes #9"), pr(3, "Docs", "typo")], files)
     body = action.run({"pull_request": pr(2, "Fix session timeout", "Fixes #9")}, gh, None, 50, 3)
     assert body and "#1" in body and gh.posted[0][0] == "POST"
+
+
+def test_pages_stops_after_short_page():
+    gh = action.GitHub("t", "o/r")
+    calls = []
+
+    def fake(method, path, body=None):
+        calls.append(path)
+        return [{"n": i} for i in range(100 if len(calls) == 1 else 7)]
+
+    gh.call = fake
+    assert len(gh.pages("/pulls/1/files", 300)) == 107 and len(calls) == 2
+    calls.clear()
+    gh.call = lambda m, p, b=None: calls.append(p) or [{"n": 1}]
+    assert len(gh.pages("/pulls/2/files", 300)) == 1 and len(calls) == 1
