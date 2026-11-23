@@ -4,6 +4,7 @@ import sys
 
 sys.path.insert(0, "."); sys.path.insert(0, "/home/ubuntu/repos/rd0-jinx/packages/rd0-jinx/src")
 import math
+import pathlib
 import re
 from collections import Counter
 
