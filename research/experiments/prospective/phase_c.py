@@ -59,6 +59,7 @@ def score(repo, qd, dup_number=None):
             i = nums.index(dup_number); rec["rank"] = 1 + order.index(i); rec["link_rank"] = 1 + lorder.index(i); rec["dup_score"] = sc[i]
     return rec
 pairs = json.loads(pathlib.Path(OUT + "pairs_raw.json").read_text()); res = []; repos = {}
+LABELLED = {(p["repo"], n) for p in pairs for n in (p["a"], p["b"])}  # PRs in any labelled pair are never negatives
 for k, p in enumerate(pairs):
     if CALLS["core"] > CORE_BUDGET: print("budget hit", flush=True); break
     a, b = get(f"/repos/{p['repo']}/pulls/{p['a']}"), get(f"/repos/{p['repo']}/pulls/{p['b']}")
@@ -80,6 +81,7 @@ for repo in sorted(repos, key=lambda r: -repos[r]):
     cands = [it for it in (r or {}).get("items", []) if is_agent(it)]; rnd.shuffle(cands); took = 0
     for it in cands:
         if took >= NEG_PER_REPO or len(neg) >= NEG_MAX: break
+        if (repo, it["number"]) in LABELLED: continue
         cm = get(f"/repos/{repo}/issues/{it['number']}/comments?per_page=100") or []
         if any(PAT.search(c.get("body") or "") for c in cm) or PAT.search(it.get("body") or ""): continue
         s = score(repo, it); took += 1
