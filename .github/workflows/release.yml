@@ -6,7 +6,7 @@ name: release
 #
 # One-time setup before the first run, at https://pypi.org/manage/account/publishing/
 #   PyPI project name : rd0-jinx
-#   Owner             : harshuljain13
+#   Owner             : ReviewDebtZero
 #   Repository        : rd0-jinx
 #   Workflow          : release.yml
 #   Environment       : pypi-rd0-jinx  <- create this under Settings > Environments
@@ -14,9 +14,9 @@ name: release
 # Use the *pending publisher* form: the project does not exist on PyPI yet, and
 # a pending publisher creates it on the first successful run.
 #
-# Owner is harshuljain13, not ABCR-Labs. ABCR-Labs/Jinx is a GitHub redirect,
-# and PyPI matches owner/repo exactly against the OIDC token without following
-# redirects, so a stale owner fails at publish time.
+# Owner is ReviewDebtZero: the repo moved there from harshuljain13. PyPI matches
+# owner/repo exactly against the OIDC token without following GitHub redirects,
+# so a publisher still registered under the old owner fails at publish time.
 
 on:
   push:
