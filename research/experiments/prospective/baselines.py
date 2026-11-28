@@ -35,7 +35,8 @@ def run(x, dup=None):
         i = max(range(len(s)), key=lambda k: s[k]); o[name] = {"top": s[i], "hit": dup is not None and nums[i] == dup}
     return o
 pos = [x for x in json.loads(pathlib.Path("pos.json").read_text()) if x.get("cross") and x.get("dup_in_queue")]
-neg = [x for x in json.loads(pathlib.Path("neg.json").read_text()) if x.get("queue")]
+LABELLED = {(p["repo"], n) for p in json.loads(pathlib.Path("pairs_raw.json").read_text()) for n in (p["a"], p["b"])}
+neg = [x for x in json.loads(pathlib.Path("neg.json").read_text()) if x.get("queue") and (x["repo"], x["query"]) not in LABELLED]
 P = [run(x, x["dup"]) for x in pos]; N = [run(x) for x in neg]
 out = {}
 target = sum(p["jinx"]["hit"] and p["jinx"]["top"] >= det.threshold for p in P)  # Jinx's flagged count at its default threshold
