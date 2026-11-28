@@ -87,4 +87,43 @@ def test_queue_from_another_repo():
     body = action.run(
         {"pull_request": pr(2, "Fix session timeout", "Fixes #9")}, here, None, 50, 3, queue_gh=up
     )
-    assert body and "#2" in body and here.posted[0][:2] == ("POST", "/issues/2/comments") and not up.posted
+    assert (
+        body
+        and "org/upstream#2" in body
+        and here.posted[0][:2] == ("POST", "/issues/2/comments")
+        and not up.posted
+    )
+
+
+def test_remote_queue_ignores_local_refs():
+    def pr(n, b):
+        return {
+            "number": n,
+            "title": "Update docs",
+            "body": b,
+            "user": {"login": f"u{n}"},
+            "created_at": "2026-01-01T00:00:00Z",
+        }
+
+    here = FakeGH([], {5: []}, repo="me/fork")
+    up = FakeGH([pr(31, "Unrelated"), pr(9, "Other")], {31: [], 9: []}, repo="org/upstream")
+    body = action.run({"pull_request": pr(5, "Fixes #9, see #31")}, here, 0.0, 50, 3, queue_gh=up)
+    assert body and "references" not in body and "same issue" not in body
+
+
+def test_same_repo_any_case_skips_self():
+    def pr(n):
+        return {
+            "number": n,
+            "title": "Fix session timeout",
+            "body": "Fixes #9",
+            "user": {"login": "a"},
+            "created_at": "2026-01-01T00:00:00Z",
+        }
+
+    patch = [{"filename": "auth.py", "patch": "@@ -1,3 +1,4 @@\n+TIMEOUT = 3600 # seconds"}]
+    here = FakeGH([pr(2)], {2: patch}, repo="Org/Repo")
+    body = action.run(
+        {"pull_request": pr(2)}, here, None, 50, 3, queue_gh=FakeGH([pr(2)], {2: patch}, repo="org/repo")
+    )
+    assert body is None and not here.posted
