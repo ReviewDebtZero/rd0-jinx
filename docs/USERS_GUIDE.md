@@ -19,6 +19,9 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
 `repo` only changes where the open queue is read from. The new PR is read from, and the comment is posted
 on, the repository running the workflow, so the token never needs write access to `repo`. Reading a public
 `repo` with the default `GITHUB_TOKEN` counts against that token's hourly API limit.
+Matches in another repository are linked as `owner/name#N`, and `#N` references in the new PR are ignored
+there, since they point into this repository. The comment lists queue PR numbers and match reasons, so do
+not point a public repository's workflow at a private `repo` with a token that can read it.
 
 ## Command line
 
