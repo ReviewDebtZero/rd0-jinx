@@ -64,7 +64,7 @@ for m in det.rank(new, queue, top=3):
 ## As a GitHub Action
 
 ```yaml
-- uses: harshuljain13/rd0-jinx@main
+- uses: harshuljain13/rd0-jinx@v0.1.1
   with:
     threshold: ""        # empty = bundled default (0.5)
     max-open-prs: "200"

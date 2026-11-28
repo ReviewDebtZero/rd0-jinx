@@ -74,7 +74,7 @@ PR #44134: checked 19 open PRs in 12 ms. 1 likely duplicate(s) (score >= 0.50).
 name: jinx
 on:
   pull_request_target:
-    types: [opened, reopened, synchronize, edited]
+    types: [opened, reopened]
 permissions:
   contents: read
   pull-requests: write
@@ -83,10 +83,10 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: harshuljain13/rd0-jinx@main
+      - uses: harshuljain13/rd0-jinx@v0.1.1
 ```
 
-That's it. Jinx posts one comment and edits it when the PR changes. `pull_request_target` is safe because
+That's it. Jinx posts one comment when a PR is opened or reopened. `pull_request_target` is safe because
 Jinx never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `top`, `embed`) are in
 [`docs/USERS_GUIDE.md`](docs/USERS_GUIDE.md), which also covers the CLI, the Python API and learning
 templates from your own PRs.
@@ -169,7 +169,7 @@ Dev: `pip install -e "./packages/rd0-jinx[dev]"` then `python -m pytest -q`; `cd
   author   = {Jain, Harshul and Yergattikar, Saurabh and Sah, Tanya and Khatri, Parv},
   title    = {Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents},
   url      = {https://github.com/harshuljain13/rd0-jinx},
-  version  = {0.1.0},
+  version  = {0.1.1},
   year     = {2026},
   license  = {MIT}
 }

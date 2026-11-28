@@ -7,7 +7,7 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
 ## As a GitHub Action
 
 ```yaml
-- uses: harshuljain13/rd0-jinx@main
+- uses: harshuljain13/rd0-jinx@v0.1.1
   with:
     threshold: ""        # empty = bundled default (0.5); lower catches more, with more false alarms
     max-open-prs: "200"
