@@ -49,7 +49,7 @@ naming the match and why.
 </table>
 
 On a real run on this repository, Jinx commented on
-[#15](https://github.com/harshuljain13/rd0-jinx/pull/15#issuecomment-6830707025), stayed quiet on the
+[#15](https://github.com/ReviewDebtZero/rd0-jinx/pull/15#issuecomment-6830707025), stayed quiet on the
 unrelated #13, and **missed** #14 — it scored 0.30 under the 0.5 threshold.
 
 ```console
@@ -83,7 +83,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: harshuljain13/rd0-jinx@v0.1.1
+      - uses: ReviewDebtZero/rd0-jinx@v0.1.1
 ```
 
 That's it. Jinx posts one comment when a PR is opened or reopened. `pull_request_target` is safe because
@@ -168,7 +168,7 @@ Dev: `pip install -e "./packages/rd0-jinx[dev]"` then `python -m pytest -q`; `cd
 @software{jinx_2026,
   author   = {Jain, Harshul and Yergattikar, Saurabh and Sah, Tanya and Khatri, Parv},
   title    = {Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents},
-  url      = {https://github.com/harshuljain13/rd0-jinx},
+  url      = {https://github.com/ReviewDebtZero/rd0-jinx},
   version  = {0.1.1},
   year     = {2026},
   license  = {MIT}

@@ -5,7 +5,7 @@ import { ScanBar, useReplay } from "./motion/Replay";
 import { Frame, Heading, Section } from "./ui";
 
 /**
- * The real queue from the live Action run on harshuljain13/rd0-jinx, issue #11.
+ * The real queue from the live Action run on ReviewDebtZero/rd0-jinx, issue #11.
  * Titles and outcomes are as they happened: Jinx commented on #15, stayed quiet
  * on #13, and missed #14 (0.30, under the 0.5 threshold).
  */
@@ -29,7 +29,7 @@ export function Demo() {
 
       <div ref={ref} className="mt-8 grid gap-5 lg:grid-cols-2">
         <Frame
-          title="harshuljain13/rd0-jinx · pull requests"
+          title="ReviewDebtZero/rd0-jinx · pull requests"
           right={
             <span className="flex shrink-0 items-center gap-2">
               <span className="text-accent">issue #11</span>

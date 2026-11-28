@@ -1,4 +1,4 @@
-export const REPO = "https://github.com/harshuljain13/rd0-jinx";
+export const REPO = "https://github.com/ReviewDebtZero/rd0-jinx";
 export const PIP_INSTALL = "pip install rd0-jinx";
 export const AIDEV = "https://huggingface.co/datasets/hao-li/AIDev";
 
@@ -25,7 +25,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: harshuljain13/rd0-jinx@main
+      - uses: ReviewDebtZero/rd0-jinx@main
         with:
           threshold: ""      # empty = bundled default (0.5)
           max-open-prs: "200"

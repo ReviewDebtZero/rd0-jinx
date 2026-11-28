@@ -11,7 +11,7 @@
   "license": "MIT",
   "keywords": ["pull requests", "duplicate detection", "coding agents", "GitHub Action", "mining software repositories"],
   "related_identifiers": [
-    {"identifier": "https://github.com/harshuljain13/rd0-jinx", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://github.com/ReviewDebtZero/rd0-jinx", "relation": "isSupplementTo", "scheme": "url"},
     {"identifier": "https://pypi.org/project/rd0-jinx/", "relation": "isIdenticalTo", "scheme": "url"}
   ]
 }
