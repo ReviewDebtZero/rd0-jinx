@@ -13,7 +13,18 @@ EXPECTED = json.loads((FIX / "expected.json").read_text())
 @pytest.mark.parametrize("kind", sorted(EXPECTED))
 def test_cli_on_real_queue(kind, capsys):
     exp = EXPECTED[kind]
-    assert main(["check", str(FIX / f"{kind}_new.json"), "--open-queue", str(FIX / f"{kind}_queue.jsonl"), "--json"]) == 0
+    assert (
+        main(
+            [
+                "check",
+                str(FIX / f"{kind}_new.json"),
+                "--open-queue",
+                str(FIX / f"{kind}_queue.jsonl"),
+                "--json",
+            ]
+        )
+        == 0
+    )
     out = json.loads(capsys.readouterr().out)
     assert out["pr"] == exp["pr"]
     flagged = [m["number"] for m in out["matches"] if m["flag"]]

@@ -52,10 +52,10 @@ a JSON-lines file.
 ```python
 from rd0_jinx import PR, Detector
 
-new = PR.from_dict(new_pr_json)                      # GitHub API JSON shape
+new = PR.from_dict(new_pr_json)  # GitHub API JSON shape
 queue = [PR.from_dict(d) for d in open_prs_json]
 
-det = Detector()                                     # ships with trained weights
+det = Detector()  # ships with trained weights
 for m in det.rank(new, queue, top=3):
     if m.score >= det.threshold:
         print(m.number, round(m.score, 2), m.reasons)

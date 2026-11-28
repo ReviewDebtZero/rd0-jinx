@@ -10,7 +10,7 @@ import os
 import sys
 import urllib.request
 
-from .pr import PR
+from .pr import MENTION, PR
 from .scorer import Detector
 
 MARKER = "<!-- rd0_jinx:v1 -->"
@@ -61,11 +61,12 @@ def _safe(text: str) -> str:
     return " ".join(text.split()).translate(_MD).replace("@", "@\u200b")
 
 
-def render(new: PR, matches, threshold: float) -> str:
+def render(new: PR, matches, threshold: float, repo: str = "") -> str:
+    """`repo` qualifies the links when the queue lives in another repository."""
     rows = [m for m in matches if m.score >= threshold]
     lines = [MARKER, f"**Jinx:** this PR may duplicate {len(rows)} open PR(s).", ""]
     for m in rows:
-        lines.append(f"- #{m.number} (score {m.score:.2f}): " + "; ".join(_safe(r) for r in m.reasons))
+        lines.append(f"- {repo}#{m.number} (score {m.score:.2f}): " + "; ".join(_safe(r) for r in m.reasons))
     lines += ["", "_Automated hint, not a decision. A maintainer should confirm before closing anything._"]
     return "\n".join(lines)
 
@@ -81,10 +82,17 @@ def run(
 ) -> str | None:
     """`gh` reads the new PR and posts the comment; `queue_gh` (default `gh`) reads the open queue."""
     queue_gh = queue_gh or gh
-    same_repo = queue_gh.repo == gh.repo
+    same_repo = queue_gh.repo.casefold() == gh.repo.casefold()
     new = pr_from_api(gh, event["pull_request"])
     if not same_repo:
-        new = dataclasses.replace(new, number=0)  # its number means nothing in the queue repo
+        # Its number and bare #refs point into this repo, not the queue repo.
+        new = dataclasses.replace(
+            new,
+            number=0,
+            title=MENTION.sub(" ", new.title),
+            body=MENTION.sub(" ", new.body),
+            linked_issues=set(),
+        )
     open_prs = [
         d
         for d in queue_gh.pages("/pulls?state=open&sort=created&direction=desc", max_open)
@@ -101,7 +109,7 @@ def run(
     matches = det.rank(new, queue, top=top)
     if not any(m.score >= thr for m in matches):
         return None
-    body = render(new, matches, thr)
+    body = render(new, matches, thr, "" if same_repo else queue_gh.repo)
     num = event["pull_request"]["number"]
     old = [c for c in gh.pages(f"/issues/{num}/comments", 300) if MARKER in (c.get("body") or "")]
     if old:
