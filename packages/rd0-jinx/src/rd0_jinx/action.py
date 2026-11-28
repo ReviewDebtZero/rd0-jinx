@@ -63,7 +63,7 @@ def _safe(text: str) -> str:
 
 
 _REF = re.compile(
-    r"(?<![\w.-])(?:https?://github\.com/([\w.-]+/[\w.-]+)/(?:pull|issues)/\d+|([\w.-]+/[\w.-]+)#(\d+)|#\d+)\b"
+    r"(?<![\w.-])(?:(?:https?://github\.com)?/([\w.-]+/[\w.-]+)/(?:pull|issues)/\d+|([\w.-]+/[\w.-]+)#(\d+)|#\d+)\b"
 )
 
 
