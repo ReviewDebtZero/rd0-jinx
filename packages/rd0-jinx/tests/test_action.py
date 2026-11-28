@@ -140,3 +140,4 @@ def test_refs_into_queue_repo():
     )
     pr = action.PR.from_dict({"number": 0, "title": "", "body": r})
     assert pr.mentions == {9} and not pr.linked_issues
+    assert "/api/v1/issues/_" in action._refs_into("calls /api/v1/issues/31", "org/up")
