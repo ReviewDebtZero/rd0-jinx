@@ -7,6 +7,7 @@ from __future__ import annotations
 import dataclasses
 import json
 import os
+import re
 import sys
 import urllib.request
 
@@ -61,6 +62,16 @@ def _safe(text: str) -> str:
     return " ".join(text.split()).translate(_MD).replace("@", "@\u200b")
 
 
+def _refs_into(text: str, repo: str) -> str:
+    """Keep references to `repo` as bare `#N` and drop all others (local `#N`, other repos)."""
+    q = re.escape(repo)
+    text = re.sub(
+        rf"(?:https?://github\.com/{q}/(?:pull|issues)/|\b{q}#)(\d+)\b", "\x00\\1", text, flags=re.IGNORECASE
+    )
+    text = re.sub(r"https?://github\.com/[\w.-]+/[\w.-]+/(?:pull|issues)/\d+|[\w.-]+/[\w.-]+#\d+", " ", text)
+    return re.sub("\x00(\\d+)", r" #\1", MENTION.sub(" ", text))
+
+
 def render(new: PR, matches, threshold: float, repo: str = "") -> str:
     """`repo` qualifies the links when the queue lives in another repository."""
     rows = [m for m in matches if m.score >= threshold]
@@ -85,13 +96,10 @@ def run(
     same_repo = queue_gh.repo.casefold() == gh.repo.casefold()
     new = pr_from_api(gh, event["pull_request"])
     if not same_repo:
-        # Its number and bare #refs point into this repo, not the queue repo.
+        # Its number means nothing in the queue repo; only refs into the queue repo count.
+        q = queue_gh.repo
         new = dataclasses.replace(
-            new,
-            number=0,
-            title=MENTION.sub(" ", new.title),
-            body=MENTION.sub(" ", new.body),
-            linked_issues=set(),
+            new, number=0, title=_refs_into(new.title, q), body=_refs_into(new.body, q), linked_issues=set()
         )
     open_prs = [
         d

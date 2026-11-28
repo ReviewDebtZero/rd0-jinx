@@ -127,3 +127,11 @@ def test_same_repo_any_case_skips_self():
         {"pull_request": pr(2)}, here, None, 50, 3, queue_gh=FakeGH([pr(2)], {2: patch}, repo="org/repo")
     )
     assert body is None and not here.posted
+
+
+def test_refs_into_queue_repo():
+    r = action._refs_into(
+        "Fixes me/fork#9, fixes org/up#4. See #31 and https://github.com/org/up/pull/7, other/x#2", "Org/Up"
+    )
+    pr = action.PR.from_dict({"number": 0, "title": "", "body": r})
+    assert pr.mentions == {4, 7} and pr.linked_issues == {4}
