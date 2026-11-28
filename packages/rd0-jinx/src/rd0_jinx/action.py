@@ -11,7 +11,7 @@ import re
 import sys
 import urllib.request
 
-from .pr import MENTION, PR
+from .pr import PR
 from .scorer import Detector
 
 MARKER = "<!-- rd0_jinx:v1 -->"
@@ -62,14 +62,21 @@ def _safe(text: str) -> str:
     return " ".join(text.split()).translate(_MD).replace("@", "@\u200b")
 
 
+_REF = re.compile(
+    r"(?<![\w.-])(?:https?://github\.com/([\w.-]+/[\w.-]+)/(?:pull|issues)/\d+|([\w.-]+/[\w.-]+)#(\d+)|#\d+)\b"
+)
+
+
 def _refs_into(text: str, repo: str) -> str:
-    """Keep references to `repo` as bare `#N` and drop all others (local `#N`, other repos)."""
-    q = re.escape(repo)
-    text = re.sub(
-        rf"(?:https?://github\.com/{q}/(?:pull|issues)/|\b{q}#)(\d+)\b", "\x00\\1", text, flags=re.IGNORECASE
-    )
-    text = re.sub(r"https?://github\.com/[\w.-]+/[\w.-]+/(?:pull|issues)/\d+|[\w.-]+/[\w.-]+#\d+", " ", text)
-    return re.sub("\x00(\\d+)", r" #\1", MENTION.sub(" ", text))
+    """Keep references into `repo` and blank out all others (local `#N`, other repos)."""
+
+    def keep(m: re.Match) -> str:
+        url_repo, ref_repo, n = m.groups()
+        if (url_repo or ref_repo or "").casefold() != repo.casefold():
+            return "_"  # not whitespace, so a closing keyword cannot bind to the next reference
+        return m.group(0) if url_repo else f"#{n}"
+
+    return _REF.sub(keep, text)
 
 
 def render(new: PR, matches, threshold: float, repo: str = "") -> str:
