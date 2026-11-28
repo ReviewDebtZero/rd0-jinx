@@ -16,6 +16,9 @@ inputs:
   top:
     description: Max matches listed in the comment
     default: "3"
+  repo:
+    description: owner/name whose open PRs form the queue. Empty = the repository running the workflow
+    default: ""
   embed:
     description: Also use the local MiniLM text model (runs on the runner CPU, no API). "false" = lexical signals only
     default: "false"
@@ -36,4 +39,5 @@ runs:
         INPUT_MAX_OPEN_PRS: ${{ inputs.max-open-prs }}
         INPUT_TOP: ${{ inputs.top }}
         INPUT_EMBED: ${{ inputs.embed }}
+        INPUT_REPO: ${{ inputs.repo }}
       run: python -m rd0_jinx.action

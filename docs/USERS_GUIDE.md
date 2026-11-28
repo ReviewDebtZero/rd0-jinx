@@ -13,7 +13,12 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
     max-open-prs: "200"
     top: "3"
     embed: "false"       # "true" adds MiniLM (installs PyTorch on every run)
+    repo: ""             # empty = this repository; "owner/name" compares against that repo's open PRs
 ```
+
+`repo` only changes where the open queue is read from. The new PR is read from, and the comment is posted
+on, the repository running the workflow, so the token never needs write access to `repo`. Reading a public
+`repo` with the default `GITHUB_TOKEN` counts against that token's hourly API limit.
 
 ## Command line
 
