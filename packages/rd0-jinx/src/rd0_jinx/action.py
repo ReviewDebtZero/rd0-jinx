@@ -68,12 +68,14 @@ _REF = re.compile(
 
 
 def _refs_into(text: str, repo: str) -> str:
-    """Keep references into `repo` and blank out all others (local `#N`, other repos)."""
+    """Keep references into `repo` and blank the number of all others (local `#N`, other repos)."""
 
     def keep(m: re.Match) -> str:
         url_repo, ref_repo, n = m.groups()
         if (url_repo or ref_repo or "").casefold() != repo.casefold():
-            return "_"  # not whitespace, so a closing keyword cannot bind to the next reference
+            return (
+                m.group(0).rstrip("0123456789") + "_"
+            )  # keeps the words; a closing keyword cannot bind past it
         return m.group(0) if url_repo else f"#{n}"
 
     return _REF.sub(keep, text)
