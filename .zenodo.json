@@ -1,0 +1,17 @@
+{
+  "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
+  "upload_type": "software",
+  "description": "Jinx is a GitHub Action and command-line tool that compares each new pull request with the repository's open pull requests and posts one comment listing likely duplicates, with a plain-language reason for each match. CPU-only, no external API key.",
+  "creators": [
+    {"name": "Jain, Harshul"},
+    {"name": "Yergattikar, Saurabh"},
+    {"name": "Sah, Tanya"},
+    {"name": "Khatri, Parv"}
+  ],
+  "license": "MIT",
+  "keywords": ["pull requests", "duplicate detection", "coding agents", "GitHub Action", "mining software repositories"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/harshuljain13/rd0-jinx", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://pypi.org/project/rd0-jinx/", "relation": "isIdenticalTo", "scheme": "url"}
+  ]
+}

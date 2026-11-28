@@ -13,5 +13,12 @@ authors:
     given-names: Parv
 repository-code: "https://github.com/harshuljain13/rd0-jinx"
 url: "https://rd0-jinx.netlify.app"
-version: "0.1.0"
+version: "0.1.1"
 license: MIT
+# Add after Zenodo mints the release DOI:
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - pull requests
+  - duplicate detection
+  - coding agents
+  - GitHub Action
