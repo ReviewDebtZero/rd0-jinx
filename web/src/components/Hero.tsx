@@ -8,7 +8,7 @@ import { Pill } from "./ui";
 const WAYS = [
   { cmd: PIP_INSTALL, what: "the library and the CLI" },
   { cmd: "jinx check pr.json --open-queue q.jsonl", what: "check one PR locally" },
-  { cmd: "uses: harshuljain13/rd0-jinx@main", what: "comment on every new PR" },
+  { cmd: "uses: ReviewDebtZero/rd0-jinx@main", what: "comment on every new PR" },
 ];
 
 export function Hero() {

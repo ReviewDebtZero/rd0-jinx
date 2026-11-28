@@ -159,7 +159,7 @@ Li et al.\ detected duplicate PRs with TF-IDF and ranked earlier PRs for each ne
 Duplicate agent PRs can go unnoticed for more than a day and draw review before they are marked, so a warning when the PR opens could help. But which detector looks best depends on how the evaluation is built. Random pairs make strong methods look alike, and keeping recently closed PRs in the queue rewarded a signal that only helps when closed PRs are in the queue. On the open-only queue, a learned combination, a classic detector, plain TF-IDF and a simple link rule rank duplicates equally well within about five points; they differ mainly in false alarms, and an LLM check of the top candidates is the one addition that clearly lowers them. We recommend that duplicate-PR studies build queues exactly as the tool will see them, report false alarms with confidence intervals, and report a simple link rule as a baseline.
 
 \section*{Data Availability}
-Code, per-query ranks and scores, LLM-judge outputs, results for all strategies and run logs are available at \url{https://github.com/harshuljain13/rd0-jinx/tree/main/research}; LiveQueue is rebuilt from AIDev with the scripts there and will also be archived with a DOI. The Jinx tool is described separately~\cite{jinxtool}.
+Code, per-query ranks and scores, LLM-judge outputs, results for all strategies and run logs are available at \url{https://github.com/ReviewDebtZero/rd0-jinx/tree/main/research}; LiveQueue is rebuilt from AIDev with the scripts there and will also be archived with a DOI. The Jinx tool is described separately~\cite{jinxtool}.
 \bibliographystyle{IEEEtran}
 \bibliography{../refs}
 \end{document}

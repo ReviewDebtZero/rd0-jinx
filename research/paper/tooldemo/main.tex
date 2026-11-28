@@ -91,7 +91,7 @@ jobs:
   jinx:
     runs-on: ubuntu-latest
     steps:
-      - uses: harshuljain13/rd0-jinx@v0.1.1
+      - uses: ReviewDebtZero/rd0-jinx@v0.1.1
         with:
           embed: "false"   # "true" adds MiniLM
 \end{verbatim}
@@ -101,7 +101,7 @@ jobs:
 
 \begin{figure*}[t]\centering
 \includegraphics[width=0.9\textwidth]{fig_action_comment.png}
-\caption{The Jinx Action's comment on a live demonstration PR (harshuljain13/rd0-jinx \#15), which redoes open PR \#12 for the same issue \#11 (v0.1.0 output; v0.1.1 omits the identical-lines reason, which the model weighs slightly negatively once line ranges overlap).}\Description{A GitHub PR comment by github-actions listing one likely duplicate, PR 12, with score 1.00 and its reasons: same linked issue, shared files, overlapping line ranges, identical added lines and similar text.}\label{fig:action}\end{figure*}
+\caption{The Jinx Action's comment on a live demonstration PR (ReviewDebtZero/rd0-jinx \#15), which redoes open PR \#12 for the same issue \#11 (v0.1.0 output; v0.1.1 omits the identical-lines reason, which the model weighs slightly negatively once line ranges overlap).}\Description{A GitHub PR comment by github-actions listing one likely duplicate, PR 12, with score 1.00 and its reasons: same linked issue, shared files, overlapping line ranges, identical added lines and similar text.}\label{fig:action}\end{figure*}
 
 \section{Evaluation}
 \begin{table}[t]\centering\caption{Cross-author duplicate pairs on open-only queues ($n=\nCross$, historical AIDev data~\cite{jinxstudy}). Flagged: true duplicate ranked first and above the method's threshold; each threshold is set on training folds to flag half of the training duplicates, so this column is near 47\% for every method by design. False alarms on the \haikuNegTotal{} PRs with no known duplicate and a non-empty queue, 95\% CIs.}\label{tab:tool}
@@ -142,7 +142,7 @@ $ jinx check new.json --open-queue open.jsonl
 Jinx often misses duplicates that change different files to reach the same goal (\ROnejinxlexClassD{} Recall@1 on the \nClassD{} such cross-author pairs, against \ROnelinksClassD{} for the link rule). Labels come from PR comments; an LLM audit judged \auditOpenStrict\% of the cross-author labels to be true duplicates or replacements, and a human check is pending. Apart from the demonstration run and the post-cutoff replay, which used historical comments rather than maintainer feedback, Jinx has no users outside the authors yet, and a maintainer pilot on live repositories, including whether the reasons speed up dismissal, is future work. In the companion study, asking Claude Haiku 4.5 to check the top five candidates of Jinx's MiniLM mode cut false alarms from \FARsubjinx\% to \FARsubhaiku\% on a sample of \haikuNegN{} PRs, for about \costHaikuPerPR{} US cents per PR~\cite{jinxstudy}; Jinx does not offer this optional check yet. Reasons are listed for every displayed candidate, including unflagged ones such as the 0.05 candidate in Fig.~\ref{fig:cli}; only candidates above the threshold are flagged. v0.1.0 inserted file names into the comment without Markdown escaping; v0.1.1 escapes all PR-controlled text and breaks @-mentions, with a regression test. Stacked PRs (Fig.~\ref{fig:fa}) are not yet detected from the base branch. On the \nSelfPairs{} same-author replacements, Recall@1 is \ROneselflex{} (link rule \ROneselflinks).
 
 \section{Availability}\sloppy
-Jinx is open source under the MIT licence at \url{https://github.com/harshuljain13/rd0-jinx} and installs from PyPI with \texttt{pip install rd0-jinx}; the Action is used as \texttt{harshuljain13/rd0-jinx@v0.1.1}, archived as DOI \jinxdoi. Demo video: \url{https://rd0-jinx.netlify.app/jinx_demo.mp4}. \emph{Maturity:} unit tests and end-to-end fixtures; \emph{user base:} none outside the authors yet.
+Jinx is open source under the MIT licence at \url{https://github.com/ReviewDebtZero/rd0-jinx} and installs from PyPI with \texttt{pip install rd0-jinx}; the Action is used as \texttt{ReviewDebtZero/rd0-jinx@v0.1.1}, archived as DOI \jinxdoi. Demo video: \url{https://rd0-jinx.netlify.app/jinx_demo.mp4}. \emph{Maturity:} unit tests and end-to-end fixtures; \emph{user base:} none outside the authors yet.
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{../refs}
 \appendix

@@ -11,7 +11,7 @@ authors:
     given-names: Tanya
   - family-names: Khatri
     given-names: Parv
-repository-code: "https://github.com/harshuljain13/rd0-jinx"
+repository-code: "https://github.com/ReviewDebtZero/rd0-jinx"
 url: "https://rd0-jinx.netlify.app"
 version: "0.1.1"
 license: MIT

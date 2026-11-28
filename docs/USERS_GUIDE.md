@@ -7,7 +7,7 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
 ## As a GitHub Action
 
 ```yaml
-- uses: harshuljain13/rd0-jinx@v0.1.1
+- uses: ReviewDebtZero/rd0-jinx@v0.1.1
   with:
     threshold: ""        # empty = bundled default (0.5); lower catches more, with more false alarms
     max-open-prs: "200"
@@ -120,8 +120,8 @@ Full audit, with the doc URL behind every cell: [`research/docs/commercial_tools
 ### Or from the command line
 
 ```bash
-pip install "git+https://github.com/harshuljain13/rd0-jinx#subdirectory=packages/rd0-jinx"   # adds the `jinx` command
-pip install "rd0-jinx[embed] @ git+https://github.com/harshuljain13/rd0-jinx#subdirectory=packages/rd0-jinx"   # optional local MiniLM model
+pip install "git+https://github.com/ReviewDebtZero/rd0-jinx#subdirectory=packages/rd0-jinx"   # adds the `jinx` command
+pip install "rd0-jinx[embed] @ git+https://github.com/ReviewDebtZero/rd0-jinx#subdirectory=packages/rd0-jinx"   # optional local MiniLM model
 
 jinx check packages/rd0-jinx/examples/new_pr.json \
   --open-queue packages/rd0-jinx/examples/open_prs.jsonl --top 2
