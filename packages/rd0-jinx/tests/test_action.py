@@ -135,3 +135,6 @@ def test_refs_into_queue_repo():
     )
     pr = action.PR.from_dict({"number": 0, "title": "", "body": r})
     assert pr.mentions == {4, 7} and pr.linked_issues == {4}
+    r = action._refs_into("Fixes #4\n\nSee https://github.com/org/up/issues/9 and my-org/up#7", "org/up")
+    pr = action.PR.from_dict({"number": 0, "title": "", "body": r})
+    assert pr.mentions == {9} and not pr.linked_issues
