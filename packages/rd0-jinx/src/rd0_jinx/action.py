@@ -4,6 +4,7 @@ Uses only the GitHub REST API with the workflow's GITHUB_TOKEN. No LLM or paid A
 
 from __future__ import annotations
 
+import dataclasses
 import json
 import os
 import sys
@@ -69,14 +70,27 @@ def render(new: PR, matches, threshold: float) -> str:
     return "\n".join(lines)
 
 
-def run(event: dict, gh: GitHub, threshold: float | None, max_open: int, top: int, embed: bool = False) -> str | None:
+def run(
+    event: dict,
+    gh: GitHub,
+    threshold: float | None,
+    max_open: int,
+    top: int,
+    embed: bool = False,
+    queue_gh: GitHub | None = None,
+) -> str | None:
+    """`gh` reads the new PR and posts the comment; `queue_gh` (default `gh`) reads the open queue."""
+    queue_gh = queue_gh or gh
+    same_repo = queue_gh.repo == gh.repo
     new = pr_from_api(gh, event["pull_request"])
+    if not same_repo:
+        new = dataclasses.replace(new, number=0)  # its number means nothing in the queue repo
     open_prs = [
         d
-        for d in gh.pages("/pulls?state=open&sort=created&direction=desc", max_open)
-        if d["number"] != new.number
+        for d in queue_gh.pages("/pulls?state=open&sort=created&direction=desc", max_open)
+        if not (same_repo and d["number"] == new.number)
     ]
-    queue = [pr_from_api(gh, d) for d in open_prs]
+    queue = [pr_from_api(queue_gh, d) for d in open_prs]
     embedder = None
     if embed:
         from .embed import Embedder
@@ -88,11 +102,12 @@ def run(event: dict, gh: GitHub, threshold: float | None, max_open: int, top: in
     if not any(m.score >= thr for m in matches):
         return None
     body = render(new, matches, thr)
-    old = [c for c in gh.pages(f"/issues/{new.number}/comments", 300) if MARKER in (c.get("body") or "")]
+    num = event["pull_request"]["number"]
+    old = [c for c in gh.pages(f"/issues/{num}/comments", 300) if MARKER in (c.get("body") or "")]
     if old:
         gh.call("PATCH", f"/issues/comments/{old[0]['id']}", {"body": body})
     else:
-        gh.call("POST", f"/issues/{new.number}/comments", {"body": body})
+        gh.call("POST", f"/issues/{num}/comments", {"body": body})
     return body
 
 
@@ -103,7 +118,9 @@ def main() -> int:
         print("rd0_jinx: not a pull_request event, skipping")
         return 0
     thr = os.environ.get("INPUT_THRESHOLD") or None
-    gh = GitHub(os.environ["INPUT_GITHUB_TOKEN"], os.environ["GITHUB_REPOSITORY"])
+    token, here = os.environ["INPUT_GITHUB_TOKEN"], os.environ["GITHUB_REPOSITORY"]
+    queue_repo = (os.environ.get("INPUT_REPO") or "").strip() or here
+    gh = GitHub(token, here)
     body = run(
         event,
         gh,
@@ -111,6 +128,7 @@ def main() -> int:
         int(os.environ.get("INPUT_MAX_OPEN_PRS", "200")),
         int(os.environ.get("INPUT_TOP", "3")),
         os.environ.get("INPUT_EMBED", "true").lower() == "true",
+        GitHub(token, queue_repo),
     )
     print(body or "rd0_jinx: no likely duplicates")
     return 0

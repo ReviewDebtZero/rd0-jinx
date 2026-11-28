@@ -2,8 +2,8 @@ from rd0_jinx import action
 
 
 class FakeGH:
-    def __init__(self, prs, files):
-        self.prs, self.files, self.posted = prs, files, []
+    def __init__(self, prs, files, repo="o/r"):
+        self.prs, self.files, self.posted, self.repo = prs, files, [], repo
 
     def pages(self, path, limit):
         if path.startswith("/pulls?"):
@@ -67,3 +67,24 @@ def test_reasons_only_list_score_raising_signals():
     assert len(explain(a, a, f)) == 3
     r = explain(a, a, f, {"file_jacc": 1.0, "hunk_overlap": 0.4, "line_contain": -0.2})
     assert len(r) == 2 and not any("identical" in x for x in r)
+
+
+def test_queue_from_another_repo():
+    def pr(n, t, b):
+        return {
+            "number": n,
+            "title": t,
+            "body": b,
+            "user": {"login": f"u{n}"},
+            "created_at": "2026-01-01T00:00:00Z",
+        }
+
+    patch = [{"filename": "auth.py", "patch": "@@ -1,3 +1,4 @@\n+TIMEOUT = 3600 # seconds"}]
+    here = FakeGH([], {2: patch}, repo="me/fork")
+    up = FakeGH(
+        [pr(2, "Fix timeout", "Fixes #9") | {"user": {"login": "other"}}], {2: patch}, repo="org/upstream"
+    )
+    body = action.run(
+        {"pull_request": pr(2, "Fix session timeout", "Fixes #9")}, here, None, 50, 3, queue_gh=up
+    )
+    assert body and "#2" in body and here.posted[0][:2] == ("POST", "/issues/2/comments") and not up.posted

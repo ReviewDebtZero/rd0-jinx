@@ -7,7 +7,8 @@
 - Action: pagination stops at the first short page, roughly halving GitHub API calls per run
   (huggingface/transformers: 412 -> 214 calls; openai/codex: 323 -> 163).
 - Example workflow runs on `opened` and `reopened` only.
-- Regression tests for escaping and score-raising reasons (18 tests).
+- Action: new `repo` input reads the open queue from another repository (default: the workflow's own).
+- Regression tests for escaping and score-raising reasons (19 tests).
 
 ## v0.1.0
 
