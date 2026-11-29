@@ -61,7 +61,7 @@ def _detector(a) -> Detector:
     return Detector(templates=templates, embedder=embedder)
 
 
-def _report(new: PR, matches, thr: float, n_queue: int, t0: float, a, found: bool | None = None) -> int:
+def _report(new: PR, matches, thr: float, n_queue: int, t0: float, a) -> int:
     ms = (time.perf_counter() - t0) * 1000
     flagged = [m for m in matches if m.score >= thr]
     if a.json:
@@ -87,8 +87,7 @@ def _report(new: PR, matches, thr: float, n_queue: int, t0: float, a, found: boo
             print(f"  {mark} #{m.number}  score {m.score:.2f}  {m.title[:70]}")
             for r in m.reasons:
                 print(f"               - {r}")
-    found = bool(flagged) if found is None else found
-    return 1 if getattr(a, "exit_code", False) and found else 0
+    return 1 if getattr(a, "exit_code", False) and flagged else 0
 
 
 def _git(*args: str) -> str:
@@ -154,7 +153,8 @@ def cmd_precheck(a) -> int:
     if a.skip_same_author and new.author:
         queue = [c for c in queue if c.author.casefold() != new.author.casefold()]
     ranked = det.rank(new, queue, top=len(queue), load=load, shortlist=shortlist)
-    return _report(new, ranked[: a.top], thr, len(queue), t0, a, any(m.score >= thr for m in ranked))
+    shown = ranked[: a.top] + [m for m in ranked[a.top :] if m.score >= thr]
+    return _report(new, shown, thr, len(queue), t0, a)
 
 
 def cmd_learn(a) -> int:

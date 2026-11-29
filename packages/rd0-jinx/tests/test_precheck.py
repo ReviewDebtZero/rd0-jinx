@@ -87,4 +87,8 @@ def test_precheck_skip_same_author(tmp_path, monkeypatch, capsys):
 def test_precheck_exit_code_counts_matches_beyond_top(tmp_path, monkeypatch, capsys):
     q = repo(tmp_path)
     monkeypatch.chdir(tmp_path)
-    assert main(["precheck", "--base", "main", "--open-queue", str(q), "--top", "0", "--exit-code"]) == 1
+    assert (
+        main(["precheck", "--base", "main", "--open-queue", str(q), "--top", "0", "--exit-code", "--json"])
+        == 1
+    )
+    assert [m["number"] for m in json.loads(capsys.readouterr().out)["matches"]] == [41]
