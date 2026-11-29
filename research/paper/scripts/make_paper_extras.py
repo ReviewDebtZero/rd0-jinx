@@ -215,8 +215,10 @@ if os.path.exists(os.path.join(PROS, "summary.json")):
 # tool paper: hot-repo benchmark of the v0.1.2 Action path (experiments/hotrepos/summary.json, aggregate.py)
 HOT = os.path.join(EXP, "hotrepos")
 if os.path.exists(os.path.join(PROS, "action_runtime_v012.json")):
-    _rt = {r["repo"]: r for r in json.loads(pathlib.Path(PROS, "action_runtime_v012.json").read_text())}["vllm-project/vllm"]
-    nm("rtBigCalls", _rt["api_get_calls"]); nm("rtBigSec", f"{_rt['seconds']:.0f}"); nm("rtBigQueue", f"{_rt['queue_listed']:,}".replace(",", "{,}"))
+    _rts = {r["repo"]: r for r in json.loads(pathlib.Path(PROS, "action_runtime_v012.json").read_text())}
+    for tag, repo in [("Big", "vllm-project/vllm"), ("Small", "openai/codex")]:
+        _rt = _rts[repo]
+        nm(f"rt{tag}Calls", _rt["api_get_calls"]); nm(f"rt{tag}Sec", f"{_rt['seconds']:.0f}"); nm(f"rt{tag}Queue", f"{_rt['queue_listed']:,}".replace(",", "{,}"))
 if os.path.exists(os.path.join(HOT, "summary.json")):
     HS = json.loads(pathlib.Path(HOT, "summary.json").read_text())
     pct = lambda v: f"{100 * v['rate']:.0f}"
@@ -233,7 +235,22 @@ if os.path.exists(os.path.join(HOT, "summary.json")):
         for tag, k in [("Flag", "jinx_warn_dup_full"), ("FAR", "jinx_warn_neg_full"), ("FARcross", "jinx_warn_neg_full_cross_author"), ("LinkFAR", "link_warn_neg_full")]:
             nm(pre + tag, pct(h[k])); nm(pre + tag + "Lo", f"{100 * h[k]['lo']:.0f}"); nm(pre + tag + "Hi", f"{100 * h[k]['hi']:.0f}")
             nm(pre + tag + "K", h[k]["k"])
+        if "jinx_minus_link_r1_full" in h:
+            d = h["jinx_minus_link_r1_full"]
+            nm(pre + "Diff", f"{100 * d['diff']:+.1f}"); nm(pre + "DiffLo", f"{100 * d['lo']:+.1f}"); nm(pre + "DiffHi", f"{100 * d['hi']:+.1f}")
+        if h.get("skip_same_author"):
+            xa = h["skip_same_author"]
+            for tag, k in [("ROne", "jinx_r1_full"), ("RFive", "jinx_r5_full"), ("LinkROne", "link_r1_full")]:
+                nm(pre + "xa" + tag, dec(xa[k]))
+            for tag, k in [("Flag", "jinx_warn_dup_full"), ("FAR", "jinx_warn_neg_full"), ("LinkFAR", "link_warn_neg_full")]:
+                nm(pre + "xa" + tag, pct(xa[k])); nm(pre + "xa" + tag + "K", xa[k]["k"])
+                nm(pre + "xa" + tag + "Lo", f"{100 * xa[k]['lo']:.0f}"); nm(pre + "xa" + tag + "Hi", f"{100 * xa[k]['hi']:.0f}")
+            for x in xa["sweep_full"]:
+                if x["t"] == 0.3:
+                    nm(pre + "xaFlagThirty", pct(x["flag_dup"])); nm(pre + "xaFARThirtyK", x["warn_clean"]["k"])
         for x in h["sweep_full"]:
+            if x["t"] == 0.3:
+                nm(pre + "FlagThirty", pct(x["flag_dup"])); nm(pre + "FARThirtyK", x["warn_clean"]["k"])
             if x["t"] == 0.9:
                 nm(pre + "FlagNinety", pct(x["flag_dup"])); nm(pre + "FARNinety", pct(x["warn_clean"]))
     repos = [k for k in HS if k not in ("pooled", "openclaw/openclaw")]
