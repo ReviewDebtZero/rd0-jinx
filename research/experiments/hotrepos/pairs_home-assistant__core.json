@@ -1,0 +1,946 @@
+[
+{
+"repo": "home-assistant/core",
+"closed": 167022,
+"kept": 167026,
+"phrase": "in favor of",
+"commenter": "HarlemSquirrel",
+"comment_at": "2026-04-01T04:40:32Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 167518,
+"kept": 167283,
+"phrase": "duplicate of",
+"commenter": "Danielhiversen",
+"comment_at": "2026-04-06T14:49:47Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 167651,
+"kept": 168309,
+"phrase": "in favor of",
+"commenter": "StefCoene",
+"comment_at": "2026-05-15T20:15:31Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 167691,
+"kept": 168085,
+"phrase": "replaced by",
+"commenter": "RaHehl",
+"comment_at": "2026-04-13T08:52:57Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 167925,
+"kept": 167927,
+"phrase": "in favor of",
+"commenter": "justanotherariel",
+"comment_at": "2026-04-10T18:03:45Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 168191,
+"kept": 181953,
+"phrase": "in favor of",
+"commenter": "Mattheinrichs",
+"comment_at": "2026-09-11T14:13:41Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 168261,
+"kept": 168747,
+"phrase": "in favor of",
+"commenter": "jhenkens",
+"comment_at": "2026-04-22T03:24:24Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 168541,
+"kept": 168352,
+"phrase": "duplicate of",
+"commenter": "frenck",
+"comment_at": "2026-04-19T13:12:22Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 168569,
+"kept": 165739,
+"phrase": "in favour of",
+"commenter": "optimusbasti",
+"comment_at": "2026-04-27T07:27:31Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 168592,
+"kept": 165739,
+"phrase": "in favor of",
+"commenter": "optimusbasti",
+"comment_at": "2026-04-26T07:28:38Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 169005,
+"kept": 169001,
+"phrase": "duplicate of",
+"commenter": "PaulCavill",
+"comment_at": "2026-06-08T06:08:35Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 169072,
+"kept": 169258,
+"phrase": "in favor of",
+"commenter": "justanotherariel",
+"comment_at": "2026-04-27T08:19:57Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 169212,
+"kept": 169000,
+"phrase": "in favor of",
+"commenter": "gjohansson-ST",
+"comment_at": "2026-05-10T17:46:57Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 169289,
+"kept": 169240,
+"phrase": "duplicate of",
+"commenter": "MartinHjelmare",
+"comment_at": "2026-04-27T15:20:29Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 169394,
+"kept": 169402,
+"phrase": "in favor of",
+"commenter": "abmantis",
+"comment_at": "2026-04-29T09:57:11Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 169694,
+"kept": 169782,
+"phrase": "superseded by",
+"commenter": "shbatm",
+"comment_at": "2026-05-05T09:34:20Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 169747,
+"kept": 171814,
+"phrase": "in favor of",
+"commenter": "emontnemery",
+"comment_at": "2026-05-22T06:08:49Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 170446,
+"kept": 173301,
+"phrase": "superseded by",
+"commenter": "chemelli74",
+"comment_at": "2026-06-09T09:07:50Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 170908,
+"kept": 168891,
+"phrase": "duplicate of",
+"commenter": "kynai-labs",
+"comment_at": "2026-05-16T14:51:25Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 171031,
+"kept": 171038,
+"phrase": "superseded by",
+"commenter": "L0rdCha0s",
+"comment_at": "2026-05-17T21:51:33Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 171459,
+"kept": 171633,
+"phrase": "in favor of",
+"commenter": "rosch100",
+"comment_at": "2026-05-20T20:50:42Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 171620,
+"kept": 171622,
+"phrase": "in favor of",
+"commenter": "frenck",
+"comment_at": "2026-05-20T18:45:51Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 171888,
+"kept": 182868,
+"phrase": "replaced by",
+"commenter": "h0tw1r3",
+"comment_at": "2026-09-21T16:08:12Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172069,
+"kept": 172083,
+"phrase": "superseded by",
+"commenter": "lextiz",
+"comment_at": "2026-05-24T18:10:54Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172080,
+"kept": 172471,
+"phrase": "superseded by",
+"commenter": "chemelli74",
+"comment_at": "2026-05-28T17:59:42Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172083,
+"kept": 172084,
+"phrase": "superseded by",
+"commenter": "lextiz",
+"comment_at": "2026-05-24T18:23:22Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172195,
+"kept": 145005,
+"phrase": "duplicate of",
+"commenter": "mback2k",
+"comment_at": "2026-05-25T21:04:08Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172254,
+"kept": 177403,
+"phrase": "in favor of",
+"commenter": "emontnemery",
+"comment_at": "2026-07-28T05:38:02Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172345,
+"kept": 172893,
+"phrase": "duplicate of",
+"commenter": "MartinHjelmare",
+"comment_at": "2026-06-11T11:09:29Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172387,
+"kept": 172564,
+"phrase": "same as",
+"commenter": "epinethrone",
+"comment_at": "2026-06-03T17:10:23Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172555,
+"kept": 172660,
+"phrase": "in favor of",
+"commenter": "jbouwh",
+"comment_at": "2026-05-31T13:09:12Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172760,
+"kept": 173776,
+"phrase": "superseded by",
+"commenter": "lackas",
+"comment_at": "2026-08-26T16:27:33Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 172939,
+"kept": 174112,
+"phrase": "replaced by",
+"commenter": "Dellle",
+"comment_at": "2026-06-17T08:20:56Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 173133,
+"kept": 174506,
+"phrase": "superseded by",
+"commenter": "proglottis",
+"comment_at": "2026-07-03T05:24:54Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 173288,
+"kept": 173315,
+"phrase": "superseded by",
+"commenter": "RaHehl",
+"comment_at": "2026-06-08T21:26:10Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 173351,
+"kept": 173558,
+"phrase": "replaced by",
+"commenter": "Johnson145",
+"comment_at": "2026-06-14T12:45:33Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 173420,
+"kept": 173433,
+"phrase": "in favor of",
+"commenter": "mtandersson",
+"comment_at": "2026-06-10T10:02:17Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174105,
+"kept": 173899,
+"phrase": "duplicate of",
+"commenter": "frenck",
+"comment_at": "2026-06-17T05:42:42Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174235,
+"kept": 175805,
+"phrase": "in favor of",
+"commenter": "mback2k",
+"comment_at": "2026-07-11T21:12:08Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174322,
+"kept": 174330,
+"phrase": "in favor of",
+"commenter": "tronikos",
+"comment_at": "2026-06-22T06:35:47Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174456,
+"kept": 174496,
+"phrase": "replaced by",
+"commenter": "catsmanac",
+"comment_at": "2026-06-22T20:39:02Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174492,
+"kept": 174493,
+"phrase": "in favor of",
+"commenter": "mosandlt",
+"comment_at": "2026-06-22T20:18:55Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174578,
+"kept": 174172,
+"phrase": "superseded by",
+"commenter": "sirfergy",
+"comment_at": "2026-06-23T23:35:26Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174588,
+"kept": 175088,
+"phrase": "superseded by",
+"commenter": "rubempoli",
+"comment_at": "2026-06-29T05:00:51Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 174683,
+"kept": 174690,
+"phrase": "superseded by",
+"commenter": "Shulyaka",
+"comment_at": "2026-07-01T07:33:33Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 175185,
+"kept": 175169,
+"phrase": "duplicate of",
+"commenter": "epenet",
+"comment_at": "2026-06-30T07:53:29Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 175275,
+"kept": 175256,
+"phrase": "duplicate of",
+"commenter": "astrandb",
+"comment_at": "2026-07-01T13:31:43Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 175306,
+"kept": 171121,
+"phrase": "duplicate of",
+"commenter": "foXaCe",
+"comment_at": "2026-07-01T20:51:30Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 175833,
+"kept": 175819,
+"phrase": "duplicate of",
+"commenter": "iMicknl",
+"comment_at": "2026-07-07T07:59:49Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 176000,
+"kept": 176381,
+"phrase": "superseded by",
+"commenter": "epenet",
+"comment_at": "2026-07-13T12:00:15Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 176001,
+"kept": 176110,
+"phrase": "superseded by",
+"commenter": "epenet",
+"comment_at": "2026-07-09T15:49:26Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 176142,
+"kept": 175388,
+"phrase": "superseded by",
+"commenter": "nate-in-hutch",
+"comment_at": "2026-07-09T18:11:22Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 176633,
+"kept": 175119,
+"phrase": "in favor of",
+"commenter": "frbuceta",
+"comment_at": "2026-07-17T08:11:42Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 176803,
+"kept": 176865,
+"phrase": "in favor of",
+"commenter": "ctaylor86",
+"comment_at": "2026-07-20T00:34:51Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 176986,
+"kept": 177158,
+"phrase": "superseded by",
+"commenter": "emontnemery",
+"comment_at": "2026-07-27T16:21:49Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177089,
+"kept": 177092,
+"phrase": "superseded by",
+"commenter": "NewFuture",
+"comment_at": "2026-07-22T20:44:34Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177117,
+"kept": 177440,
+"phrase": "in favor of",
+"commenter": "emontnemery",
+"comment_at": "2026-07-28T08:14:07Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177163,
+"kept": 178805,
+"phrase": "superseded by",
+"commenter": "Swamp-Ig",
+"comment_at": "2026-08-12T13:10:23Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177218,
+"kept": 179623,
+"phrase": "same as",
+"commenter": "lboue",
+"comment_at": "2026-08-23T21:00:18Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177451,
+"kept": 177268,
+"phrase": "duplicate of",
+"commenter": "MartinHjelmare",
+"comment_at": "2026-07-29T11:46:03Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177563,
+"kept": 183070,
+"phrase": "superseded by",
+"commenter": "iluvdata",
+"comment_at": "2026-09-24T22:07:59Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177635,
+"kept": 177638,
+"phrase": "in favor of",
+"commenter": "agners",
+"comment_at": "2026-07-30T12:41:07Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 177872,
+"kept": 178161,
+"phrase": "replaced by",
+"commenter": "abmantis",
+"comment_at": "2026-08-04T14:21:05Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 178071,
+"kept": 178111,
+"phrase": "superseded by",
+"commenter": "Bre77",
+"comment_at": "2026-08-03T20:46:57Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 178250,
+"kept": 177924,
+"phrase": "duplicate of",
+"commenter": "dontinelli",
+"comment_at": "2026-08-05T14:06:53Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179140,
+"kept": 179353,
+"phrase": "superseded by",
+"commenter": "Olen",
+"comment_at": "2026-08-17T06:44:08Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179246,
+"kept": 181184,
+"phrase": "superseded by",
+"commenter": "chemelli74",
+"comment_at": "2026-09-03T12:37:50Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179253,
+"kept": 131945,
+"phrase": "in favor of",
+"commenter": "alexbacchin",
+"comment_at": "2026-08-16T00:33:09Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179259,
+"kept": 179443,
+"phrase": "duplicate of",
+"commenter": "sankalpsthakur",
+"comment_at": "2026-08-19T19:39:20Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179271,
+"kept": 179103,
+"phrase": "superseded by",
+"commenter": "kayl-codes",
+"comment_at": "2026-08-16T23:04:33Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179330,
+"kept": 179364,
+"phrase": "superseded by",
+"commenter": "Olen",
+"comment_at": "2026-08-17T12:29:17Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179343,
+"kept": 179364,
+"phrase": "superseded by",
+"commenter": "enzo2",
+"comment_at": "2026-08-17T11:22:47Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179400,
+"kept": 179541,
+"phrase": "superseded by",
+"commenter": "balloobbot",
+"comment_at": "2026-08-19T21:17:07Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179413,
+"kept": 179713,
+"phrase": "in favour of",
+"commenter": "arturpragacz",
+"comment_at": "2026-08-21T14:05:35Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179512,
+"kept": 188339,
+"phrase": "superseded by",
+"commenter": "mib1185",
+"comment_at": "2026-10-25T20:58:46Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 179915,
+"kept": 179938,
+"phrase": "superseded by",
+"commenter": "bflowers",
+"comment_at": "2026-08-23T21:46:09Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 180293,
+"kept": 180296,
+"phrase": "superseded by",
+"commenter": "davibe",
+"comment_at": "2026-08-26T15:32:52Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 180322,
+"kept": 180325,
+"phrase": "in favor of",
+"commenter": "darkrain-nl",
+"comment_at": "2026-08-26T18:31:36Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 180463,
+"kept": 180911,
+"phrase": "superseded by",
+"commenter": "Bre77",
+"comment_at": "2026-08-31T12:02:11Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 180716,
+"kept": 181058,
+"phrase": "in favour of",
+"commenter": "FezVrasta",
+"comment_at": "2026-09-02T07:54:16Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 181019,
+"kept": 181026,
+"phrase": "superseded by",
+"commenter": "tjhorner",
+"comment_at": "2026-09-01T18:16:39Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 181831,
+"kept": 182353,
+"phrase": "superseded by",
+"commenter": "RaHehl",
+"comment_at": "2026-09-18T10:07:03Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 181850,
+"kept": 182224,
+"phrase": "in favor of",
+"commenter": "derekcentrico",
+"comment_at": "2026-09-14T20:02:03Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 182380,
+"kept": 181860,
+"phrase": "duplicate of",
+"commenter": "arturpragacz",
+"comment_at": "2026-09-17T21:54:36Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 182627,
+"kept": 194457,
+"phrase": "superseded by",
+"commenter": "mrpasztoradam",
+"comment_at": "2026-11-25T12:03:18Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 182654,
+"kept": 182648,
+"phrase": "same as",
+"commenter": "erwindouna",
+"comment_at": "2026-09-19T05:49:53Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 182717,
+"kept": 182808,
+"phrase": "superseded by",
+"commenter": "benjaminkincses",
+"comment_at": "2026-10-13T20:17:26Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 183154,
+"kept": 187615,
+"phrase": "superseded by",
+"commenter": "rrooggiieerr",
+"comment_at": "2026-10-20T19:50:21Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 183542,
+"kept": 183479,
+"phrase": "in favor of",
+"commenter": "philippwaller",
+"comment_at": "2026-10-01T19:12:20Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 183805,
+"kept": 183371,
+"phrase": "duplicate of",
+"commenter": "Shulyaka",
+"comment_at": "2026-09-30T19:33:46Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 183825,
+"kept": 188415,
+"phrase": "in favor of",
+"commenter": "pkolbus",
+"comment_at": "2026-11-05T00:07:50Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 183898,
+"kept": 183906,
+"phrase": "superseded by",
+"commenter": "emontnemery",
+"comment_at": "2026-10-06T15:03:48Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 183995,
+"kept": 184006,
+"phrase": "replaced by",
+"commenter": "frenck",
+"comment_at": "2026-10-02T10:14:44Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 184383,
+"kept": 184162,
+"phrase": "duplicate of",
+"commenter": "epenet",
+"comment_at": "2026-10-06T06:39:15Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 184429,
+"kept": 184456,
+"phrase": "replaced by",
+"commenter": "epenet",
+"comment_at": "2026-10-08T13:22:02Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 184806,
+"kept": 186053,
+"phrase": "in favor of",
+"commenter": "DAB-LABS",
+"comment_at": "2026-10-12T21:56:31Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 184826,
+"kept": 184824,
+"phrase": "in favor of",
+"commenter": "bitcrumb",
+"comment_at": "2026-10-08T07:11:37Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 184850,
+"kept": 185922,
+"phrase": "in favor of",
+"commenter": "darkrain-nl",
+"comment_at": "2026-10-12T07:59:06Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 185134,
+"kept": 186242,
+"phrase": "superseded by",
+"commenter": "gjohansson-ST",
+"comment_at": "2026-10-15T17:19:19Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 185394,
+"kept": 185396,
+"phrase": "superseded by",
+"commenter": "jbouwh",
+"comment_at": "2026-10-09T11:22:18Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 185772,
+"kept": 186936,
+"phrase": "replaced by",
+"commenter": "elupus",
+"comment_at": "2026-10-18T13:05:31Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 185875,
+"kept": 185616,
+"phrase": "duplicate of",
+"commenter": "joostlek",
+"comment_at": "2026-10-12T11:21:45Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 185889,
+"kept": 185887,
+"phrase": "in favor of",
+"commenter": "jmarteaga2",
+"comment_at": "2026-10-11T22:40:59Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 185974,
+"kept": 186105,
+"phrase": "in favor of",
+"commenter": "emontnemery",
+"comment_at": "2026-10-13T09:23:12Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 185975,
+"kept": 186105,
+"phrase": "in favor of",
+"commenter": "emontnemery",
+"comment_at": "2026-10-13T09:23:07Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 187779,
+"kept": 187762,
+"phrase": "in favor of",
+"commenter": "faizansaiyed123",
+"comment_at": "2026-10-21T13:00:12Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 187940,
+"kept": 190499,
+"phrase": "replaced by",
+"commenter": "pleasantone",
+"comment_at": "2026-11-05T01:04:31Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 188092,
+"kept": 187963,
+"phrase": "duplicate of",
+"commenter": "arturpragacz",
+"comment_at": "2026-10-23T07:30:01Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 188339,
+"kept": 188883,
+"phrase": "superseded by",
+"commenter": "mib1185",
+"comment_at": "2026-10-28T22:13:19Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 188747,
+"kept": 188523,
+"phrase": "in favor of",
+"commenter": "Shulyaka",
+"comment_at": "2026-10-26T15:59:56Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 189520,
+"kept": 190126,
+"phrase": "in favor of",
+"commenter": "skynet01",
+"comment_at": "2026-11-20T23:17:36Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 189991,
+"kept": 189993,
+"phrase": "superseded by",
+"commenter": "epenet",
+"comment_at": "2026-11-02T09:28:19Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 190453,
+"kept": 190808,
+"phrase": "in favor of",
+"commenter": "tronikos",
+"comment_at": "2026-11-06T07:20:52Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 190730,
+"kept": 193752,
+"phrase": "superseded by",
+"commenter": "allenporter",
+"comment_at": "2026-11-24T14:57:13Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 190731,
+"kept": 193752,
+"phrase": "superseded by",
+"commenter": "allenporter",
+"comment_at": "2026-11-24T14:58:08Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 192388,
+"kept": 192395,
+"phrase": "in favor of",
+"commenter": "lboue",
+"comment_at": "2026-11-13T05:33:57Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 192845,
+"kept": 193752,
+"phrase": "superseded by",
+"commenter": "allenporter",
+"comment_at": "2026-11-24T14:59:08Z"
+},
+{
+"repo": "home-assistant/core",
+"closed": 194923,
+"kept": 194514,
+"phrase": "duplicate of",
+"commenter": "olliemaller",
+"comment_at": "2026-11-27T04:13:23Z"
+}
+]

@@ -1,0 +1,4410 @@
+[
+{
+"repo": "vllm-project/vllm",
+"closed": 38688,
+"kept": 53064,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-08-20T06:51:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 38821,
+"kept": 43305,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-06-09T16:14:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 38823,
+"kept": 38835,
+"phrase": "replaced by",
+"commenter": "IwakuraRein",
+"comment_at": "2026-04-02T17:57:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39011,
+"kept": 41532,
+"phrase": "superseded by",
+"commenter": "lashahub",
+"comment_at": "2026-06-25T23:13:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39042,
+"kept": 39634,
+"phrase": "superseded by",
+"commenter": "voipmonitor",
+"comment_at": "2026-04-13T01:04:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39055,
+"kept": 40783,
+"phrase": "superseded by",
+"commenter": "ExtReMLapin",
+"comment_at": "2026-04-25T15:53:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39127,
+"kept": 51973,
+"phrase": "in favor of",
+"commenter": "Bortlesboat",
+"comment_at": "2026-11-17T00:52:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39138,
+"kept": 45553,
+"phrase": "in favor of",
+"commenter": "SuperMarioYL",
+"comment_at": "2026-07-17T02:03:40Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39316,
+"kept": 50210,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-07-29T11:43:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39460,
+"kept": 40281,
+"phrase": "in favor of",
+"commenter": "lesj0610",
+"comment_at": "2026-04-19T10:54:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39470,
+"kept": 39471,
+"phrase": "superseded by",
+"commenter": "ianliuy",
+"comment_at": "2026-04-12T00:18:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39629,
+"kept": 34744,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-08-25T11:04:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39689,
+"kept": 42083,
+"phrase": "in favor of",
+"commenter": "Harry-Chen",
+"comment_at": "2026-05-29T06:37:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39748,
+"kept": 41457,
+"phrase": "in favor of",
+"commenter": "jhsmith409",
+"comment_at": "2026-05-01T11:39:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39794,
+"kept": 40473,
+"phrase": "in favor of",
+"commenter": "NickLucche",
+"comment_at": "2026-04-23T07:42:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39836,
+"kept": 39939,
+"phrase": "in favor of",
+"commenter": "JartX",
+"comment_at": "2026-04-16T11:43:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39918,
+"kept": 34370,
+"phrase": "in favor of",
+"commenter": "TheCodeWrangler",
+"comment_at": "2026-05-19T13:48:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39924,
+"kept": 46189,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-07-10T14:17:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39933,
+"kept": 42235,
+"phrase": "superseded by",
+"commenter": "mgoin",
+"comment_at": "2026-06-22T21:38:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 39962,
+"kept": 39666,
+"phrase": "in favor of",
+"commenter": "r266-tech",
+"comment_at": "2026-04-23T10:20:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40077,
+"kept": 42848,
+"phrase": "superseded by",
+"commenter": "Harry-Chen",
+"comment_at": "2026-05-27T01:51:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40101,
+"kept": 40102,
+"phrase": "superseded by",
+"commenter": "aaronlab",
+"comment_at": "2026-04-17T16:18:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40112,
+"kept": 40010,
+"phrase": "in favor of",
+"commenter": "chaunceyjiang",
+"comment_at": "2026-04-20T08:35:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40157,
+"kept": 40731,
+"phrase": "in favor of",
+"commenter": "NickLucche",
+"comment_at": "2026-05-06T15:14:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40300,
+"kept": 39801,
+"phrase": "superseded by",
+"commenter": "Bortlesboat",
+"comment_at": "2026-04-30T17:50:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40341,
+"kept": 39999,
+"phrase": "duplicate of",
+"commenter": "Rohan138",
+"comment_at": "2026-04-29T18:35:45Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40361,
+"kept": 45295,
+"phrase": "superseded by",
+"commenter": "noonghunna",
+"comment_at": "2026-06-12T23:47:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40369,
+"kept": 40840,
+"phrase": "in favor of",
+"commenter": "markmc",
+"comment_at": "2026-04-27T08:39:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40436,
+"kept": 44282,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-06-04T09:53:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40439,
+"kept": 40438,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-04-21T07:37:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40541,
+"kept": 40193,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-04-21T19:16:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40563,
+"kept": 41050,
+"phrase": "replaced by",
+"commenter": "mgoin",
+"comment_at": "2026-06-01T15:36:02Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40596,
+"kept": 42585,
+"phrase": "replaced by",
+"commenter": "mgoin",
+"comment_at": "2026-06-02T15:05:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40625,
+"kept": 42050,
+"phrase": "superseded by",
+"commenter": "hickeyma",
+"comment_at": "2026-05-08T09:37:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40633,
+"kept": 40835,
+"phrase": "in favor of",
+"commenter": "JartX",
+"comment_at": "2026-05-25T10:35:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40706,
+"kept": 42637,
+"phrase": "in favor of",
+"commenter": "lesj0610",
+"comment_at": "2026-05-14T12:37:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40783,
+"kept": 45413,
+"phrase": "superseded by",
+"commenter": "ExtReMLapin",
+"comment_at": "2026-06-16T11:37:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40785,
+"kept": 40861,
+"phrase": "superseded by",
+"commenter": "ExtReMLapin",
+"comment_at": "2026-04-25T05:00:58Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40787,
+"kept": 40861,
+"phrase": "superseded by",
+"commenter": "ExtReMLapin",
+"comment_at": "2026-04-25T05:00:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40798,
+"kept": 44053,
+"phrase": "superseded by",
+"commenter": "Bot1822",
+"comment_at": "2026-05-30T06:41:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40836,
+"kept": 40837,
+"phrase": "superseded by",
+"commenter": "furionw",
+"comment_at": "2026-04-24T21:34:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40889,
+"kept": 40909,
+"phrase": "in favor of",
+"commenter": "ChuanLi1101",
+"comment_at": "2026-07-15T06:09:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40892,
+"kept": 40909,
+"phrase": "in favor of",
+"commenter": "ChuanLi1101",
+"comment_at": "2026-07-15T06:09:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40929,
+"kept": 40991,
+"phrase": "superseded by",
+"commenter": "wtdcode",
+"comment_at": "2026-10-18T14:55:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40939,
+"kept": 49375,
+"phrase": "in favor of",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-08-07T17:31:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 40974,
+"kept": 44436,
+"phrase": "in favor of",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-06-03T18:11:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41020,
+"kept": 41713,
+"phrase": "superseded by",
+"commenter": "frida-andersson",
+"comment_at": "2026-05-11T08:53:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41044,
+"kept": 40269,
+"phrase": "duplicate of",
+"commenter": "benchislett",
+"comment_at": "2026-04-29T20:16:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41079,
+"kept": 30614,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-05-19T04:36:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41136,
+"kept": 3,
+"phrase": "same as",
+"commenter": "ghpu",
+"comment_at": "2026-05-06T11:53:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41158,
+"kept": 41268,
+"phrase": "in favor of",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-04-29T19:03:53Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41213,
+"kept": 41357,
+"phrase": "superseded by",
+"commenter": "bugkeep",
+"comment_at": "2026-04-30T09:26:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41226,
+"kept": 41175,
+"phrase": "duplicate of",
+"commenter": "Rohan138",
+"comment_at": "2026-04-29T16:10:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41317,
+"kept": 37128,
+"phrase": "superseded by",
+"commenter": "demian-overflow",
+"comment_at": "2026-05-17T22:12:58Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41330,
+"kept": 39136,
+"phrase": "in favor of",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-04-30T06:25:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41497,
+"kept": 42637,
+"phrase": "in favor of",
+"commenter": "lesj0610",
+"comment_at": "2026-05-14T12:37:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41731,
+"kept": 44009,
+"phrase": "superseded by",
+"commenter": "viktorpusTT",
+"comment_at": "2026-06-12T12:58:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41760,
+"kept": 41816,
+"phrase": "superseded by",
+"commenter": "frida-andersson",
+"comment_at": "2026-05-06T15:40:53Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41810,
+"kept": 41856,
+"phrase": "superseded by",
+"commenter": "frida-andersson",
+"comment_at": "2026-05-06T18:54:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41850,
+"kept": 46132,
+"phrase": "in favor of",
+"commenter": "fede-kamel",
+"comment_at": "2026-07-06T03:20:20Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41863,
+"kept": 41853,
+"phrase": "in favor of",
+"commenter": "AineshSootha",
+"comment_at": "2026-05-06T20:58:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41941,
+"kept": 46483,
+"phrase": "in favor of",
+"commenter": "varun-sundar-rabindranath",
+"comment_at": "2026-06-28T13:38:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 41952,
+"kept": 56843,
+"phrase": "superseded by",
+"commenter": "Aravind0403",
+"comment_at": "2026-09-15T02:09:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42029,
+"kept": 42637,
+"phrase": "superseded by",
+"commenter": "lesj0610",
+"comment_at": "2026-06-23T06:10:49Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42071,
+"kept": 49241,
+"phrase": "replaced by",
+"commenter": "mgoin",
+"comment_at": "2026-07-21T15:32:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42122,
+"kept": 43660,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-05-29T14:03:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42123,
+"kept": 2,
+"phrase": "same as",
+"commenter": "TheTom",
+"comment_at": "2026-05-09T02:51:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42208,
+"kept": 42197,
+"phrase": "duplicate of",
+"commenter": "SoluMilken",
+"comment_at": "2026-05-10T06:17:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42270,
+"kept": 46755,
+"phrase": "in favor of",
+"commenter": "amd-satre",
+"comment_at": "2026-08-24T17:45:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42294,
+"kept": 42509,
+"phrase": "superseded by",
+"commenter": "maeehart",
+"comment_at": "2026-05-13T09:09:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42312,
+"kept": 42315,
+"phrase": "duplicate of",
+"commenter": "markmc",
+"comment_at": "2026-05-12T10:46:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42440,
+"kept": 42566,
+"phrase": "superseded by",
+"commenter": "juhi10071998",
+"comment_at": "2026-05-13T19:32:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42466,
+"kept": 45737,
+"phrase": "superseded by",
+"commenter": "varun-sundar-rabindranath",
+"comment_at": "2026-06-15T21:15:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42503,
+"kept": 42342,
+"phrase": "duplicate of",
+"commenter": "jeejeelee",
+"comment_at": "2026-05-13T13:17:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42552,
+"kept": 35076,
+"phrase": "in favor of",
+"commenter": "eeerice",
+"comment_at": "2026-06-15T16:26:40Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42577,
+"kept": 47058,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-06-29T20:53:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42610,
+"kept": 45306,
+"phrase": "superseded by",
+"commenter": "mikekg",
+"comment_at": "2026-06-14T18:47:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42639,
+"kept": 38040,
+"phrase": "duplicate of",
+"commenter": "Isotr0py",
+"comment_at": "2026-05-14T15:50:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42678,
+"kept": 42585,
+"phrase": "in favor of",
+"commenter": "walterbm-cohere",
+"comment_at": "2026-05-26T18:37:37Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42693,
+"kept": 42694,
+"phrase": "superseded by",
+"commenter": "aoshen02",
+"comment_at": "2026-05-15T01:54:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42695,
+"kept": 42694,
+"phrase": "superseded by",
+"commenter": "aoshen02",
+"comment_at": "2026-05-15T01:54:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42704,
+"kept": 40727,
+"phrase": "duplicate of",
+"commenter": "benchislett",
+"comment_at": "2026-05-17T18:06:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42780,
+"kept": 42959,
+"phrase": "in favor of",
+"commenter": "ynachiket",
+"comment_at": "2026-05-24T23:23:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42835,
+"kept": 43442,
+"phrase": "superseded by",
+"commenter": "varjoranta",
+"comment_at": "2026-05-22T17:26:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42836,
+"kept": 43443,
+"phrase": "superseded by",
+"commenter": "varjoranta",
+"comment_at": "2026-05-22T17:26:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42853,
+"kept": 52805,
+"phrase": "superseded by",
+"commenter": "sfeng33",
+"comment_at": "2026-08-19T18:00:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42858,
+"kept": 42617,
+"phrase": "duplicate of",
+"commenter": "abinggo",
+"comment_at": "2026-05-17T04:23:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42872,
+"kept": 42766,
+"phrase": "in favor of",
+"commenter": "chfeng-cs",
+"comment_at": "2026-05-18T09:33:12Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42931,
+"kept": 44854,
+"phrase": "superseded by",
+"commenter": "liulanze",
+"comment_at": "2026-06-08T20:47:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42947,
+"kept": 41873,
+"phrase": "superseded by",
+"commenter": "izikgo",
+"comment_at": "2026-05-24T07:02:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 42997,
+"kept": 56685,
+"phrase": "in favor of",
+"commenter": "jinzhen-lin",
+"comment_at": "2026-09-14T03:26:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43003,
+"kept": 40923,
+"phrase": "in favor of",
+"commenter": "ubehera",
+"comment_at": "2026-05-25T05:51:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43007,
+"kept": 42926,
+"phrase": "in favor of",
+"commenter": "he-yufeng",
+"comment_at": "2026-05-20T04:41:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43066,
+"kept": 40344,
+"phrase": "duplicate of",
+"commenter": "simondanielsson",
+"comment_at": "2026-05-19T12:14:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43131,
+"kept": 44783,
+"phrase": "in favor of",
+"commenter": "Harry-Chen",
+"comment_at": "2026-06-11T12:16:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43155,
+"kept": 45003,
+"phrase": "superseded by",
+"commenter": "alexeldeib",
+"comment_at": "2026-06-12T16:50:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43184,
+"kept": 45229,
+"phrase": "superseded by",
+"commenter": "chaeminlim-mb",
+"comment_at": "2026-06-16T04:16:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43191,
+"kept": 43302,
+"phrase": "superseded by",
+"commenter": "manueldomke",
+"comment_at": "2026-05-21T09:41:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43246,
+"kept": 43243,
+"phrase": "duplicate of",
+"commenter": "Divyansh8321",
+"comment_at": "2026-05-20T20:42:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43280,
+"kept": 43155,
+"phrase": "in favor of",
+"commenter": "iOptimizeThings",
+"comment_at": "2026-05-21T16:42:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43288,
+"kept": 41791,
+"phrase": "duplicate of",
+"commenter": "pasta-paul",
+"comment_at": "2026-05-27T03:21:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43289,
+"kept": 43261,
+"phrase": "in favor of",
+"commenter": "haosdent",
+"comment_at": "2026-05-21T07:02:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43305,
+"kept": 47049,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-06-30T07:37:29Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43355,
+"kept": 52363,
+"phrase": "superseded by",
+"commenter": "A1c0r-Z",
+"comment_at": "2026-08-14T20:44:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43451,
+"kept": 43414,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-05-23T16:03:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43513,
+"kept": 43850,
+"phrase": "in favor of",
+"commenter": "willamhou",
+"comment_at": "2026-05-28T10:19:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43515,
+"kept": 43655,
+"phrase": "in favor of",
+"commenter": "plawanrath",
+"comment_at": "2026-05-26T15:06:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43526,
+"kept": 43424,
+"phrase": "in favor of",
+"commenter": "oneraghavan",
+"comment_at": "2026-05-25T09:03:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43551,
+"kept": 43550,
+"phrase": "duplicate of",
+"commenter": "robellliu-dev",
+"comment_at": "2026-05-25T03:04:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43621,
+"kept": 43298,
+"phrase": "duplicate of",
+"commenter": "HumphreySun98",
+"comment_at": "2026-06-12T03:02:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43649,
+"kept": 42691,
+"phrase": "duplicate of",
+"commenter": "QingZhou-YangHY",
+"comment_at": "2026-05-26T06:55:25Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43666,
+"kept": 41359,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-06-05T09:39:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43861,
+"kept": 43862,
+"phrase": "superseded by",
+"commenter": "Anai-Guo",
+"comment_at": "2026-07-26T16:34:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43934,
+"kept": 45216,
+"phrase": "in favor of",
+"commenter": "willamhou",
+"comment_at": "2026-06-11T04:12:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 43948,
+"kept": 43931,
+"phrase": "duplicate of",
+"commenter": "njhill",
+"comment_at": "2026-09-24T23:05:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44031,
+"kept": 60823,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-10-09T10:02:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44068,
+"kept": 43595,
+"phrase": "duplicate of",
+"commenter": "he-yufeng",
+"comment_at": "2026-06-04T19:31:37Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44125,
+"kept": 44207,
+"phrase": "superseded by",
+"commenter": "hclsys",
+"comment_at": "2026-06-17T02:18:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44134,
+"kept": 45003,
+"phrase": "superseded by",
+"commenter": "alexeldeib",
+"comment_at": "2026-06-12T16:50:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44143,
+"kept": 45166,
+"phrase": "superseded by",
+"commenter": "wjabbour",
+"comment_at": "2026-06-19T17:59:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44150,
+"kept": 44140,
+"phrase": "duplicate of",
+"commenter": "bbrowning",
+"comment_at": "2026-06-01T18:04:40Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44151,
+"kept": 46694,
+"phrase": "in favor of",
+"commenter": "njhill",
+"comment_at": "2026-07-09T08:06:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44163,
+"kept": 44140,
+"phrase": "duplicate of",
+"commenter": "bbrowning",
+"comment_at": "2026-06-01T18:05:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44192,
+"kept": 44266,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-06-02T14:45:55Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44240,
+"kept": 44140,
+"phrase": "duplicate of",
+"commenter": "bbrowning",
+"comment_at": "2026-06-01T18:05:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44272,
+"kept": 44345,
+"phrase": "in favor of",
+"commenter": "njhill",
+"comment_at": "2026-06-02T18:24:53Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44307,
+"kept": 41633,
+"phrase": "superseded by",
+"commenter": "wentian-byte",
+"comment_at": "2026-06-11T07:46:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44414,
+"kept": 45730,
+"phrase": "duplicate of",
+"commenter": "njhill",
+"comment_at": "2026-07-02T08:11:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44441,
+"kept": 44297,
+"phrase": "duplicate of",
+"commenter": "benchislett",
+"comment_at": "2026-06-26T15:08:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44491,
+"kept": 44498,
+"phrase": "in favor of",
+"commenter": "theherrovn",
+"comment_at": "2026-06-04T10:22:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44502,
+"kept": 45179,
+"phrase": "superseded by",
+"commenter": "tomeras91",
+"comment_at": "2026-06-11T14:51:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44739,
+"kept": 52706,
+"phrase": "superseded by",
+"commenter": "jlqibm",
+"comment_at": "2026-08-19T22:22:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44756,
+"kept": 44811,
+"phrase": "in favor of",
+"commenter": "he-yufeng",
+"comment_at": "2026-06-10T12:54:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44781,
+"kept": 44811,
+"phrase": "in favor of",
+"commenter": "he-yufeng",
+"comment_at": "2026-06-10T12:54:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44909,
+"kept": 40698,
+"phrase": "duplicate of",
+"commenter": "nicklasfrahm",
+"comment_at": "2026-07-25T12:55:02Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44913,
+"kept": 44888,
+"phrase": "same as",
+"commenter": "Etelis",
+"comment_at": "2026-06-09T04:39:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44927,
+"kept": 44993,
+"phrase": "superseded by",
+"commenter": "abmfy",
+"comment_at": "2026-08-13T09:20:20Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44932,
+"kept": 44044,
+"phrase": "in favor of",
+"commenter": "pavanimajety",
+"comment_at": "2026-06-16T20:18:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44957,
+"kept": 43305,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-06-09T16:14:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 44989,
+"kept": 45180,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-06-11T08:13:12Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45045,
+"kept": 45919,
+"phrase": "superseded by",
+"commenter": "hickeyma",
+"comment_at": "2026-06-23T07:44:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45050,
+"kept": 30614,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-08-10T09:12:29Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45083,
+"kept": 40912,
+"phrase": "in favor of",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-06-20T23:45:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45121,
+"kept": 45122,
+"phrase": "in favor of",
+"commenter": "Bluear7878",
+"comment_at": "2026-06-10T07:46:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45139,
+"kept": 44955,
+"phrase": "duplicate of",
+"commenter": "adhi29",
+"comment_at": "2026-06-12T04:51:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45160,
+"kept": 47058,
+"phrase": "superseded by",
+"commenter": "sudhirpol522",
+"comment_at": "2026-06-30T21:53:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45189,
+"kept": 44044,
+"phrase": "in favor of",
+"commenter": "sungsooha",
+"comment_at": "2026-06-17T21:02:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45202,
+"kept": 44431,
+"phrase": "duplicate of",
+"commenter": "njhill",
+"comment_at": "2026-06-12T05:36:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45208,
+"kept": 45508,
+"phrase": "in favor of",
+"commenter": "terafin",
+"comment_at": "2026-06-13T07:18:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45265,
+"kept": 42120,
+"phrase": "in favor of",
+"commenter": "waynehacking8",
+"comment_at": "2026-06-15T13:49:11Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45284,
+"kept": 47187,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-07-28T10:33:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45314,
+"kept": 44747,
+"phrase": "superseded by",
+"commenter": "jatseng-ai",
+"comment_at": "2026-06-11T23:21:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45337,
+"kept": 45879,
+"phrase": "in favor of",
+"commenter": "waynehacking8",
+"comment_at": "2026-06-17T14:23:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45339,
+"kept": 45366,
+"phrase": "in favor of",
+"commenter": "harjothkhara",
+"comment_at": "2026-06-16T04:33:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45363,
+"kept": 45490,
+"phrase": "superseded by",
+"commenter": "AlejandroParedesLT",
+"comment_at": "2026-07-05T05:11:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45386,
+"kept": 59324,
+"phrase": "in favor of",
+"commenter": "Sunt-ing",
+"comment_at": "2026-10-02T22:16:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45426,
+"kept": 46514,
+"phrase": "superseded by",
+"commenter": "drakosha",
+"comment_at": "2026-07-05T16:10:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45427,
+"kept": 45588,
+"phrase": "superseded by",
+"commenter": "m4r1k",
+"comment_at": "2026-06-16T08:21:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45430,
+"kept": 49252,
+"phrase": "in favor of",
+"commenter": "he-yufeng",
+"comment_at": "2026-08-24T15:44:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45453,
+"kept": 45526,
+"phrase": "duplicate of",
+"commenter": "terafin",
+"comment_at": "2026-06-26T06:16:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45506,
+"kept": 44074,
+"phrase": "duplicate of",
+"commenter": "terafin",
+"comment_at": "2026-06-13T07:11:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45523,
+"kept": 45576,
+"phrase": "in favor of",
+"commenter": "Sugumaran-Balasubramaniyan",
+"comment_at": "2026-06-14T11:07:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45583,
+"kept": 45073,
+"phrase": "superseded by",
+"commenter": "seongyun1104",
+"comment_at": "2026-06-14T13:04:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45584,
+"kept": 2,
+"phrase": "in favor of",
+"commenter": "seongyun1104",
+"comment_at": "2026-06-25T09:28:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45754,
+"kept": 57414,
+"phrase": "superseded by",
+"commenter": "waynehacking8",
+"comment_at": "2026-09-19T08:37:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45786,
+"kept": 46080,
+"phrase": "in favor of",
+"commenter": "mawong-amd",
+"comment_at": "2026-06-18T17:15:22Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45942,
+"kept": 46419,
+"phrase": "duplicate of",
+"commenter": "YukioZzz",
+"comment_at": "2026-06-25T03:55:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 45976,
+"kept": 43461,
+"phrase": "in favor of",
+"commenter": "aserputov",
+"comment_at": "2026-06-23T23:28:02Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46079,
+"kept": 45877,
+"phrase": "in favor of",
+"commenter": "qu0b",
+"comment_at": "2026-06-18T20:21:14Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46086,
+"kept": 46535,
+"phrase": "in favor of",
+"commenter": "yewentao256",
+"comment_at": "2026-06-24T14:18:57Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46100,
+"kept": 46176,
+"phrase": "superseded by",
+"commenter": "djramic",
+"comment_at": "2026-06-22T15:37:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46145,
+"kept": 46178,
+"phrase": "in favor of",
+"commenter": "Stardust-minus",
+"comment_at": "2026-06-19T20:58:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46194,
+"kept": 40698,
+"phrase": "in favor of",
+"commenter": "nicklasfrahm",
+"comment_at": "2026-07-25T12:52:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46226,
+"kept": 56012,
+"phrase": "superseded by",
+"commenter": "ClancyBuf",
+"comment_at": "2026-09-09T05:28:11Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46246,
+"kept": 46225,
+"phrase": "duplicate of",
+"commenter": "bbrowning",
+"comment_at": "2026-06-20T20:11:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46258,
+"kept": 46231,
+"phrase": "in favor of",
+"commenter": "jashwanth-reddy-g",
+"comment_at": "2026-06-21T14:25:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46302,
+"kept": 46304,
+"phrase": "superseded by",
+"commenter": "DHIWAHAR-K",
+"comment_at": "2026-06-21T20:26:45Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46334,
+"kept": 46807,
+"phrase": "superseded by",
+"commenter": "llying-001",
+"comment_at": "2026-07-01T02:47:37Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46372,
+"kept": 46253,
+"phrase": "same as",
+"commenter": "DoctorMasterNewb",
+"comment_at": "2026-06-30T00:19:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46413,
+"kept": 46563,
+"phrase": "superseded by",
+"commenter": "Rohan138",
+"comment_at": "2026-06-24T16:58:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46430,
+"kept": 46420,
+"phrase": "in favor of",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-06-23T14:58:53Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46597,
+"kept": 58146,
+"phrase": "superseded by",
+"commenter": "vorapolsiloai",
+"comment_at": "2026-09-22T12:38:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46646,
+"kept": 53183,
+"phrase": "in favor of",
+"commenter": "yewentao256",
+"comment_at": "2026-08-27T19:30:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46664,
+"kept": 46122,
+"phrase": "in favor of",
+"commenter": "Rohan138",
+"comment_at": "2026-06-30T17:00:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46791,
+"kept": 46780,
+"phrase": "in favor of",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-06-26T17:43:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46903,
+"kept": 47055,
+"phrase": "in favor of",
+"commenter": "yewentao256",
+"comment_at": "2026-07-01T15:34:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46916,
+"kept": 46894,
+"phrase": "duplicate of",
+"commenter": "HumphreySun98",
+"comment_at": "2026-06-27T13:45:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46955,
+"kept": 46958,
+"phrase": "in favor of",
+"commenter": "varun-sundar-rabindranath",
+"comment_at": "2026-06-28T14:44:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46959,
+"kept": 50358,
+"phrase": "superseded by",
+"commenter": "yinli-systems",
+"comment_at": "2026-08-10T13:30:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 46991,
+"kept": 46986,
+"phrase": "in favor of",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-06-29T16:37:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47068,
+"kept": 47015,
+"phrase": "superseded by",
+"commenter": "sfeng33",
+"comment_at": "2026-06-29T20:45:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47108,
+"kept": 47814,
+"phrase": "in favor of",
+"commenter": "mgoin",
+"comment_at": "2026-10-20T20:18:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47109,
+"kept": 60167,
+"phrase": "in favor of",
+"commenter": "mgoin",
+"comment_at": "2026-10-20T18:47:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47293,
+"kept": 47589,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-07-06T10:49:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47307,
+"kept": 47313,
+"phrase": "in favor of",
+"commenter": "hhk7734",
+"comment_at": "2026-07-01T16:57:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47313,
+"kept": 60251,
+"phrase": "superseded by",
+"commenter": "hickeyma",
+"comment_at": "2026-10-07T10:29:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47354,
+"kept": 47318,
+"phrase": "superseded by",
+"commenter": "jethac",
+"comment_at": "2026-07-13T04:38:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47373,
+"kept": 48481,
+"phrase": "superseded by",
+"commenter": "njhill",
+"comment_at": "2026-08-06T14:51:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47391,
+"kept": 47854,
+"phrase": "superseded by",
+"commenter": "tanpinsiang",
+"comment_at": "2026-07-07T16:40:12Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47449,
+"kept": 45877,
+"phrase": "superseded by",
+"commenter": "ormandj",
+"comment_at": "2026-07-04T01:59:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47491,
+"kept": 47782,
+"phrase": "in favor of",
+"commenter": "Xuan-yi-yan",
+"comment_at": "2026-07-10T00:20:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47513,
+"kept": 47808,
+"phrase": "in favor of",
+"commenter": "olka",
+"comment_at": "2026-07-18T20:44:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47585,
+"kept": 56497,
+"phrase": "in favor of",
+"commenter": "KasraBashirioskooei",
+"comment_at": "2026-09-19T12:43:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47627,
+"kept": 48241,
+"phrase": "in favor of",
+"commenter": "orestis-z",
+"comment_at": "2026-07-17T13:43:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47665,
+"kept": 59081,
+"phrase": "in favor of",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-09-28T18:45:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47717,
+"kept": 47627,
+"phrase": "duplicate of",
+"commenter": "Soyaazz",
+"comment_at": "2026-07-06T09:24:12Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47719,
+"kept": 52901,
+"phrase": "in favor of",
+"commenter": "mjkvaak-amd",
+"comment_at": "2026-08-19T07:42:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47795,
+"kept": 47564,
+"phrase": "duplicate of",
+"commenter": "aoright",
+"comment_at": "2026-07-07T01:39:49Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47805,
+"kept": 47493,
+"phrase": "in favor of",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-07-08T21:59:11Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47816,
+"kept": 44455,
+"phrase": "superseded by",
+"commenter": "tianmu-li",
+"comment_at": "2026-07-13T06:22:14Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47824,
+"kept": 47804,
+"phrase": "duplicate of",
+"commenter": "jeejeelee",
+"comment_at": "2026-07-07T06:39:11Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 47875,
+"kept": 47892,
+"phrase": "in favor of",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-07-07T16:14:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48081,
+"kept": 50210,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-07-29T08:48:22Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48104,
+"kept": 41131,
+"phrase": "superseded by",
+"commenter": "Diwak4r",
+"comment_at": "2026-07-30T06:32:53Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48141,
+"kept": 50297,
+"phrase": "replaced by",
+"commenter": "njhill",
+"comment_at": "2026-07-29T16:56:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48163,
+"kept": 48161,
+"phrase": "replaced by",
+"commenter": "mgoin",
+"comment_at": "2026-07-09T20:19:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48181,
+"kept": 48186,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-07-09T22:38:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48182,
+"kept": 48186,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-07-09T22:38:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48183,
+"kept": 48186,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-07-09T22:38:06Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48184,
+"kept": 48186,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-07-09T22:38:09Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48185,
+"kept": 48186,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-07-09T22:38:11Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48199,
+"kept": 56603,
+"phrase": "in favor of",
+"commenter": "waynehacking8",
+"comment_at": "2026-10-17T15:22:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48226,
+"kept": 46757,
+"phrase": "duplicate of",
+"commenter": "fxmarty-amd",
+"comment_at": "2026-07-10T11:03:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48248,
+"kept": 50484,
+"phrase": "superseded by",
+"commenter": "davidjpyu",
+"comment_at": "2026-11-09T18:52:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48263,
+"kept": 53360,
+"phrase": "superseded by",
+"commenter": "dmvevents",
+"comment_at": "2026-08-22T07:19:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48270,
+"kept": 52706,
+"phrase": "superseded by",
+"commenter": "daviswer",
+"comment_at": "2026-08-18T07:20:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48356,
+"kept": 35305,
+"phrase": "duplicate of",
+"commenter": "aoshen02",
+"comment_at": "2026-07-11T14:30:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48389,
+"kept": 48464,
+"phrase": "superseded by",
+"commenter": "lokic233",
+"comment_at": "2026-07-13T05:16:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48392,
+"kept": 56723,
+"phrase": "superseded by",
+"commenter": "drakosha",
+"comment_at": "2026-09-27T11:23:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48404,
+"kept": 50302,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-07-31T15:55:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48424,
+"kept": 48500,
+"phrase": "in favor of",
+"commenter": "yewentao256",
+"comment_at": "2026-07-13T15:13:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48509,
+"kept": 48515,
+"phrase": "superseded by",
+"commenter": "ErenAta16",
+"comment_at": "2026-07-13T22:48:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48537,
+"kept": 48047,
+"phrase": "in favor of",
+"commenter": "yewentao256",
+"comment_at": "2026-07-13T22:46:09Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48556,
+"kept": 47814,
+"phrase": "duplicate of",
+"commenter": "mgoin",
+"comment_at": "2026-10-20T20:18:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48573,
+"kept": 48574,
+"phrase": "superseded by",
+"commenter": "morluto",
+"comment_at": "2026-07-14T06:52:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48609,
+"kept": 48631,
+"phrase": "in favor of",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-07-15T03:06:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48669,
+"kept": 48672,
+"phrase": "in favor of",
+"commenter": "pjdurden",
+"comment_at": "2026-07-14T23:58:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48670,
+"kept": 48673,
+"phrase": "in favor of",
+"commenter": "pjdurden",
+"comment_at": "2026-07-14T23:59:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48724,
+"kept": 47272,
+"phrase": "duplicate of",
+"commenter": "ricky-chaoju",
+"comment_at": "2026-09-24T07:41:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48800,
+"kept": 53054,
+"phrase": "superseded by",
+"commenter": "ricky-chaoju",
+"comment_at": "2026-09-24T07:45:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48909,
+"kept": 59105,
+"phrase": "superseded by",
+"commenter": "wangyicong52",
+"comment_at": "2026-10-12T11:32:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 48970,
+"kept": 53189,
+"phrase": "replaced by",
+"commenter": "mgoin",
+"comment_at": "2026-08-22T00:06:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49117,
+"kept": 55954,
+"phrase": "superseded by",
+"commenter": "sfeng33",
+"comment_at": "2026-09-09T00:42:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49174,
+"kept": 49204,
+"phrase": "superseded by",
+"commenter": "njhill",
+"comment_at": "2026-07-23T10:19:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49179,
+"kept": 49551,
+"phrase": "replaced by",
+"commenter": "music-dino",
+"comment_at": "2026-07-23T07:27:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49187,
+"kept": 49275,
+"phrase": "superseded by",
+"commenter": "jimmy-adams",
+"comment_at": "2026-07-21T03:49:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49191,
+"kept": 50322,
+"phrase": "superseded by",
+"commenter": "wentian-byte",
+"comment_at": "2026-07-31T12:08:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49225,
+"kept": 58404,
+"phrase": "in favor of",
+"commenter": "varun-sundar-rabindranath",
+"comment_at": "2026-09-23T16:27:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49342,
+"kept": 52779,
+"phrase": "superseded by",
+"commenter": "LucasWilkinson",
+"comment_at": "2026-08-18T14:24:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49357,
+"kept": 53755,
+"phrase": "superseded by",
+"commenter": "cjackal",
+"comment_at": "2026-08-27T13:42:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49433,
+"kept": 56071,
+"phrase": "in favor of",
+"commenter": "zqlcode",
+"comment_at": "2026-09-09T11:59:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49470,
+"kept": 49925,
+"phrase": "superseded by",
+"commenter": "njhill",
+"comment_at": "2026-09-01T19:56:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49590,
+"kept": 49373,
+"phrase": "duplicate of",
+"commenter": "Rohan138",
+"comment_at": "2026-07-31T16:08:09Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49629,
+"kept": 51323,
+"phrase": "in favor of",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-08-07T00:37:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49779,
+"kept": 50328,
+"phrase": "in favor of",
+"commenter": "rjrock",
+"comment_at": "2026-07-29T21:19:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49801,
+"kept": 49773,
+"phrase": "duplicate of",
+"commenter": "taneem-ibrahim",
+"comment_at": "2026-07-25T21:48:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49827,
+"kept": 60033,
+"phrase": "superseded by",
+"commenter": "cm2435",
+"comment_at": "2026-10-13T21:51:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49860,
+"kept": 48245,
+"phrase": "superseded by",
+"commenter": "Aayush7352",
+"comment_at": "2026-07-31T14:50:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49867,
+"kept": 42378,
+"phrase": "duplicate of",
+"commenter": "mgoin",
+"comment_at": "2026-10-14T19:33:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49959,
+"kept": 49797,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-07-28T13:42:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 49989,
+"kept": 38771,
+"phrase": "superseded by",
+"commenter": "sfeng33",
+"comment_at": "2026-08-03T20:27:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50002,
+"kept": 50283,
+"phrase": "superseded by",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-08-03T19:35:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50037,
+"kept": 52706,
+"phrase": "superseded by",
+"commenter": "jlqibm",
+"comment_at": "2026-08-19T22:22:48Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50050,
+"kept": 48404,
+"phrase": "duplicate of",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-07-28T19:09:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50052,
+"kept": 48584,
+"phrase": "duplicate of",
+"commenter": "almogtavor",
+"comment_at": "2026-07-27T23:14:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50107,
+"kept": 51827,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-08-14T09:50:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50112,
+"kept": 50060,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-07-28T11:52:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50145,
+"kept": 50467,
+"phrase": "superseded by",
+"commenter": "stefankoncarevic",
+"comment_at": "2026-07-31T08:35:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50168,
+"kept": 51880,
+"phrase": "superseded by",
+"commenter": "mgoin",
+"comment_at": "2026-08-11T21:44:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50225,
+"kept": 50218,
+"phrase": "in favor of",
+"commenter": "AdaAibaby",
+"comment_at": "2026-07-29T08:14:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50317,
+"kept": 54857,
+"phrase": "superseded by",
+"commenter": "afriedri-amd",
+"comment_at": "2026-10-14T20:19:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50485,
+"kept": 52058,
+"phrase": "superseded by",
+"commenter": "njhill",
+"comment_at": "2026-08-14T18:04:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50505,
+"kept": 58623,
+"phrase": "in favor of",
+"commenter": "mosafariuk",
+"comment_at": "2026-10-06T10:45:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50535,
+"kept": 61895,
+"phrase": "superseded by",
+"commenter": "amd-sriram",
+"comment_at": "2026-10-19T13:35:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50559,
+"kept": 54707,
+"phrase": "in favor of",
+"commenter": "Sundaresan-G",
+"comment_at": "2026-09-01T06:02:20Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50579,
+"kept": 50582,
+"phrase": "superseded by",
+"commenter": "vanshbhatia-amd",
+"comment_at": "2026-08-03T20:07:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50634,
+"kept": 50654,
+"phrase": "superseded by",
+"commenter": "JohnQin-llm",
+"comment_at": "2026-08-01T08:39:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50637,
+"kept": 50593,
+"phrase": "superseded by",
+"commenter": "JohnQin-llm",
+"comment_at": "2026-08-18T19:42:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50669,
+"kept": 30614,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-08-10T09:12:37Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50744,
+"kept": 50746,
+"phrase": "superseded by",
+"commenter": "zcxGGmu",
+"comment_at": "2026-08-02T13:07:11Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50747,
+"kept": 48956,
+"phrase": "in favor of",
+"commenter": "manunicholasjacob",
+"comment_at": "2026-08-02T14:58:02Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50779,
+"kept": 56492,
+"phrase": "replaced by",
+"commenter": "njhill",
+"comment_at": "2026-09-11T17:11:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50811,
+"kept": 50814,
+"phrase": "superseded by",
+"commenter": "LiuYinfeng01",
+"comment_at": "2026-08-03T04:57:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50812,
+"kept": 50813,
+"phrase": "superseded by",
+"commenter": "LiuYinfeng01",
+"comment_at": "2026-08-03T04:57:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50847,
+"kept": 50592,
+"phrase": "superseded by",
+"commenter": "LiuYinfeng01",
+"comment_at": "2026-08-10T05:40:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50862,
+"kept": 55715,
+"phrase": "superseded by",
+"commenter": "Suppressor72",
+"comment_at": "2026-09-09T16:15:37Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50864,
+"kept": 55113,
+"phrase": "in favor of",
+"commenter": "n-dlms",
+"comment_at": "2026-09-03T09:04:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50870,
+"kept": 51185,
+"phrase": "superseded by",
+"commenter": "oops-oom",
+"comment_at": "2026-08-19T09:32:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50893,
+"kept": 47258,
+"phrase": "in favor of",
+"commenter": "Suppressor72",
+"comment_at": "2026-08-03T16:43:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50899,
+"kept": 51827,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-08-14T09:51:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50921,
+"kept": 55252,
+"phrase": "superseded by",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-09-03T22:48:02Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50956,
+"kept": 50915,
+"phrase": "duplicate of",
+"commenter": "joe32140",
+"comment_at": "2026-08-04T03:38:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50964,
+"kept": 52430,
+"phrase": "superseded by",
+"commenter": "DavidDiao",
+"comment_at": "2026-08-23T08:45:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 50973,
+"kept": 38123,
+"phrase": "in favor of",
+"commenter": "bandham-manikanta",
+"comment_at": "2026-09-07T00:59:20Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51020,
+"kept": 52222,
+"phrase": "in favor of",
+"commenter": "umut-polat",
+"comment_at": "2026-08-25T12:16:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51118,
+"kept": 51120,
+"phrase": "superseded by",
+"commenter": "daimai3",
+"comment_at": "2026-08-05T06:04:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51128,
+"kept": 51127,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-08-05T07:12:37Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51238,
+"kept": 55223,
+"phrase": "superseded by",
+"commenter": "sfeng33",
+"comment_at": "2026-09-08T21:14:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51263,
+"kept": 51461,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-08-10T21:47:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51295,
+"kept": 53945,
+"phrase": "superseded by",
+"commenter": "wzhao18",
+"comment_at": "2026-09-14T17:48:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51324,
+"kept": 52760,
+"phrase": "in favor of",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-08-18T14:58:14Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51355,
+"kept": 52889,
+"phrase": "superseded by",
+"commenter": "abmfy",
+"comment_at": "2026-08-19T08:40:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51382,
+"kept": 52035,
+"phrase": "superseded by",
+"commenter": "Harry-Chen",
+"comment_at": "2026-08-13T05:23:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51418,
+"kept": 51417,
+"phrase": "superseded by",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-08-07T21:10:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51436,
+"kept": 49057,
+"phrase": "in favor of",
+"commenter": "rbalachandar",
+"comment_at": "2026-08-09T14:27:49Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51475,
+"kept": 51474,
+"phrase": "in favor of",
+"commenter": "RerankerGuo",
+"comment_at": "2026-08-12T11:54:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51523,
+"kept": 42378,
+"phrase": "duplicate of",
+"commenter": "mgoin",
+"comment_at": "2026-10-14T19:33:55Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51535,
+"kept": 68408,
+"phrase": "superseded by",
+"commenter": "santho090",
+"comment_at": "2026-11-23T19:24:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51575,
+"kept": 57053,
+"phrase": "superseded by",
+"commenter": "Suppressor72",
+"comment_at": "2026-10-20T15:02:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51662,
+"kept": 52372,
+"phrase": "superseded by",
+"commenter": "myliu569",
+"comment_at": "2026-08-17T01:08:11Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51680,
+"kept": 51682,
+"phrase": "in favor of",
+"commenter": "seungrokj",
+"comment_at": "2026-08-10T14:40:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51714,
+"kept": 53492,
+"phrase": "superseded by",
+"commenter": "jiacao-amd",
+"comment_at": "2026-09-29T01:18:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51763,
+"kept": 51766,
+"phrase": "superseded by",
+"commenter": "ivanium",
+"comment_at": "2026-08-12T03:40:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51849,
+"kept": 52980,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-08-26T17:14:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51858,
+"kept": 47562,
+"phrase": "in favor of",
+"commenter": "Shreyas-jk",
+"comment_at": "2026-09-02T18:48:29Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51890,
+"kept": 49613,
+"phrase": "duplicate of",
+"commenter": "njhill",
+"comment_at": "2026-08-12T00:30:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51907,
+"kept": 49652,
+"phrase": "duplicate of",
+"commenter": "Suppressor72",
+"comment_at": "2026-08-12T02:18:45Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 51955,
+"kept": 52328,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-08-14T19:05:06Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52140,
+"kept": 52114,
+"phrase": "in favor of",
+"commenter": "FENP",
+"comment_at": "2026-08-13T09:58:57Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52215,
+"kept": 52494,
+"phrase": "superseded by",
+"commenter": "rbrugaro-amd",
+"comment_at": "2026-10-12T22:05:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52218,
+"kept": 51065,
+"phrase": "in favor of",
+"commenter": "jpezzulli",
+"comment_at": "2026-08-28T01:36:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52226,
+"kept": 59981,
+"phrase": "superseded by",
+"commenter": "ybgao-nvidia",
+"comment_at": "2026-11-08T17:44:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52274,
+"kept": 56162,
+"phrase": "in favor of",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-09-13T09:15:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52284,
+"kept": 52329,
+"phrase": "superseded by",
+"commenter": "positive666",
+"comment_at": "2026-08-17T03:49:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52351,
+"kept": 54753,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-09-01T10:51:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52379,
+"kept": 53443,
+"phrase": "in favor of",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-08-24T18:57:49Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52592,
+"kept": 51718,
+"phrase": "superseded by",
+"commenter": "wangyicong52",
+"comment_at": "2026-08-23T03:24:40Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52669,
+"kept": 52674,
+"phrase": "duplicate of",
+"commenter": "yifjiang",
+"comment_at": "2026-08-18T01:59:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52695,
+"kept": 52692,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-08-18T14:07:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52712,
+"kept": 53162,
+"phrase": "superseded by",
+"commenter": "afierka-intel",
+"comment_at": "2026-08-20T20:10:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52716,
+"kept": 53163,
+"phrase": "superseded by",
+"commenter": "afierka-intel",
+"comment_at": "2026-08-20T20:19:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52722,
+"kept": 55047,
+"phrase": "superseded by",
+"commenter": "biswapanda",
+"comment_at": "2026-09-10T18:39:45Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52806,
+"kept": 59103,
+"phrase": "superseded by",
+"commenter": "sawsa307",
+"comment_at": "2026-10-06T04:12:09Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52813,
+"kept": 56116,
+"phrase": "superseded by",
+"commenter": "meenchen",
+"comment_at": "2026-09-09T18:00:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52828,
+"kept": 53324,
+"phrase": "superseded by",
+"commenter": "wzhao18",
+"comment_at": "2026-08-24T19:43:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52918,
+"kept": 52183,
+"phrase": "duplicate of",
+"commenter": "oops-oom",
+"comment_at": "2026-08-19T09:25:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52941,
+"kept": 50178,
+"phrase": "superseded by",
+"commenter": "passtoor-agi",
+"comment_at": "2026-09-13T06:50:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 52991,
+"kept": 52976,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-08-19T20:43:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53001,
+"kept": 55966,
+"phrase": "replaced by",
+"commenter": "JohnQin-llm",
+"comment_at": "2026-09-12T20:53:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53068,
+"kept": 53097,
+"phrase": "duplicate of",
+"commenter": "fxmarty-amd",
+"comment_at": "2026-08-24T09:35:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53135,
+"kept": 54841,
+"phrase": "superseded by",
+"commenter": "matteso1",
+"comment_at": "2026-09-01T21:21:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53153,
+"kept": 60218,
+"phrase": "in favor of",
+"commenter": "bohnstingl",
+"comment_at": "2026-10-06T18:16:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53156,
+"kept": 52806,
+"phrase": "in favor of",
+"commenter": "njhill",
+"comment_at": "2026-09-28T21:10:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53188,
+"kept": 53118,
+"phrase": "duplicate of",
+"commenter": "33modeling",
+"comment_at": "2026-08-21T02:32:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53242,
+"kept": 57508,
+"phrase": "superseded by",
+"commenter": "aitss2017",
+"comment_at": "2026-09-21T00:15:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53259,
+"kept": 55251,
+"phrase": "in favor of",
+"commenter": "simondanielsson",
+"comment_at": "2026-09-09T14:36:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53262,
+"kept": 53282,
+"phrase": "superseded by",
+"commenter": "i-kosarev",
+"comment_at": "2026-08-21T15:04:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53270,
+"kept": 46303,
+"phrase": "duplicate of",
+"commenter": "cjackal",
+"comment_at": "2026-08-21T13:02:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53313,
+"kept": 53292,
+"phrase": "duplicate of",
+"commenter": "bill-h-lin",
+"comment_at": "2026-08-21T20:51:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53417,
+"kept": 53405,
+"phrase": "in favor of",
+"commenter": "SparshM8",
+"comment_at": "2026-08-25T20:01:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53549,
+"kept": 53250,
+"phrase": "duplicate of",
+"commenter": "simondanielsson",
+"comment_at": "2026-09-09T15:07:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53552,
+"kept": 53623,
+"phrase": "in favor of",
+"commenter": "mjkvaak-amd",
+"comment_at": "2026-08-24T19:38:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53680,
+"kept": 56876,
+"phrase": "in favor of",
+"commenter": "ivanusto",
+"comment_at": "2026-09-15T06:43:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53812,
+"kept": 53962,
+"phrase": "superseded by",
+"commenter": "yifjiang",
+"comment_at": "2026-09-03T15:53:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53815,
+"kept": 53816,
+"phrase": "superseded by",
+"commenter": "seungrokj",
+"comment_at": "2026-08-26T01:25:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53823,
+"kept": 67145,
+"phrase": "in favor of",
+"commenter": "nholmber",
+"comment_at": "2026-11-20T13:47:00Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53846,
+"kept": 47773,
+"phrase": "superseded by",
+"commenter": "jhartika-amd",
+"comment_at": "2026-08-26T11:29:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53858,
+"kept": 52249,
+"phrase": "in favor of",
+"commenter": "Shaurya856",
+"comment_at": "2026-09-14T12:24:07Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53861,
+"kept": 52806,
+"phrase": "in favor of",
+"commenter": "sawsa307",
+"comment_at": "2026-09-28T22:19:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 53966,
+"kept": 59337,
+"phrase": "superseded by",
+"commenter": "tlrmchlsmth",
+"comment_at": "2026-10-05T21:17:56Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54041,
+"kept": 54163,
+"phrase": "superseded by",
+"commenter": "positive666",
+"comment_at": "2026-08-29T13:47:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54081,
+"kept": 54079,
+"phrase": "in favor of",
+"commenter": "ashraf-bhuiyan",
+"comment_at": "2026-08-27T17:15:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54128,
+"kept": 54148,
+"phrase": "superseded by",
+"commenter": "BugenZhao",
+"comment_at": "2026-08-28T05:07:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54129,
+"kept": 58815,
+"phrase": "in favour of",
+"commenter": "Trosfy",
+"comment_at": "2026-09-26T02:44:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54147,
+"kept": 59077,
+"phrase": "superseded by",
+"commenter": "kaijunli-infr",
+"comment_at": "2026-09-29T02:06:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54205,
+"kept": 56359,
+"phrase": "in favor of",
+"commenter": "Rohan138",
+"comment_at": "2026-09-15T21:43:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54278,
+"kept": 54277,
+"phrase": "superseded by",
+"commenter": "GirasoleY",
+"comment_at": "2026-08-28T22:32:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54280,
+"kept": 54287,
+"phrase": "in favor of",
+"commenter": "bandham-manikanta",
+"comment_at": "2026-09-05T06:12:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54367,
+"kept": 50617,
+"phrase": "duplicate of",
+"commenter": "jschmied",
+"comment_at": "2026-08-29T18:26:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54398,
+"kept": 54188,
+"phrase": "duplicate of",
+"commenter": "SMAXXY26",
+"comment_at": "2026-08-30T06:53:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54432,
+"kept": 57526,
+"phrase": "in favor of",
+"commenter": "jamesETsmith",
+"comment_at": "2026-09-19T18:08:48Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54452,
+"kept": 54760,
+"phrase": "in favor of",
+"commenter": "bohnstingl",
+"comment_at": "2026-09-01T12:45:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54457,
+"kept": 54803,
+"phrase": "superseded by",
+"commenter": "cjackal",
+"comment_at": "2026-09-02T13:30:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54463,
+"kept": 45994,
+"phrase": "duplicate of",
+"commenter": "Marchematics",
+"comment_at": "2026-08-30T19:02:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54502,
+"kept": 54651,
+"phrase": "replaced by",
+"commenter": "gau-nernst",
+"comment_at": "2026-09-01T01:58:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54538,
+"kept": 42378,
+"phrase": "duplicate of",
+"commenter": "mgoin",
+"comment_at": "2026-10-14T19:34:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54611,
+"kept": 60517,
+"phrase": "superseded by",
+"commenter": "WoosukKwon",
+"comment_at": "2026-10-12T00:46:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54655,
+"kept": 56908,
+"phrase": "superseded by",
+"commenter": "john-broadway",
+"comment_at": "2026-09-19T02:18:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54841,
+"kept": 56727,
+"phrase": "superseded by",
+"commenter": "matteso1",
+"comment_at": "2026-09-24T01:06:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 54916,
+"kept": 55235,
+"phrase": "duplicate of",
+"commenter": "Fangzhou-Ai",
+"comment_at": "2026-09-04T06:15:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55037,
+"kept": 54743,
+"phrase": "duplicate of",
+"commenter": "ntheanh201",
+"comment_at": "2026-09-03T06:38:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55038,
+"kept": 54743,
+"phrase": "duplicate of",
+"commenter": "ntheanh201",
+"comment_at": "2026-09-03T06:38:40Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55064,
+"kept": 55076,
+"phrase": "replaced by",
+"commenter": "CalvinXKY",
+"comment_at": "2026-09-03T03:41:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55066,
+"kept": 54643,
+"phrase": "superseded by",
+"commenter": "Woolgathererer",
+"comment_at": "2026-09-09T04:05:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55106,
+"kept": 54074,
+"phrase": "duplicate of",
+"commenter": "simondanielsson",
+"comment_at": "2026-09-16T12:57:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55116,
+"kept": 56446,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-09-11T11:38:40Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55134,
+"kept": 45091,
+"phrase": "duplicate of",
+"commenter": "JaredforReal",
+"comment_at": "2026-09-03T11:52:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55168,
+"kept": 54736,
+"phrase": "superseded by",
+"commenter": "fululi12",
+"comment_at": "2026-09-11T04:02:29Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55183,
+"kept": 55190,
+"phrase": "superseded by",
+"commenter": "Levius-Fubuki",
+"comment_at": "2026-09-03T17:33:29Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55194,
+"kept": 55272,
+"phrase": "superseded by",
+"commenter": "gcanlin",
+"comment_at": "2026-09-04T08:57:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55227,
+"kept": 61126,
+"phrase": "superseded by",
+"commenter": "bvolpato",
+"comment_at": "2026-10-15T05:08:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55241,
+"kept": 60504,
+"phrase": "in favor of",
+"commenter": "douglas-reid",
+"comment_at": "2026-10-09T22:09:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55248,
+"kept": 55413,
+"phrase": "superseded by",
+"commenter": "Thangnguyenvn98",
+"comment_at": "2026-09-04T23:34:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55396,
+"kept": 55419,
+"phrase": "superseded by",
+"commenter": "lming2001",
+"comment_at": "2026-09-05T14:53:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55398,
+"kept": 65888,
+"phrase": "in favor of",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-11-09T21:15:12Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55408,
+"kept": 55499,
+"phrase": "superseded by",
+"commenter": "khluu",
+"comment_at": "2026-09-06T08:45:22Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55423,
+"kept": 56983,
+"phrase": "in favor of",
+"commenter": "zixi-qi",
+"comment_at": "2026-09-19T01:59:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55444,
+"kept": 55362,
+"phrase": "in favor of",
+"commenter": "royzzz123",
+"comment_at": "2026-09-05T08:52:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55467,
+"kept": 55375,
+"phrase": "superseded by",
+"commenter": "jschmied",
+"comment_at": "2026-09-05T13:35:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55525,
+"kept": 55627,
+"phrase": "replaced by",
+"commenter": "NolenLiang",
+"comment_at": "2026-09-07T02:15:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55707,
+"kept": 55844,
+"phrase": "superseded by",
+"commenter": "mukeshbhandarkar",
+"comment_at": "2026-09-19T04:54:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55711,
+"kept": 60644,
+"phrase": "replaced by",
+"commenter": "mgehre-amd",
+"comment_at": "2026-10-09T11:59:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55716,
+"kept": 69076,
+"phrase": "superseded by",
+"commenter": "cenab",
+"comment_at": "2026-11-23T22:09:58Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55734,
+"kept": 51228,
+"phrase": "in favor of",
+"commenter": "kushaldabbe",
+"comment_at": "2026-09-08T13:24:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55748,
+"kept": 57875,
+"phrase": "superseded by",
+"commenter": "cenab",
+"comment_at": "2026-10-17T07:06:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55764,
+"kept": 56844,
+"phrase": "superseded by",
+"commenter": "bhushanasati25",
+"comment_at": "2026-09-15T15:31:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55829,
+"kept": 56075,
+"phrase": "superseded by",
+"commenter": "avininjamay8",
+"comment_at": "2026-09-09T12:26:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55839,
+"kept": 55066,
+"phrase": "duplicate of",
+"commenter": "anish-shanbhag",
+"comment_at": "2026-09-08T06:08:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55847,
+"kept": 61995,
+"phrase": "superseded by",
+"commenter": "ganeshr10",
+"comment_at": "2026-10-30T09:48:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 55962,
+"kept": 58168,
+"phrase": "in favour of",
+"commenter": "Etelis",
+"comment_at": "2026-09-30T08:31:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56048,
+"kept": 56035,
+"phrase": "superseded by",
+"commenter": "tuukkjs",
+"comment_at": "2026-09-09T17:12:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56115,
+"kept": 55887,
+"phrase": "in favor of",
+"commenter": "divakar-amd",
+"comment_at": "2026-09-11T13:32:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56139,
+"kept": 60517,
+"phrase": "superseded by",
+"commenter": "WoosukKwon",
+"comment_at": "2026-10-12T00:46:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56143,
+"kept": 56333,
+"phrase": "superseded by",
+"commenter": "arif-ahmed-nv",
+"comment_at": "2026-09-10T19:48:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56149,
+"kept": 56151,
+"phrase": "superseded by",
+"commenter": "venkywonka",
+"comment_at": "2026-09-18T00:42:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56150,
+"kept": 56151,
+"phrase": "superseded by",
+"commenter": "venkywonka",
+"comment_at": "2026-09-18T00:42:22Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56152,
+"kept": 56151,
+"phrase": "superseded by",
+"commenter": "venkywonka",
+"comment_at": "2026-09-18T00:42:26Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56233,
+"kept": 56122,
+"phrase": "superseded by",
+"commenter": "LucasWilkinson",
+"comment_at": "2026-09-12T19:38:25Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56237,
+"kept": 56214,
+"phrase": "superseded by",
+"commenter": "tuukkjs",
+"comment_at": "2026-09-11T11:56:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56279,
+"kept": 56446,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-09-11T11:38:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56289,
+"kept": 55593,
+"phrase": "in favor of",
+"commenter": "XFDG",
+"comment_at": "2026-10-21T09:56:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56381,
+"kept": 59412,
+"phrase": "superseded by",
+"commenter": "Yinwhe",
+"comment_at": "2026-10-09T07:43:02Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56404,
+"kept": 56810,
+"phrase": "superseded by",
+"commenter": "Ritabanm",
+"comment_at": "2026-09-20T13:04:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56495,
+"kept": 56316,
+"phrase": "duplicate of",
+"commenter": "Thangnguyenvn98",
+"comment_at": "2026-09-11T21:08:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56496,
+"kept": 56484,
+"phrase": "duplicate of",
+"commenter": "JiriesKaileh",
+"comment_at": "2026-09-15T21:38:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56520,
+"kept": 63594,
+"phrase": "in favor of",
+"commenter": "robertgshaw2-redhat",
+"comment_at": "2026-10-28T20:28:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56591,
+"kept": 55385,
+"phrase": "superseded by",
+"commenter": "jtatum",
+"comment_at": "2026-09-24T22:45:14Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56604,
+"kept": 57252,
+"phrase": "superseded by",
+"commenter": "HzTTT",
+"comment_at": "2026-09-18T08:27:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56659,
+"kept": 55537,
+"phrase": "superseded by",
+"commenter": "zhattention",
+"comment_at": "2026-10-28T09:56:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56831,
+"kept": 62769,
+"phrase": "superseded by",
+"commenter": "CedricHwong",
+"comment_at": "2026-11-02T13:42:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56839,
+"kept": 45354,
+"phrase": "in favor of",
+"commenter": "spa5k",
+"comment_at": "2026-09-14T14:02:29Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56946,
+"kept": 57049,
+"phrase": "superseded by",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-09-28T18:01:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 56952,
+"kept": 51065,
+"phrase": "in favor of",
+"commenter": "lucifer1004",
+"comment_at": "2026-09-15T08:24:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57007,
+"kept": 52905,
+"phrase": "duplicate of",
+"commenter": "Terrydaktal",
+"comment_at": "2026-09-15T23:57:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57085,
+"kept": 56861,
+"phrase": "superseded by",
+"commenter": "seungrokj",
+"comment_at": "2026-09-23T20:00:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57158,
+"kept": 58560,
+"phrase": "in favor of",
+"commenter": "sumsliu",
+"comment_at": "2026-10-05T03:16:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57178,
+"kept": 62416,
+"phrase": "superseded by",
+"commenter": "reidliu41",
+"comment_at": "2026-10-23T16:04:21Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57193,
+"kept": 57189,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-09-17T10:56:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57198,
+"kept": 57197,
+"phrase": "superseded by",
+"commenter": "venkywonka",
+"comment_at": "2026-09-18T00:42:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57202,
+"kept": 56151,
+"phrase": "superseded by",
+"commenter": "venkywonka",
+"comment_at": "2026-09-18T00:42:31Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57213,
+"kept": 57212,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-09-16T17:59:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57254,
+"kept": 57520,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-09-18T16:18:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57290,
+"kept": 57197,
+"phrase": "superseded by",
+"commenter": "venkywonka",
+"comment_at": "2026-09-18T00:42:40Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57313,
+"kept": 53073,
+"phrase": "duplicate of",
+"commenter": "Etelis",
+"comment_at": "2026-10-05T20:45:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57397,
+"kept": 57295,
+"phrase": "in favor of",
+"commenter": "fynnsu",
+"comment_at": "2026-09-17T15:25:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57427,
+"kept": 58420,
+"phrase": "in favor of",
+"commenter": "devtyagi3909",
+"comment_at": "2026-11-08T11:15:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57452,
+"kept": 57640,
+"phrase": "superseded by",
+"commenter": "rbrugaro-amd",
+"comment_at": "2026-09-18T22:22:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57457,
+"kept": 59282,
+"phrase": "in favor of",
+"commenter": "MatthewBonanni",
+"comment_at": "2026-09-29T20:31:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57471,
+"kept": 57502,
+"phrase": "superseded by",
+"commenter": "vllm-agent",
+"comment_at": "2026-09-18T12:05:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57484,
+"kept": 57487,
+"phrase": "in favor of",
+"commenter": "zimingttkx",
+"comment_at": "2026-09-18T03:57:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57505,
+"kept": 57816,
+"phrase": "in favor of",
+"commenter": "milesial",
+"comment_at": "2026-10-07T20:05:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57595,
+"kept": 51590,
+"phrase": "in favor of",
+"commenter": "OOsemka",
+"comment_at": "2026-09-18T17:24:48Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57607,
+"kept": 57592,
+"phrase": "duplicate of",
+"commenter": "devtyagi3909",
+"comment_at": "2026-09-18T18:36:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57702,
+"kept": 57832,
+"phrase": "superseded by",
+"commenter": "peymanr",
+"comment_at": "2026-09-21T19:38:14Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57703,
+"kept": 56861,
+"phrase": "duplicate of",
+"commenter": "YukioZzz",
+"comment_at": "2026-09-19T17:17:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57704,
+"kept": 57840,
+"phrase": "superseded by",
+"commenter": "peymanr",
+"comment_at": "2026-09-21T19:38:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57715,
+"kept": 60218,
+"phrase": "in favor of",
+"commenter": "bohnstingl",
+"comment_at": "2026-10-06T18:16:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57758,
+"kept": 57718,
+"phrase": "duplicate of",
+"commenter": "errmakov",
+"comment_at": "2026-09-20T06:27:20Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57942,
+"kept": 60857,
+"phrase": "replaced by",
+"commenter": "gronsti-amd",
+"comment_at": "2026-10-09T14:08:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 57964,
+"kept": 63251,
+"phrase": "superseded by",
+"commenter": "twu3202",
+"comment_at": "2026-10-23T06:41:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 58185,
+"kept": 56413,
+"phrase": "in favor of",
+"commenter": "jmeadlock",
+"comment_at": "2026-10-12T01:50:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 58366,
+"kept": 4963,
+"phrase": "superseded by",
+"commenter": "frida-andersson",
+"comment_at": "2026-09-29T07:43:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 58505,
+"kept": 58501,
+"phrase": "duplicate of",
+"commenter": "apex-mochen",
+"comment_at": "2026-09-29T16:31:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 58511,
+"kept": 56086,
+"phrase": "in favor of",
+"commenter": "yzong-rh",
+"comment_at": "2026-09-28T14:19:20Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59136,
+"kept": 56638,
+"phrase": "superseded by",
+"commenter": "yuzhouo7",
+"comment_at": "2026-10-08T02:12:16Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59226,
+"kept": 54844,
+"phrase": "superseded by",
+"commenter": "Chocolatine75",
+"comment_at": "2026-10-06T07:01:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59355,
+"kept": 60945,
+"phrase": "in favor of",
+"commenter": "jltao2024",
+"comment_at": "2026-10-15T02:39:27Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59448,
+"kept": 56148,
+"phrase": "superseded by",
+"commenter": "SCcagg5",
+"comment_at": "2026-10-14T18:04:49Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59458,
+"kept": 59459,
+"phrase": "superseded by",
+"commenter": "LucasWilkinson",
+"comment_at": "2026-09-30T16:00:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59461,
+"kept": 59497,
+"phrase": "superseded by",
+"commenter": "hatfieldbrian",
+"comment_at": "2026-09-30T21:05:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59599,
+"kept": 65786,
+"phrase": "in favor of",
+"commenter": "vMaroon",
+"comment_at": "2026-11-24T11:29:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59778,
+"kept": 59753,
+"phrase": "duplicate of",
+"commenter": "aijanai",
+"comment_at": "2026-10-02T13:37:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59791,
+"kept": 46963,
+"phrase": "in favor of",
+"commenter": "mgoin",
+"comment_at": "2026-10-06T21:43:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 59902,
+"kept": 57169,
+"phrase": "superseded by",
+"commenter": "lucifer1004",
+"comment_at": "2026-10-13T01:03:54Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60026,
+"kept": 60827,
+"phrase": "superseded by",
+"commenter": "hmellor",
+"comment_at": "2026-10-12T10:25:06Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60058,
+"kept": 60065,
+"phrase": "superseded by",
+"commenter": "linfordWu",
+"comment_at": "2026-10-05T14:12:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60132,
+"kept": 48039,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-10-06T14:41:45Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60155,
+"kept": 60001,
+"phrase": "duplicate of",
+"commenter": "apex-mochen",
+"comment_at": "2026-10-09T12:51:39Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60278,
+"kept": 60281,
+"phrase": "in favor of",
+"commenter": "yewentao256",
+"comment_at": "2026-10-06T19:17:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60377,
+"kept": 60718,
+"phrase": "superseded by",
+"commenter": "2arian3",
+"comment_at": "2026-10-08T23:52:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60399,
+"kept": 60714,
+"phrase": "superseded by",
+"commenter": "untrall",
+"comment_at": "2026-10-12T05:45:35Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60503,
+"kept": 60225,
+"phrase": "duplicate of",
+"commenter": "vadiklyutiy",
+"comment_at": "2026-10-08T00:53:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60525,
+"kept": 59523,
+"phrase": "in favor of",
+"commenter": "aoshen02",
+"comment_at": "2026-10-08T03:26:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60564,
+"kept": 61074,
+"phrase": "superseded by",
+"commenter": "stu-cao",
+"comment_at": "2026-10-26T21:01:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60783,
+"kept": 69819,
+"phrase": "superseded by",
+"commenter": "MIR-AMD",
+"comment_at": "2026-11-27T22:27:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60861,
+"kept": 61601,
+"phrase": "superseded by",
+"commenter": "aijanai",
+"comment_at": "2026-10-23T18:31:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 60870,
+"kept": 60466,
+"phrase": "in favor of",
+"commenter": "simon-veitner-redhat",
+"comment_at": "2026-10-10T07:35:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61348,
+"kept": 63219,
+"phrase": "superseded by",
+"commenter": "michael-gpu",
+"comment_at": "2026-10-26T18:46:24Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61426,
+"kept": 64286,
+"phrase": "superseded by",
+"commenter": "amirfr3",
+"comment_at": "2026-10-28T15:35:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61500,
+"kept": 68047,
+"phrase": "in favor of",
+"commenter": "vMaroon",
+"comment_at": "2026-11-24T11:29:06Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61591,
+"kept": 61590,
+"phrase": "in favor of",
+"commenter": "BugenZhao",
+"comment_at": "2026-10-14T08:22:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61594,
+"kept": 61590,
+"phrase": "superseded by",
+"commenter": "DarkLight1337",
+"comment_at": "2026-10-14T08:38:25Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61610,
+"kept": 61191,
+"phrase": "in favor of",
+"commenter": "miggle711",
+"comment_at": "2026-10-14T10:37:45Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61645,
+"kept": 61656,
+"phrase": "in favor of",
+"commenter": "Lcy0801",
+"comment_at": "2026-10-15T07:25:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 61664,
+"kept": 61718,
+"phrase": "superseded by",
+"commenter": "devtyagi3909",
+"comment_at": "2026-10-18T15:18:49Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62263,
+"kept": 62254,
+"phrase": "duplicate of",
+"commenter": "he-yufeng",
+"comment_at": "2026-10-21T12:14:08Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62364,
+"kept": 62368,
+"phrase": "superseded by",
+"commenter": "johnnynunez-nv",
+"comment_at": "2026-10-19T00:50:50Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62381,
+"kept": 61855,
+"phrase": "superseded by",
+"commenter": "zhentaocc",
+"comment_at": "2026-10-27T10:10:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62441,
+"kept": 64689,
+"phrase": "superseded by",
+"commenter": "Liamup777",
+"comment_at": "2026-11-10T06:58:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62581,
+"kept": 69746,
+"phrase": "in favor of",
+"commenter": "kl527",
+"comment_at": "2026-11-24T21:29:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62764,
+"kept": 62770,
+"phrase": "superseded by",
+"commenter": "viraatdas",
+"comment_at": "2026-10-20T22:27:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62901,
+"kept": 67689,
+"phrase": "in favor of",
+"commenter": "jbelofamd",
+"comment_at": "2026-11-17T12:15:48Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62962,
+"kept": 64844,
+"phrase": "superseded by",
+"commenter": "seyfal",
+"comment_at": "2026-10-31T02:47:25Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 62963,
+"kept": 64844,
+"phrase": "superseded by",
+"commenter": "seyfal",
+"comment_at": "2026-10-31T02:47:28Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63055,
+"kept": 62943,
+"phrase": "in favor of",
+"commenter": "Himanshu-Sharma12",
+"comment_at": "2026-11-27T18:26:20Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63411,
+"kept": 63795,
+"phrase": "superseded by",
+"commenter": "basemam",
+"comment_at": "2026-11-11T05:04:13Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63571,
+"kept": 57789,
+"phrase": "duplicate of",
+"commenter": "zhouyou9505",
+"comment_at": "2026-10-25T10:58:03Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63610,
+"kept": 67064,
+"phrase": "in favor of",
+"commenter": "skavulya",
+"comment_at": "2026-11-24T19:32:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63756,
+"kept": 63707,
+"phrase": "duplicate of",
+"commenter": "bantianyue",
+"comment_at": "2026-10-26T13:50:33Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63821,
+"kept": 67377,
+"phrase": "in favor of",
+"commenter": "maslan-coop26",
+"comment_at": "2026-11-16T16:31:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63908,
+"kept": 64312,
+"phrase": "in favor of",
+"commenter": "cnsiva",
+"comment_at": "2026-10-31T17:35:34Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63909,
+"kept": 58094,
+"phrase": "in favor of",
+"commenter": "cnsiva",
+"comment_at": "2026-11-09T18:03:51Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63936,
+"kept": 69701,
+"phrase": "in favor of",
+"commenter": "Sy0307",
+"comment_at": "2026-11-25T04:30:19Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 63994,
+"kept": 63885,
+"phrase": "in favor of",
+"commenter": "cpersson-amd",
+"comment_at": "2026-10-28T07:52:42Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64166,
+"kept": 62900,
+"phrase": "duplicate of",
+"commenter": "beomsu-mobilint",
+"comment_at": "2026-10-28T00:23:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64297,
+"kept": 62178,
+"phrase": "duplicate of",
+"commenter": "selimfedakar",
+"comment_at": "2026-10-28T22:45:14Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64310,
+"kept": 64718,
+"phrase": "superseded by",
+"commenter": "algebra-MCX",
+"comment_at": "2026-10-30T10:08:58Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64498,
+"kept": 66058,
+"phrase": "superseded by",
+"commenter": "gau-nernst",
+"comment_at": "2026-11-06T06:29:06Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64540,
+"kept": 64499,
+"phrase": "in favor of",
+"commenter": "cs-fisha",
+"comment_at": "2026-10-29T16:25:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64803,
+"kept": 60873,
+"phrase": "duplicate of",
+"commenter": "yzong-rh",
+"comment_at": "2026-10-30T19:58:04Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64807,
+"kept": 63327,
+"phrase": "in favor of",
+"commenter": "harshalsawatkar",
+"comment_at": "2026-10-31T16:53:18Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64924,
+"kept": 68540,
+"phrase": "superseded by",
+"commenter": "ApostaC",
+"comment_at": "2026-11-25T00:25:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64934,
+"kept": 64861,
+"phrase": "in favor of",
+"commenter": "juliendenize",
+"comment_at": "2026-11-04T13:30:29Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 64988,
+"kept": 65126,
+"phrase": "superseded by",
+"commenter": "wirsbf",
+"comment_at": "2026-11-02T09:05:44Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 65138,
+"kept": 65140,
+"phrase": "duplicate of",
+"commenter": "benenzhu",
+"comment_at": "2026-11-02T11:20:32Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 65313,
+"kept": 68457,
+"phrase": "replaced by",
+"commenter": "njhill",
+"comment_at": "2026-11-19T00:50:30Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 65507,
+"kept": 66674,
+"phrase": "superseded by",
+"commenter": "ApostaC",
+"comment_at": "2026-11-09T23:48:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 65591,
+"kept": 65431,
+"phrase": "in favor of",
+"commenter": "hnt2601",
+"comment_at": "2026-11-09T07:54:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 65736,
+"kept": 65276,
+"phrase": "superseded by",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-11-04T22:08:47Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 66127,
+"kept": 57685,
+"phrase": "duplicate of",
+"commenter": "AshutoshRautela",
+"comment_at": "2026-11-06T15:15:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 66251,
+"kept": 66486,
+"phrase": "superseded by",
+"commenter": "xqoasis",
+"comment_at": "2026-11-09T10:24:43Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 66455,
+"kept": 62471,
+"phrase": "duplicate of",
+"commenter": "2Zest",
+"comment_at": "2026-11-24T08:16:10Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 66468,
+"kept": 66470,
+"phrase": "superseded by",
+"commenter": "shadowmodder",
+"comment_at": "2026-11-09T04:31:52Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 66470,
+"kept": 66473,
+"phrase": "superseded by",
+"commenter": "shadowmodder",
+"comment_at": "2026-11-09T04:50:38Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 66804,
+"kept": 66419,
+"phrase": "duplicate of",
+"commenter": "hmellor",
+"comment_at": "2026-11-10T13:20:15Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 67542,
+"kept": 67555,
+"phrase": "superseded by",
+"commenter": "AndreasKaratzas",
+"comment_at": "2026-11-13T22:29:41Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68029,
+"kept": 68088,
+"phrase": "in favor of",
+"commenter": "latioswang",
+"comment_at": "2026-11-23T20:04:23Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68030,
+"kept": 67534,
+"phrase": "in favor of",
+"commenter": "latioswang",
+"comment_at": "2026-11-18T19:28:48Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68128,
+"kept": 68933,
+"phrase": "in favor of",
+"commenter": "hemuku90",
+"comment_at": "2026-11-29T04:04:09Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68168,
+"kept": 70067,
+"phrase": "superseded by",
+"commenter": "xiaoliu-heng",
+"comment_at": "2026-11-27T07:43:37Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68469,
+"kept": 68770,
+"phrase": "superseded by",
+"commenter": "grYe99",
+"comment_at": "2026-11-24T06:11:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68474,
+"kept": 70536,
+"phrase": "in favor of",
+"commenter": "puririshi98",
+"comment_at": "2026-11-28T19:14:17Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68485,
+"kept": 69675,
+"phrase": "in favor of",
+"commenter": "ankitgala007",
+"comment_at": "2026-11-24T15:32:05Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68730,
+"kept": 69128,
+"phrase": "in favor of",
+"commenter": "yibol9768-alt",
+"comment_at": "2026-11-26T03:03:22Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68733,
+"kept": 68737,
+"phrase": "superseded by",
+"commenter": "sean-bangalore",
+"comment_at": "2026-11-19T15:35:57Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68734,
+"kept": 68738,
+"phrase": "superseded by",
+"commenter": "sean-bangalore",
+"comment_at": "2026-11-19T15:35:59Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 68735,
+"kept": 68739,
+"phrase": "superseded by",
+"commenter": "sean-bangalore",
+"comment_at": "2026-11-19T15:36:01Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 69530,
+"kept": 69500,
+"phrase": "superseded by",
+"commenter": "vatsalyatandon",
+"comment_at": "2026-11-25T03:32:46Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 69534,
+"kept": 69567,
+"phrase": "superseded by",
+"commenter": "WoosukKwon",
+"comment_at": "2026-11-24T05:18:06Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 69783,
+"kept": 69780,
+"phrase": "duplicate of",
+"commenter": "jeejeelee",
+"comment_at": "2026-11-25T02:43:36Z"
+},
+{
+"repo": "vllm-project/vllm",
+"closed": 70457,
+"kept": 69907,
+"phrase": "in favor of",
+"commenter": "Johnsonms",
+"comment_at": "2026-11-28T21:57:37Z"
+}
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "repo": "vllm-project/vllm",
+  "pr": 70652,
+  "max_open": 10000,
+  "queue_listed": 8286,
+  "api_get_calls": 104,
+  "would_comment": false,
+  "seconds": 121.9
+ },
+ {
+  "repo": "sgl-project/sglang",
+  "pr": 53914,
+  "max_open": 10000,
+  "queue_listed": 6508,
+  "api_get_calls": 87,
+  "would_comment": false,
+  "seconds": 92.0
+ },
+ {
+  "repo": "pytorch/pytorch",
+  "pr": 207061,
+  "max_open": 10000,
+  "queue_listed": 4138,
+  "api_get_calls": 65,
+  "would_comment": false,
+  "seconds": 49.0
+ },
+ {
+  "repo": "huggingface/transformers",
+  "pr": 51450,
+  "max_open": 10000,
+  "queue_listed": 833,
+  "api_get_calls": 30,
+  "would_comment": false,
+  "seconds": 20.2
+ },
+ {
+  "repo": "openai/codex",
+  "pr": 35882,
+  "max_open": 10000,
+  "queue_listed": 158,
+  "api_get_calls": 24,
+  "would_comment": true,
+  "seconds": 10.1
+ }
+]

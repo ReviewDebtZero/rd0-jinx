@@ -212,6 +212,44 @@ if os.path.exists(os.path.join(PROS, "summary.json")):
         BM = json.loads(pathlib.Path(PROS, "baselines_matched.json").read_text())
         for m in ["jinx", "link", "cg"]:
             nm("pcMatchFAR" + m, f"{100 * BM[m + '_FAR_matched']:.1f}"); nm("pcMatchROne" + m, f"{BM[m + '_R1']:.2f}")
+# tool paper: hot-repo benchmark of the v0.1.2 Action path (experiments/hotrepos/summary.json, aggregate.py)
+HOT = os.path.join(EXP, "hotrepos")
+if os.path.exists(os.path.join(PROS, "action_runtime_v012.json")):
+    _rt = {r["repo"]: r for r in json.loads(pathlib.Path(PROS, "action_runtime_v012.json").read_text())}["vllm-project/vllm"]
+    nm("rtBigCalls", _rt["api_get_calls"]); nm("rtBigSec", f"{_rt['seconds']:.0f}"); nm("rtBigQueue", f"{_rt['queue_listed']:,}".replace(",", "{,}"))
+if os.path.exists(os.path.join(HOT, "summary.json")):
+    HS = json.loads(pathlib.Path(HOT, "summary.json").read_text())
+    pct = lambda v: f"{100 * v['rate']:.0f}"
+    dec = lambda v: f"{v['rate']:.2f}"
+    for pre, key in [("hr", "pooled"), ("oc", "openclaw/openclaw")]:
+        if key not in HS:
+            continue
+        h = HS[key]
+        nm(pre + "Pairs", h["pos"]); nm(pre + "PairsCross", f"{h['cross_author_pairs']:,}".replace(",", "{,}")); nm(pre + "Neg", h["neg"])
+        nm(pre + "MedQueue", f"{h['queue_median']:,.0f}".replace(",", "{,}")); nm(pre + "AgentQ", h["agent_queries"])
+        nm(pre + "DupNewest", pct(h["dup_in_newest200"])); nm(pre + "InShort", pct(h["jinx_in_shortlist_full"]))
+        for tag, k in [("ROneOld", "jinx_r1_newest200"), ("ROne", "jinx_r1_full"), ("RFive", "jinx_r5_full"), ("LinkROne", "link_r1_full")]:
+            nm(pre + tag, dec(h[k])); nm(pre + tag + "Lo", f"{h[k]['lo']:.2f}"); nm(pre + tag + "Hi", f"{h[k]['hi']:.2f}")
+        for tag, k in [("Flag", "jinx_warn_dup_full"), ("FAR", "jinx_warn_neg_full"), ("FARcross", "jinx_warn_neg_full_cross_author"), ("LinkFAR", "link_warn_neg_full")]:
+            nm(pre + tag, pct(h[k])); nm(pre + tag + "Lo", f"{100 * h[k]['lo']:.0f}"); nm(pre + tag + "Hi", f"{100 * h[k]['hi']:.0f}")
+            nm(pre + tag + "K", h[k]["k"])
+        for x in h["sweep_full"]:
+            if x["t"] == 0.9:
+                nm(pre + "FlagNinety", pct(x["flag_dup"])); nm(pre + "FARNinety", pct(x["warn_clean"]))
+    repos = [k for k in HS if k not in ("pooled", "openclaw/openclaw")]
+    nm("hrnrepos", len(repos))
+    rows = []
+    for k in repos + ["pooled"]:
+        h = HS[k]
+        name = {"pooled": f"\\textbf{{All {len(repos)}}}", "openclaw/openclaw": "openclaw (sep.)"}.get(k) or k.split("/")[1]
+        rows.append(" & ".join([name, str(h["pos"]), f"{h['queue_median']:,.0f}".replace(",", "{,}"), dec(h["dup_in_newest200"]),
+                                dec(h["jinx_r1_newest200"]), dec(h["jinx_r1_full"]), dec(h["jinx_r5_full"]), dec(h["link_r1_full"]),
+                                f"{h['jinx_warn_neg_full']['k']}/{h['neg']}", f"{h['link_warn_neg_full']['k']}/{h['neg']}"]) + r" \\")
+        if k == repos[-1]:
+            rows.append(r"\midrule")
+    pathlib.Path(OUT, "tab_hotrepos.tex").write_text(
+        "\\begin{tabular}{@{}lrrrrrrrrr@{}}\\toprule\nRepo & Pairs & Queue & In 200 & v0.1.1 & R@1 & R@5 & Link & FA & Link FA \\\\\n\\midrule\n"
+        + "\n".join(rows) + "\n\\bottomrule\\end{tabular}\n")
 for tag, m in [("lex", LEX), ("links", LINKS)]:
     nm("ROneself" + tag, r1("self-replacement", m))
 nm("nSelfPairs", int(S[(S.group == "self-replacement") & (S.method == LEX)].n.iloc[0]))

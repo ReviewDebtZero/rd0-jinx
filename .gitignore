@@ -22,3 +22,9 @@ research/paper/**/*.fls
 research/paper/**/*.fdb_latexmk
 research/paper/**/*.out
 research/paper/tooldemo/video/frames/
+
+# hot-repository benchmark caches (rebuilt by pairs.py/score.py)
+research/experiments/hotrepos/index_*.json
+research/experiments/hotrepos/partial_*.jsonl
+research/experiments/hotrepos/*.log
+research/experiments/hotrepos/old/

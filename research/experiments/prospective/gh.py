@@ -9,8 +9,9 @@ import urllib.error
 import urllib.request
 
 
-def _tok():
-    return os.environ.get("GH_TOKEN") or subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, check=False).stdout.strip()
+def _tok(fresh=False):
+    env = None if fresh else os.environ.get("GH_TOKEN")
+    return env or subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, check=False).stdout.strip()
 TOKEN = [_tok()]; CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache"); os.makedirs(CACHE, exist_ok=True)
 CALLS = {"core": 0, "search": 0}
 _last_search = [0.0]
@@ -37,7 +38,8 @@ def get(path, cache=True):
                 ra = e.headers.get("retry-after"); reset = int(e.headers.get("x-ratelimit-reset", time.time() + 60)); rem = int(e.headers.get("x-ratelimit-remaining", "0") or 0); wait = int(ra) + 1 if ra else (60 if rem > 0 else max(5, reset - time.time() + 2))
                 print(f"rate limited ({kind}), sleeping {wait:.0f}s", flush=True); time.sleep(min(wait, 900)); continue
             if e.code == 401:
-                TOKEN[0] = _tok(); time.sleep(2); continue
+                if attempt == 7: raise SystemExit(f"401 after token refresh: {url[:90]}") from e
+                print("401, refreshing token", flush=True); TOKEN[0] = _tok(fresh=True); time.sleep(2 * (attempt + 1)); continue
             if e.code in (404, 410, 422, 451):
                 if cache: pathlib.Path(key).write_text(json.dumps(None))
                 return None

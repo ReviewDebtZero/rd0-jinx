@@ -1,0 +1,1864 @@
+{
+"repo": "sgl-project/sglang",
+"threshold": 0.5,
+"flow": {
+"pairs": 461,
+"missing": 0,
+"pre_cutoff": 0,
+"not_open": 28,
+"same_author": 229,
+"bot": 0,
+"cross_author": 204
+},
+"pos": [
+{
+"query": 42649,
+"agent": false,
+"queue": 4619,
+"full": {
+"top1": 42388,
+"top1_score": 0.0059862171784487335,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 1
+},
+"newest200": {
+"top1": 42388,
+"top1_score": 0.007818847675431189,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 37276,
+"phrase": "superseded by"
+},
+{
+"query": 39075,
+"agent": true,
+"queue": 4411,
+"full": {
+"top1": 34432,
+"top1_score": 0.0015484638041380794,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 3
+},
+"newest200": {
+"top1": 38909,
+"top1_score": 0.00017024154138537575,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 34432,
+"phrase": "superseded by"
+},
+{
+"query": 26834,
+"agent": false,
+"queue": 2974,
+"full": {
+"top1": 26631,
+"top1_score": 0.9262534597037168,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 26631,
+"top1_score": 0.9117612314997053,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 26631,
+"phrase": "in favor of"
+},
+{
+"query": 35496,
+"agent": false,
+"queue": 4093,
+"full": {
+"top1": 35462,
+"top1_score": 0.9814422908086454,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 35462,
+"top1_score": 0.9772758000441774,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 35462,
+"phrase": "superseded by"
+},
+{
+"query": 38087,
+"agent": true,
+"queue": 4289,
+"full": {
+"top1": 38003,
+"top1_score": 0.6369699129502626,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 38003,
+"top1_score": 0.7180864798806903,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 38003,
+"phrase": "in favor of"
+},
+{
+"query": 29714,
+"agent": false,
+"queue": 3126,
+"full": {
+"top1": 29713,
+"top1_score": 0.021714260133505008,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 9
+},
+"newest200": {
+"top1": 29713,
+"top1_score": 0.029098817486105086,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 4
+},
+"dup": 29713,
+"phrase": "duplicate of"
+},
+{
+"query": 29715,
+"agent": true,
+"queue": 3126,
+"full": {
+"top1": 29713,
+"top1_score": 0.01706523804204903,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 19
+},
+"newest200": {
+"top1": 29713,
+"top1_score": 0.025533957150948524,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 9
+},
+"dup": 29713,
+"phrase": "in favor of"
+},
+{
+"query": 36697,
+"agent": false,
+"queue": 4154,
+"full": {
+"top1": 35503,
+"top1_score": 0.2870452373776782,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 36671,
+"top1_score": 7.897662080102715e-05,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 35503,
+"phrase": "in favor of"
+},
+{
+"query": 30352,
+"agent": false,
+"queue": 3298,
+"full": {
+"top1": 30301,
+"top1_score": 0.7812147109002257,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 30301,
+"top1_score": 0.7388222779228951,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 30301,
+"phrase": "duplicate of"
+},
+{
+"query": 37847,
+"agent": true,
+"queue": 4298,
+"full": {
+"top1": 30575,
+"top1_score": 0.010692019165010657,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 37653,
+"top1_score": 0.0002524355362713493,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 30575,
+"phrase": "in favor of"
+},
+{
+"query": 40597,
+"agent": false,
+"queue": 4494,
+"full": {
+"top1": 38870,
+"top1_score": 0.2980586597482142,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 3,
+"link_rank": 1
+},
+"newest200": {
+"top1": 40528,
+"top1_score": 0.00034355064704246727,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 39064,
+"phrase": "duplicate of"
+},
+{
+"query": 39794,
+"agent": false,
+"queue": 4481,
+"full": {
+"top1": 36156,
+"top1_score": 0.018084656916700373,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 2
+},
+"newest200": {
+"top1": 39779,
+"top1_score": 0.00011462783033399523,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 36156,
+"phrase": "superseded by"
+},
+{
+"query": 33743,
+"agent": false,
+"queue": 4271,
+"full": {
+"top1": 28015,
+"top1_score": 0.03682784607704756,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 33631,
+"top1_score": 0.00019857022696853798,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 28015,
+"phrase": "superseded by"
+},
+{
+"query": 49443,
+"agent": true,
+"queue": 5572,
+"full": {
+"top1": 38812,
+"top1_score": 0.1970263361464712,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 3,
+"link_rank": 16
+},
+"newest200": {
+"top1": 49389,
+"top1_score": 0.0006388082652220252,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 39307,
+"phrase": "replaced by"
+},
+{
+"query": 34166,
+"agent": false,
+"queue": 4351,
+"full": {
+"top1": 30156,
+"top1_score": 0.48767534834342474,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 5,
+"link_rank": 11
+},
+"newest200": {
+"top1": 33874,
+"top1_score": 0.0013231910295117967,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 32442,
+"phrase": "superseded by"
+},
+{
+"query": 40325,
+"agent": false,
+"queue": 4466,
+"full": {
+"top1": 40122,
+"top1_score": 0.007544723176704384,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 2
+},
+"newest200": {
+"top1": 40122,
+"top1_score": 0.009159907594316176,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 40122,
+"phrase": "superseded by"
+},
+{
+"query": 40777,
+"agent": false,
+"queue": 4457,
+"full": {
+"top1": 35403,
+"top1_score": 0.014055966474551743,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 40762,
+"top1_score": 0.001231054188490969,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 28257,
+"phrase": "superseded by"
+},
+{
+"query": 39688,
+"agent": false,
+"queue": 4431,
+"full": {
+"top1": 39350,
+"top1_score": 0.03302028410450336,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 65
+},
+"newest200": {
+"top1": 39563,
+"top1_score": 0.0021396907491745922,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 32
+},
+"dup": 39563,
+"phrase": "superseded by"
+},
+{
+"query": 29846,
+"agent": false,
+"queue": 3152,
+"full": {
+"top1": 29845,
+"top1_score": 0.8581643492399618,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 29845,
+"top1_score": 0.850787077577321,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 29845,
+"phrase": "duplicate of"
+},
+{
+"query": 44994,
+"agent": false,
+"queue": 4945,
+"full": {
+"top1": 44993,
+"top1_score": 0.27681631289384107,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 48,
+"link_rank": 31
+},
+"newest200": {
+"top1": 44993,
+"top1_score": 0.2478164319410803,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": false
+},
+"dup": 42189,
+"phrase": "superseded by"
+},
+{
+"query": 51044,
+"agent": false,
+"queue": 5845,
+"full": {
+"top1": 51039,
+"top1_score": 0.018400385520303337,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 91
+},
+"newest200": {
+"top1": 51039,
+"top1_score": 0.022530823115434976,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 2
+},
+"dup": 51039,
+"phrase": "superseded by"
+},
+{
+"query": 47244,
+"agent": false,
+"queue": 5329,
+"full": {
+"top1": 47238,
+"top1_score": 0.9997616892493754,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 47238,
+"top1_score": 0.9994097724723463,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 47238,
+"phrase": "superseded by"
+},
+{
+"query": 52952,
+"agent": false,
+"queue": 6346,
+"full": {
+"top1": 46712,
+"top1_score": 0.8446584686670923,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 52879,
+"top1_score": 0.0002985834803836692,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 46712,
+"phrase": "superseded by"
+},
+{
+"query": 34139,
+"agent": false,
+"queue": 4341,
+"full": {
+"top1": 33312,
+"top1_score": 0.0035053288966928626,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 34024,
+"top1_score": 0.0006103226288664888,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 33312,
+"phrase": "superseded by"
+},
+{
+"query": 34329,
+"agent": false,
+"queue": 4236,
+"full": {
+"top1": 29637,
+"top1_score": 0.5911906122627824,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 34062,
+"top1_score": 0.15483539730492793,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 28523,
+"phrase": "replaced by"
+},
+{
+"query": 31470,
+"agent": false,
+"queue": 3599,
+"full": {
+"top1": 21491,
+"top1_score": 0.008864052571710471,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 57
+},
+"newest200": {
+"top1": 31408,
+"top1_score": 0.002081779147311511,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 17
+},
+"dup": 31408,
+"phrase": "superseded by"
+},
+{
+"query": 28843,
+"agent": false,
+"queue": 2923,
+"full": {
+"top1": 28363,
+"top1_score": 0.1686903754140258,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 28842,
+"top1_score": 0.0001325065783703508,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 28363,
+"phrase": "in favor of"
+},
+{
+"query": 38958,
+"agent": false,
+"queue": 4402,
+"full": {
+"top1": 38880,
+"top1_score": 0.662350193055755,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 38880,
+"top1_score": 0.4476857108256313,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 38880,
+"phrase": "superseded by"
+},
+{
+"query": 36671,
+"agent": false,
+"queue": 4137,
+"full": {
+"top1": 35608,
+"top1_score": 0.6593295437577442,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 36483,
+"top1_score": 0.00022496904223469512,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 35608,
+"phrase": "in favor of"
+},
+{
+"query": 35288,
+"agent": false,
+"queue": 4135,
+"full": {
+"top1": 34742,
+"top1_score": 0.032318704711786606,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 622,
+"link_rank": 1151
+},
+"newest200": {
+"top1": 34966,
+"top1_score": 0.0028422324837936853,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 34859,
+"phrase": "superseded by"
+},
+{
+"query": 36595,
+"agent": false,
+"queue": 4112,
+"full": {
+"top1": 32404,
+"top1_score": 0.009620985543535363,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 36468,
+"top1_score": 0.0002999852422247047,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 32404,
+"phrase": "replaced by"
+},
+{
+"query": 27251,
+"agent": false,
+"queue": 3036,
+"full": {
+"top1": 27191,
+"top1_score": 0.11194627723278333,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 27191,
+"top1_score": 0.12680232114265985,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"dup": 27189,
+"phrase": "duplicate of"
+},
+{
+"query": 36210,
+"agent": false,
+"queue": 4094,
+"full": {
+"top1": 34693,
+"top1_score": 0.024184807643683658,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 4
+},
+"newest200": {
+"top1": 35992,
+"top1_score": 0.0004214563588865228,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 34693,
+"phrase": "superseded by"
+},
+{
+"query": 49320,
+"agent": false,
+"queue": 5583,
+"full": {
+"top1": 47028,
+"top1_score": 0.12314026067633362,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 49281,
+"top1_score": 0.00012666799146754607,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 47028,
+"phrase": "in favor of"
+},
+{
+"query": 34455,
+"agent": true,
+"queue": 4117,
+"full": {
+"top1": 32209,
+"top1_score": 0.005901992492164712,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 1
+},
+"newest200": {
+"top1": 34443,
+"top1_score": 0.0010704737568080081,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 33059,
+"phrase": "superseded by"
+},
+{
+"query": 36021,
+"agent": false,
+"queue": 4135,
+"full": {
+"top1": 31806,
+"top1_score": 0.009571194980777102,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 3,
+"link_rank": 3
+},
+"newest200": {
+"top1": 35744,
+"top1_score": 0.002893882835684868,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 34446,
+"phrase": "in favor of"
+},
+{
+"query": 38159,
+"agent": false,
+"queue": 4310,
+"full": {
+"top1": 38064,
+"top1_score": 0.024319217704825577,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 38064,
+"top1_score": 0.036700779148023104,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 36372,
+"phrase": "superseded by"
+},
+{
+"query": 24186,
+"agent": false,
+"queue": 2489,
+"full": {
+"top1": 23625,
+"top1_score": 0.03622323856689949,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 24178,
+"top1_score": 0.00035915341564818636,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 23625,
+"phrase": "superseded by"
+},
+{
+"query": 41159,
+"agent": false,
+"queue": 4485,
+"full": {
+"top1": 40229,
+"top1_score": 0.24749439915948604,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 43,
+"link_rank": 366
+},
+"newest200": {
+"top1": 40873,
+"top1_score": 0.013575994456942936,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 40846,
+"phrase": "in favor of"
+},
+{
+"query": 41053,
+"agent": false,
+"queue": 4453,
+"full": {
+"top1": 40753,
+"top1_score": 0.9990724596028446,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 40753,
+"top1_score": 0.9988342498920569,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 40753,
+"phrase": "superseded by"
+},
+{
+"query": 49178,
+"agent": true,
+"queue": 5589,
+"full": {
+"top1": 36287,
+"top1_score": 0.00015331648221952472,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 37,
+"link_rank": 389
+},
+"newest200": {
+"top1": 49151,
+"top1_score": 0.00192090893379139,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 8
+},
+"dup": 49151,
+"phrase": "superseded by"
+},
+{
+"query": 46864,
+"agent": true,
+"queue": 5303,
+"full": {
+"top1": 46840,
+"top1_score": 0.16407660248513944,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 46840,
+"top1_score": 0.10589435519550808,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 46840,
+"phrase": "superseded by"
+},
+{
+"query": 28035,
+"agent": false,
+"queue": 2857,
+"full": {
+"top1": 25658,
+"top1_score": 0.013764352450887826,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 27727,
+"top1_score": 0.00011570650076125272,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 26223,
+"phrase": "superseded by"
+},
+{
+"query": 36317,
+"agent": false,
+"queue": 4082,
+"full": {
+"top1": 35931,
+"top1_score": 0.1114767217102791,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 3,
+"link_rank": 2
+},
+"newest200": {
+"top1": 36232,
+"top1_score": 0.000800332413603921,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 34975,
+"phrase": "superseded by"
+},
+{
+"query": 30565,
+"agent": false,
+"queue": 3362,
+"full": {
+"top1": 30379,
+"top1_score": 0.5667824188468472,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 30379,
+"top1_score": 0.498306144316092,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 30379,
+"phrase": "in favor of"
+},
+{
+"query": 34766,
+"agent": false,
+"queue": 4132,
+"full": {
+"top1": 34691,
+"top1_score": 0.13316256232514267,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 34691,
+"top1_score": 0.10968810942337744,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 34691,
+"phrase": "superseded by"
+},
+{
+"query": 41353,
+"agent": false,
+"queue": 4462,
+"full": {
+"top1": 38886,
+"top1_score": 0.008493098733631998,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 9
+},
+"newest200": {
+"top1": 41072,
+"top1_score": 0.00021317101218763703,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 38683,
+"phrase": "superseded by"
+},
+{
+"query": 31474,
+"agent": false,
+"queue": 3589,
+"full": {
+"top1": 30243,
+"top1_score": 0.2603498197393387,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 31181,
+"top1_score": 0.00017373476777878528,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 30862,
+"phrase": "superseded by"
+},
+{
+"query": 39840,
+"agent": false,
+"queue": 4505,
+"full": {
+"top1": 39093,
+"top1_score": 0.04373732819729571,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 1
+},
+"newest200": {
+"top1": 39825,
+"top1_score": 0.0001228520349005535,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 37780,
+"phrase": "in favor of"
+},
+{
+"query": 31904,
+"agent": false,
+"queue": 3732,
+"full": {
+"top1": 30860,
+"top1_score": 0.0016528251084871456,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 31865,
+"top1_score": 0.0002654192536486803,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 30860,
+"phrase": "superseded by"
+},
+{
+"query": 32561,
+"agent": false,
+"queue": 3913,
+"full": {
+"top1": 32494,
+"top1_score": 0.34619990004268203,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 32494,
+"top1_score": 0.3491479838037359,
+"warn": false,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 32494,
+"phrase": "in favor of"
+},
+{
+"query": 48958,
+"agent": false,
+"queue": 5642,
+"full": {
+"top1": 48951,
+"top1_score": 0.9795460132748438,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 48951,
+"top1_score": 0.9798219750154127,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 48438,
+"phrase": "duplicate of"
+},
+{
+"query": 51926,
+"agent": true,
+"queue": 6060,
+"full": {
+"top1": 50187,
+"top1_score": 0.0029031537872965456,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1584,
+"link_rank": 918
+},
+"newest200": {
+"top1": 51888,
+"top1_score": 0.0006353111081410926,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 43250,
+"phrase": "in favor of"
+},
+{
+"query": 46785,
+"agent": false,
+"queue": 5269,
+"full": {
+"top1": 46741,
+"top1_score": 0.9996234305070331,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 46741,
+"top1_score": 0.9996234305070331,
+"warn": true,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"dup": 46741,
+"phrase": "superseded by"
+},
+{
+"query": 42420,
+"agent": false,
+"queue": 4613,
+"full": {
+"top1": 42039,
+"top1_score": 0.6687894313234815,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 42399,
+"top1_score": 0.00018674652367799417,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 42039,
+"phrase": "superseded by"
+},
+{
+"query": 38808,
+"agent": false,
+"queue": 4338,
+"full": {
+"top1": 35809,
+"top1_score": 0.5358856205765593,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 1
+},
+"newest200": {
+"top1": 38662,
+"top1_score": 0.0001511889167614749,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 35809,
+"phrase": "duplicate of"
+},
+{
+"query": 38999,
+"agent": false,
+"queue": 4381,
+"full": {
+"top1": 38998,
+"top1_score": 0.6430284594789554,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": true,
+"rank": 2,
+"link_rank": 2
+},
+"newest200": {
+"top1": 38998,
+"top1_score": 0.6615907664608359,
+"warn": true,
+"link_warn": true,
+"dup_in_queue": false
+},
+"dup": 38546,
+"phrase": "superseded by"
+},
+{
+"query": 36527,
+"agent": false,
+"queue": 4131,
+"full": {
+"top1": 34014,
+"top1_score": 0.02009558018402408,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 5,
+"link_rank": 5
+},
+"newest200": {
+"top1": 36523,
+"top1_score": 0.022016661434105512,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 34583,
+"phrase": "superseded by"
+},
+{
+"query": 28828,
+"agent": false,
+"queue": 2921,
+"full": {
+"top1": 28131,
+"top1_score": 0.011305481966900033,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 5,
+"link_rank": 3
+},
+"newest200": {
+"top1": 28647,
+"top1_score": 0.0036058549595888163,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 26752,
+"phrase": "in favor of"
+},
+{
+"query": 35742,
+"agent": false,
+"queue": 4120,
+"full": {
+"top1": 35138,
+"top1_score": 0.0015508529616642304,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": true,
+"rank": 1,
+"link_rank": 2
+},
+"newest200": {
+"top1": 35708,
+"top1_score": 0.003784258901088683,
+"warn": false,
+"link_warn": false,
+"dup_in_queue": false
+},
+"dup": 35138,
+"phrase": "replaced by"
+}
+],
+"neg": [
+{
+"query": 44090,
+"agent": false,
+"queue": 4778,
+"full": {
+"top1": 44085,
+"top1_score": 0.14110091677223874,
+"warn": false,
+"link_warn": true
+},
+"newest200": {
+"top1": 44085,
+"top1_score": 0.08902394989320979,
+"warn": false,
+"link_warn": true
+}
+},
+{
+"query": 44740,
+"agent": true,
+"queue": 4948,
+"full": {
+"top1": 39852,
+"top1_score": 0.0033572990423649664,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 44615,
+"top1_score": 0.0030905978067357954,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 27493,
+"agent": false,
+"queue": 3089,
+"full": {
+"top1": 23994,
+"top1_score": 0.007966017183386324,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 27463,
+"top1_score": 0.00037261553432996674,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 37425,
+"agent": false,
+"queue": 4180,
+"full": {
+"top1": 31348,
+"top1_score": 0.001846790846566183,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 37424,
+"top1_score": 0.0023716164994901836,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 40328,
+"agent": false,
+"queue": 4469,
+"full": {
+"top1": 40327,
+"top1_score": 0.3974216420998896,
+"warn": false,
+"link_warn": true
+},
+"newest200": {
+"top1": 40327,
+"top1_score": 0.46710969512969314,
+"warn": false,
+"link_warn": true
+}
+},
+{
+"query": 23736,
+"agent": false,
+"queue": 2381,
+"full": {
+"top1": 23479,
+"top1_score": 0.002372846927038449,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 23479,
+"top1_score": 0.0014359081295436794,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 50345,
+"agent": false,
+"queue": 5832,
+"full": {
+"top1": 38789,
+"top1_score": 0.0012406779389021979,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 50229,
+"top1_score": 0.00021812581346834707,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 46694,
+"agent": true,
+"queue": 5270,
+"full": {
+"top1": 46693,
+"top1_score": 0.24653579195301106,
+"warn": false,
+"link_warn": true
+},
+"newest200": {
+"top1": 46693,
+"top1_score": 0.23123777903458229,
+"warn": false,
+"link_warn": true
+}
+},
+{
+"query": 24947,
+"agent": false,
+"queue": 2605,
+"full": {
+"top1": 24139,
+"top1_score": 0.0193604946025123,
+"warn": false,
+"link_warn": true
+},
+"newest200": {
+"top1": 24934,
+"top1_score": 0.0071758171822809795,
+"warn": false,
+"link_warn": true
+}
+},
+{
+"query": 32353,
+"agent": false,
+"queue": 3837,
+"full": {
+"top1": 28986,
+"top1_score": 0.0004304483072925621,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 32317,
+"top1_score": 8.641483507296247e-05,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 46485,
+"agent": false,
+"queue": 5189,
+"full": {
+"top1": 45707,
+"top1_score": 0.018050574401814526,
+"warn": false,
+"link_warn": true
+},
+"newest200": {
+"top1": 46448,
+"top1_score": 0.03162029290285086,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 29032,
+"agent": false,
+"queue": 2959,
+"full": {
+"top1": 27611,
+"top1_score": 0.024396500661143523,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 28762,
+"top1_score": 0.0010164108966944229,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 40799,
+"agent": false,
+"queue": 4432,
+"full": {
+"top1": 30202,
+"top1_score": 0.002567690284860042,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 40788,
+"top1_score": 0.0031766961991513054,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 31442,
+"agent": false,
+"queue": 3588,
+"full": {
+"top1": 30389,
+"top1_score": 9.518617414558598e-05,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 31355,
+"top1_score": 3.610358764053301e-05,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 49625,
+"agent": false,
+"queue": 5649,
+"full": {
+"top1": 49490,
+"top1_score": 0.3695855375636876,
+"warn": false,
+"link_warn": true
+},
+"newest200": {
+"top1": 49490,
+"top1_score": 0.46174935000263656,
+"warn": false,
+"link_warn": true
+}
+},
+{
+"query": 48999,
+"agent": true,
+"queue": 5599,
+"full": {
+"top1": 44586,
+"top1_score": 0.0007404190780303808,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 48956,
+"top1_score": 7.610001370353464e-05,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 40095,
+"agent": false,
+"queue": 4508,
+"full": {
+"top1": 39450,
+"top1_score": 0.0004561258841466426,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 39964,
+"top1_score": 0.0005635348406724391,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 24333,
+"agent": false,
+"queue": 2518,
+"full": {
+"top1": 6754,
+"top1_score": 0.0002270778705318318,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 24057,
+"top1_score": 8.658047853962115e-05,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 26530,
+"agent": false,
+"queue": 2927,
+"full": {
+"top1": 26153,
+"top1_score": 0.0006670956247506696,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 26220,
+"top1_score": 0.00010857836137758579,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 51410,
+"agent": false,
+"queue": 5918,
+"full": {
+"top1": 50985,
+"top1_score": 0.006386479228364528,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 51220,
+"top1_score": 0.00022174464318329605,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 41942,
+"agent": false,
+"queue": 4532,
+"full": {
+"top1": 41940,
+"top1_score": 0.014179331283357402,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 41940,
+"top1_score": 0.012733972369652128,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 40071,
+"agent": false,
+"queue": 4494,
+"full": {
+"top1": 40067,
+"top1_score": 0.016841971498616565,
+"warn": false,
+"link_warn": true
+},
+"newest200": {
+"top1": 40067,
+"top1_score": 0.016701529524493993,
+"warn": false,
+"link_warn": true
+}
+},
+{
+"query": 37743,
+"agent": true,
+"queue": 4236,
+"full": {
+"top1": 33995,
+"top1_score": 0.22327184232744202,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 37581,
+"top1_score": 0.012791362430060812,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 50640,
+"agent": false,
+"queue": 5814,
+"full": {
+"top1": 50639,
+"top1_score": 0.27952439601119927,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 50639,
+"top1_score": 0.39290064876964276,
+"warn": false,
+"link_warn": false
+}
+},
+{
+"query": 47240,
+"agent": false,
+"queue": 5328,
+"full": {
+"top1": 45394,
+"top1_score": 0.0005259040558086697,
+"warn": false,
+"link_warn": false
+},
+"newest200": {
+"top1": 47120,
+"top1_score": 0.0001113584638977013,
+"warn": false,
+"link_warn": false
+}
+}
+]
+}
