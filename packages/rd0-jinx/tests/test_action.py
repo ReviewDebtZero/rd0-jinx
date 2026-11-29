@@ -169,6 +169,18 @@ def test_files_fetched_only_for_shortlist():
     assert len(fetched) <= 1 + 5 + 1  # new PR + shortlist + at most one linked extra
 
 
+def test_zero_shortlist_fetches_no_queue_files():
+    from rd0_jinx.pr import PR
+    from rd0_jinx.scorer import Detector
+
+    queue = [PR(number=n, title=f"Fix timeout {n}") for n in range(1, 30)]
+    loaded = []
+    Detector().order(
+        PR(number=99, title="Fix timeout"), queue, load=lambda c: loaded.append(c) or c, shortlist=0
+    )
+    assert loaded == []
+
+
 def test_two_stage_equals_one_stage_when_shortlist_covers_queue():
     from rd0_jinx.pr import PR
     from rd0_jinx.scorer import Detector

@@ -127,13 +127,13 @@ class Detector:
         scores = self.score_rows(rows)
         if load is None:
             return sorted(range(len(queue)), key=lambda i: -scores[i]), scores, rows, queue
-        k = shortlist or len(queue)
+        k = len(queue) if shortlist is None else max(0, shortlist)
         pick = sorted(range(len(queue)), key=lambda i: -scores[i])[:k]
         chosen = set(pick)
         linked = [
             i for i in range(len(queue)) if i not in chosen and rows[i]["same_issue"] + rows[i]["mention_ref"]
         ]
-        pick += linked[: max(1, k // 4)]
+        pick += linked[: max(1, k // 4) if k else 0]
         queue = list(queue)
         for i in pick:
             queue[i] = load(queue[i])
