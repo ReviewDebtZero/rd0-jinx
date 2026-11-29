@@ -1,6 +1,6 @@
 """Dry-run the shipped Action code path (rd0_jinx.action.run) on a repo's newest open PR: count API calls, time it, post nothing.
 
-Env: MAX_OPEN (default: the Action's default), OUT (default action_runtime_main.json)."""
+Env: MAX_OPEN (default: the Action's default), OUT (required; e.g. action_runtime_v012.json)."""
 import json
 import os
 import pathlib
@@ -32,4 +32,4 @@ for repo in sys.argv[1:]:
     dt = time.perf_counter() - t0
     out.append({"repo": repo, "pr": newest["number"], "max_open": MAX_OPEN, "queue_listed": len(gh.listed), "api_get_calls": gh.n, "would_comment": body is not None, "seconds": round(dt, 1)})
     print(out[-1], flush=True)
-pathlib.Path(os.path.dirname(os.path.abspath(__file__)), os.environ.get("OUT", "action_runtime_main.json")).write_text(json.dumps(out, indent=1))
+pathlib.Path(os.path.dirname(os.path.abspath(__file__)), os.environ["OUT"]).write_text(json.dumps(out, indent=1))
