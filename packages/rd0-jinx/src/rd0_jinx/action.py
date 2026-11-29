@@ -30,7 +30,8 @@ class GitHub:
             method=method,
             data=json.dumps(body).encode() if body is not None else None,
         )
-        req.add_header("Authorization", f"Bearer {self.token}")
+        if self.token:
+            req.add_header("Authorization", f"Bearer {self.token}")
         req.add_header("Accept", "application/vnd.github+json")
         req.add_header("X-GitHub-Api-Version", "2022-11-28")
         with urllib.request.urlopen(req, timeout=30) as r:
