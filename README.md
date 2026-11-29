@@ -88,7 +88,7 @@ jobs:
 ```
 
 That's it. Jinx posts one comment when a PR is opened or reopened. `pull_request_target` is safe because
-Jinx never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `top`, `embed`) are in
+Jinx never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `shortlist`, `top`, `embed`, `repo`) are in
 [`docs/USERS_GUIDE.md`](docs/USERS_GUIDE.md), which also covers the CLI, the Python API and learning
 templates from your own PRs.
 

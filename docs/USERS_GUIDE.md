@@ -10,11 +10,17 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
 - uses: ReviewDebtZero/rd0-jinx@v0.1.1
   with:
     threshold: ""        # empty = bundled default (0.5); lower catches more, with more false alarms
-    max-open-prs: "200"
+    max-open-prs: "10000" # open PRs compared against (listed 100 per API call)
+    shortlist: "20"       # best text/link matches whose files are fetched and compared
     top: "3"
     embed: "false"       # "true" adds MiniLM (installs PyTorch on every run)
     repo: ""             # empty = this repository; "owner/name" compares against that repo's open PRs
 ```
+
+Jinx lists up to `max-open-prs` open PRs and scores every one on title, description and links. It then
+fetches the changed files of only the `shortlist` best of them and rescores those on code overlap, so a run
+costs about one API call per 100 open PRs plus `shortlist` + 1 file listings (about 110 calls for an
+8,000-PR queue). A repository's `GITHUB_TOKEN` allows 1,000 calls per hour.
 
 `repo` only changes where the open queue is read from. The new PR is read from, and the comment is posted
 on, the repository running the workflow, so the token never needs write access to `repo`. Reading a public

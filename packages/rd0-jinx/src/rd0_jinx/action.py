@@ -16,6 +16,7 @@ from .scorer import Detector
 
 MARKER = "<!-- rd0_jinx:v1 -->"
 API = os.environ.get("GITHUB_API_URL", "https://api.github.com")
+SHORTLIST = 20
 
 
 class GitHub:
@@ -99,8 +100,12 @@ def run(
     top: int,
     embed: bool = False,
     queue_gh: GitHub | None = None,
+    shortlist: int = SHORTLIST,
 ) -> str | None:
-    """`gh` reads the new PR and posts the comment; `queue_gh` (default `gh`) reads the open queue."""
+    """`gh` reads the new PR and posts the comment; `queue_gh` (default `gh`) reads the open queue.
+
+    Up to `max_open` open PRs are listed and all are scored on text and links; files are fetched only for
+    the `shortlist` best of them, which are then rescored with code overlap."""
     queue_gh = queue_gh or gh
     same_repo = queue_gh.repo.casefold() == gh.repo.casefold()
     new = pr_from_api(gh, event["pull_request"])
@@ -115,7 +120,9 @@ def run(
         for d in queue_gh.pages("/pulls?state=open&sort=created&direction=desc", max_open)
         if not (same_repo and d["number"] == new.number)
     ]
-    queue = [pr_from_api(queue_gh, d) for d in open_prs]
+    # Listing is cheap (100 PRs per call); files are fetched only for the shortlist.
+    queue = [PR.from_dict(d) for d in open_prs]
+    by_number = {d["number"]: d for d in open_prs}
     embedder = None
     if embed:
         from .embed import Embedder
@@ -123,7 +130,9 @@ def run(
         embedder = Embedder()
     det = Detector(embedder=embedder)
     thr = det.threshold if threshold is None else threshold
-    matches = det.rank(new, queue, top=top)
+    matches = det.rank(
+        new, queue, top=top, load=lambda c: pr_from_api(queue_gh, by_number[c.number]), shortlist=shortlist
+    )
     if not any(m.score >= thr for m in matches):
         return None
     body = render(new, matches, thr, "" if same_repo else queue_gh.repo)
@@ -150,10 +159,11 @@ def main() -> int:
         event,
         gh,
         float(thr) if thr else None,
-        int(os.environ.get("INPUT_MAX_OPEN_PRS", "200")),
+        int(os.environ.get("INPUT_MAX_OPEN_PRS", "10000")),
         int(os.environ.get("INPUT_TOP", "3")),
         os.environ.get("INPUT_EMBED", "true").lower() == "true",
         GitHub(token, queue_repo),
+        int(os.environ.get("INPUT_SHORTLIST") or SHORTLIST),
     )
     print(body or "rd0_jinx: no likely duplicates")
     return 0

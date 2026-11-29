@@ -115,25 +115,54 @@ class Detector:
             out.append(1.0 / (1.0 + math.exp(-max(-30.0, min(30.0, z)))))
         return out
 
-    def rank(self, new: PR, queue: list[PR], top: int = 5) -> list[Match]:
+    def order(self, new: PR, queue: list[PR], load=None, shortlist: int | None = None):
+        """Rank `queue`; returns (indices best first, scores, feature rows, queue).
+
+        With `load`, the queue may hold PRs without files: every candidate is first scored on title,
+        description and links, then only the top `shortlist` (plus up to a quarter as many more that share
+        a link) are passed to `load`, which returns the PR with its files, and rescored with code
+        features. Candidates not loaded rank after the loaded ones."""
         queue = [c for c in queue if c.number != new.number]
         rows = self.featurize(new, queue)
         scores = self.score_rows(rows)
-        names, coef, mean, scale = self.w["features"], self.w["coef"], self.w["mean"], self.w["scale"]
-        contrib = [
-            {n: c * (f.get(n, 0.0) - m) / s for n, c, m, s in zip(names, coef, mean, scale)} for f in rows
+        if load is None:
+            return sorted(range(len(queue)), key=lambda i: -scores[i]), scores, rows, queue
+        k = shortlist or len(queue)
+        pick = sorted(range(len(queue)), key=lambda i: -scores[i])[:k]
+        chosen = set(pick)
+        linked = [
+            i for i in range(len(queue)) if i not in chosen and rows[i]["same_issue"] + rows[i]["mention_ref"]
         ]
-        order = sorted(range(len(queue)), key=lambda i: -scores[i])[:top]
+        pick += linked[: max(1, k // 4)]
+        queue = list(queue)
+        for i in pick:
+            queue[i] = load(queue[i])
+            rows[i].update(code_features(new, queue[i]))
+        for i, s in zip(pick, self.score_rows([rows[i] for i in pick])):
+            scores[i] = s
+        loaded = set(pick)
+        return sorted(range(len(queue)), key=lambda i: (i not in loaded, -scores[i])), scores, rows, queue
+
+    def rank(
+        self, new: PR, queue: list[PR], top: int = 5, load=None, shortlist: int | None = None
+    ) -> list[Match]:
+        order, scores, rows, queue = self.order(new, queue, load, shortlist)
+        names, coef, mean, scale = self.w["features"], self.w["coef"], self.w["mean"], self.w["scale"]
         return [
             Match(
                 queue[i].number,
                 scores[i],
-                explain(new, queue[i], rows[i], contrib[i]),
+                explain(
+                    new,
+                    queue[i],
+                    rows[i],
+                    {n: c * (rows[i].get(n, 0.0) - m) / s for n, c, m, s in zip(names, coef, mean, scale)},
+                ),
                 rows[i],
                 queue[i].title,
                 queue[i].url,
             )
-            for i in order
+            for i in order[:top]
         ]
 
 

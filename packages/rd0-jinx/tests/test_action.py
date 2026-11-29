@@ -141,3 +141,59 @@ def test_refs_into_queue_repo():
     pr = action.PR.from_dict({"number": 0, "title": "", "body": r})
     assert pr.mentions == {9} and not pr.linked_issues
     assert "/api/v1/issues/_" in action._refs_into("calls /api/v1/issues/31", "org/up")
+
+
+def test_files_fetched_only_for_shortlist():
+    def pr(n, t):
+        return {
+            "number": n,
+            "title": t,
+            "body": "",
+            "user": {"login": f"u{n}"},
+            "created_at": "2026-01-01T00:00:00Z",
+        }
+
+    queue = [pr(n, f"Update unrelated module number {n}") for n in range(10, 60)] + [
+        pr(1, "Fix session timeout in auth")
+    ]
+    files = {n: [{"filename": f"m{n}.py", "patch": "@@ -1 +1 @@\n+x = 1"}] for n in range(10, 60)}
+    files[1] = files[2] = [{"filename": "auth.py", "patch": "@@ -1,3 +1,4 @@\n+TIMEOUT = 3600 # seconds"}]
+    gh = FakeGH(queue, files)
+    fetched = []
+    pages = gh.pages
+    gh.pages = lambda path, limit: (
+        (fetched.append(path) if path.endswith("/files") else None) or pages(path, limit)
+    )
+    body = action.run({"pull_request": pr(2, "Fix session timeout")}, gh, None, 1000, 3, shortlist=5)
+    assert body and "#1 " in body
+    assert len(fetched) <= 1 + 5 + 1  # new PR + shortlist + at most one linked extra
+
+
+def test_two_stage_equals_one_stage_when_shortlist_covers_queue():
+    from rd0_jinx.pr import PR
+    from rd0_jinx.scorer import Detector
+
+    def pr(n, t, f, line):
+        return PR.from_dict(
+            {
+                "number": n,
+                "title": t,
+                "body": "",
+                "user": {"login": f"u{n}"},
+                "diff": f"diff --git a/{f} b/{f}\n@@ -1 +1 @@\n+{line}\n",
+                "files": [f],
+            }
+        )
+
+    full = [
+        pr(1, "Fix timeout", "auth.py", "TIMEOUT = 3600"),
+        pr(3, "Docs", "README.md", "typo"),
+        pr(4, "Refactor auth", "auth.py", "def login(): pass"),
+    ]
+    new = pr(2, "Fix session timeout", "auth.py", "TIMEOUT = 3600")
+    bare = [PR.from_dict({"number": p.number, "title": p.title, "body": ""}) for p in full]
+    det, by = Detector(), {p.number: p for p in full}
+    one = det.rank(new, full, top=3)
+    two = det.rank(new, bare, top=3, load=lambda c: by[c.number], shortlist=3)
+    assert [m.number for m in one] == [m.number for m in two]
+    assert [round(m.score, 6) for m in one] == [round(m.score, 6) for m in two]

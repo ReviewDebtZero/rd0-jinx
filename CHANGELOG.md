@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Action: the whole open queue is compared, not just the 200 most recent PRs. Every open PR (up to
+  `max-open-prs`, now 10000) is scored on title, description and links; files are fetched only for the
+  `shortlist` best (new input, default 20), which are rescored on code overlap. On vllm-project/vllm
+  (8,000+ open PRs) a run costs about 110 API calls.
+- `Detector.rank` and the new `Detector.order` take an optional `load` callback and `shortlist` size for
+  this two-stage ranking; without `load` they behave as before.
+
 ## v0.1.1 (2026-11-28)
 
 - Reasons: a reason is listed only when its signal raises the pair's score (per-feature contribution > 0).

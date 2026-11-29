@@ -11,8 +11,11 @@ inputs:
     description: Minimum score (0-1) to post a comment. Empty = bundled default
     default: ""
   max-open-prs:
-    description: Max number of open PRs to compare against
-    default: "200"
+    description: Max number of open PRs to compare against (listed 100 per API call and scored on text and links)
+    default: "10000"
+  shortlist:
+    description: How many of the best-scoring open PRs get their files fetched and are rescored on code overlap
+    default: "20"
   top:
     description: Max matches listed in the comment
     default: "3"
@@ -37,6 +40,7 @@ runs:
         INPUT_GITHUB_TOKEN: ${{ inputs.github-token }}
         INPUT_THRESHOLD: ${{ inputs.threshold }}
         INPUT_MAX_OPEN_PRS: ${{ inputs.max-open-prs }}
+        INPUT_SHORTLIST: ${{ inputs.shortlist }}
         INPUT_TOP: ${{ inputs.top }}
         INPUT_EMBED: ${{ inputs.embed }}
         INPUT_REPO: ${{ inputs.repo }}

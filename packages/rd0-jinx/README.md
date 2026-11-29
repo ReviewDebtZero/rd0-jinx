@@ -67,7 +67,8 @@ for m in det.rank(new, queue, top=3):
 - uses: ReviewDebtZero/rd0-jinx@v0.1.1
   with:
     threshold: ""        # empty = bundled default (0.5)
-    max-open-prs: "200"
+    max-open-prs: "10000"  # open PRs listed and scored on text and links
+    shortlist: "20"        # best matches whose files are fetched and compared
 ```
 
 ## License
