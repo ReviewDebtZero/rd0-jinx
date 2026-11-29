@@ -248,6 +248,15 @@ if os.path.exists(os.path.join(HOT, "summary.json")):
             for x in xa["sweep_full"]:
                 if x["t"] == 0.3:
                     nm(pre + "xaFlagThirty", pct(x["flag_dup"])); nm(pre + "xaFARThirtyK", x["warn_clean"]["k"])
+        if h.get("precheck"):
+            for mode, tag in (("after", "preAfter"), ("before", "preBefore")):
+                pc = h["precheck"][mode]
+                for t2, k in [("ROne", "jinx_r1"), ("RFive", "jinx_r5"), ("LinkROne", "link_r1")]:
+                    nm(pre + tag + t2, dec(pc[k])); nm(pre + tag + t2 + "Lo", f"{pc[k]['lo']:.2f}"); nm(pre + tag + t2 + "Hi", f"{pc[k]['hi']:.2f}")
+                for x in pc["sweep"]:
+                    w = {0.3: "Thirty", 0.5: "Half"}.get(x["t"])
+                    if w:
+                        nm(pre + tag + "Flag" + w, pct(x["flag_dup"])); nm(pre + tag + "FAR" + w + "K", x["warn_clean"]["k"])
         for x in h["sweep_full"]:
             if x["t"] == 0.3:
                 nm(pre + "FlagThirty", pct(x["flag_dup"])); nm(pre + "FARThirtyK", x["warn_clean"]["k"])

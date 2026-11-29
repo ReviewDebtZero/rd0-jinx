@@ -13,6 +13,9 @@
 - Action: a comment from an earlier run is edited to say no likely duplicate remains when a re-run finds none.
 - Action: API errors and rate limits print a warning and exit 0, so Jinx never fails a contributor's PR.
 - Action: `actions/setup-python` is pinned to a commit SHA.
+- CLI: new `jinx precheck` compares a local branch (`git diff` against the merge base and the first commit
+  subject) or, with `--no-diff`, a task description and `--issue` links with a repository's open PRs before a
+  PR is opened; `--exit-code` exits 1 on a likely duplicate, for agents and pre-push hooks.
 - Benchmark: `research/experiments/hotrepos/` (8 large repositories plus openclaw, whole-queue replay).
 
 ## v0.1.1 (2026-11-28)

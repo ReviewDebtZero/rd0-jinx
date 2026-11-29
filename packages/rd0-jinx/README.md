@@ -47,6 +47,37 @@ a JSON-lines file.
 | `--embed` | Also use the local MiniLM text model (needs `[embed]`) |
 | `--templates FILE` | Use templates learned from your own PRs |
 
+## Before you open a PR: `jinx precheck`
+
+Run it on your branch (or as an agent's last step before `gh pr create`). It reads the open PRs of the
+repository from the GitHub API (token from `GITHUB_TOKEN`, `GH_TOKEN` or `gh auth token`) and compares
+`git diff $(git merge-base origin/main HEAD)` and your first commit subject with all of them, with the
+same two-stage ranking as the Action.
+
+```bash
+jinx precheck                                  # after coding: branch diff + commit subject
+jinx precheck --issue 123 --exit-code          # also counts PRs that link issue 123; exit 1 on a match
+jinx precheck --no-diff --title "Add Granite 4 tool parser" --issue 123   # before coding: task text only
+```
+
+| Flag | What it does |
+|---|---|
+| `--repo owner/name` | Repository to read open PRs from (default: the `origin` remote) |
+| `--base REF` | Branch the change starts from (default `origin/main`) |
+| `--no-diff` | Before coding: compare only `--title`, `--body` and `--issue` |
+| `--issue N` | Issue the change addresses (repeatable) |
+| `--author LOGIN --skip-same-author` | Ignore your own open PRs |
+| `--open-queue FILE` | Read open PRs from a file instead of the API |
+| `--exit-code` | Exit 1 when a likely duplicate is found |
+
+Before coding there is no code to compare, so only titles, descriptions and links count; on the
+large-repository benchmark this mode is weaker (see `research/experiments/hotrepos/`). A line for `AGENTS.md`:
+
+```text
+Before opening a PR, run `jinx precheck --exit-code`. If it reports a likely duplicate, stop and
+comment on that PR instead of opening a new one.
+```
+
 ## In Python
 
 ```python

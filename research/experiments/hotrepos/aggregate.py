@@ -93,6 +93,34 @@ def xa_summary(R, thr):
     }
 
 
+def pc_summary(R, thr):
+    """`jinx precheck` modes (score_precheck.py): after coding (diff + title) and before coding (task text)."""
+    X = [
+        json.loads(f.read_text()) for r in R if (f := H / f"pc_{r['repo'].replace('/', '__')}.json").exists()
+    ]
+    if len(X) != len(R):
+        return None
+    pos = [p for x in X for p in x["pos"]]
+    neg = [n for x in X for n in x["neg"]]
+    fr = lambda xs: wilson(sum(xs := [bool(x) for x in xs]), len(xs))
+    out = {}
+    for m in ("after", "before"):
+        out[m] = {
+            "jinx_r1": fr(p[m] and p[m].get("rank") == 1 for p in pos),
+            "jinx_r5": fr(p[m] and (p[m].get("rank") or 99) <= 5 for p in pos),
+            "link_r1": fr(p[m] and p[m].get("link_rank") == 1 for p in pos),
+            "sweep": [
+                {
+                    "t": t,
+                    "flag_dup": fr(p[m] and p[m].get("rank") == 1 and p[m]["top1_score"] >= t for p in pos),
+                    "warn_clean": fr(n[m] and n[m]["top1_score"] >= t for n in neg),
+                }
+                for t in (0.1, 0.2, 0.3, 0.4, 0.5)
+            ],
+        }
+    return out
+
+
 def summary(R):
     pos = [p for r in R for p in r["pos"]]
     neg = [n for r in R for n in r["neg"]]
@@ -143,6 +171,7 @@ def summary(R):
         "link_warn_neg_full": frac(n["full"] and n["full"]["link_warn"] for n in neg),
         "jinx_minus_link_r1_full": paired_r1(R),
         "skip_same_author": xa_summary(R, R[0]["threshold"]),
+        "precheck": pc_summary(R, R[0]["threshold"]),
     }
 
 

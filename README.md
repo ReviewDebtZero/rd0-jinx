@@ -67,6 +67,10 @@ PR #44134: checked 19 open PRs in 12 ms. 1 likely duplicate(s) (score >= 0.50).
                - similar title/description after removing agent template text (0.50)
 ```
 
+Before opening a PR, `jinx precheck` runs the same check on your local branch against the repository's
+open PRs (`--no-diff --title ... --issue N` before any code exists); see the
+[user guide](docs/USERS_GUIDE.md#before-you-open-a-pr-jinx-precheck).
+
 ## Add it to your repo
 
 `.github/workflows/jinx.yml`:
