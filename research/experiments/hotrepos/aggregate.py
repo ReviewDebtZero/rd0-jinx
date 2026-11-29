@@ -21,14 +21,22 @@ def wilson(k, n, z=1.96):
     return {"k": k, "n": n, "rate": p, "lo": max(0.0, c - h), "hi": min(1.0, c + h)}
 
 
+# PR authors needed for the same-author split; index_*.json (not committed) is the source when present.
+AUTHORS_FILE = H / "authors.json"
+AUTHORS = json.loads(AUTHORS_FILE.read_text()) if AUTHORS_FILE.exists() else {}
 AUTHOR = {}
 
 
 def author(repo, n):
     if repo not in AUTHOR:
-        idx = json.loads((H / f"index_{repo.replace('/', '__')}.json").read_text())
-        AUTHOR[repo] = {d["number"]: d["user"]["login"].lower() for d in idx}
-    return AUTHOR[repo].get(n)
+        f = H / f"index_{repo.replace('/', '__')}.json"
+        if f.exists():
+            AUTHOR[repo] = {d["number"]: d["user"]["login"].lower() for d in json.loads(f.read_text())}
+        else:
+            AUTHOR[repo] = {int(k): v for k, v in AUTHORS.get(repo, {}).items()}
+    a = AUTHOR[repo].get(n)
+    AUTHORS.setdefault(repo, {})[str(n)] = a
+    return a
 
 
 def sweep(pos, neg, s="full"):
@@ -100,6 +108,7 @@ out = {k: summary([r]) for k, r in res.items()}
 if len(main) > 1:
     out["pooled"] = summary(list(main.values()))
 (H / "summary.json").write_text(json.dumps(out, indent=1))
+AUTHORS_FILE.write_text(json.dumps(AUTHORS, indent=1, sort_keys=True))
 
 COLS = [
     ("pairs", lambda s: f"{s['pos']}/{s['cross_author_pairs']}"),
