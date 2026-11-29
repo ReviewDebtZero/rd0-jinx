@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-16a34a"></a>
+  <a href="https://doi.org/10.5281/zenodo.24650026"><img alt="DOI" src="https://zenodo.org/badge/github/1453278878.svg"></a>
   <a href="https://pypi.org/project/rd0-jinx/"><img alt="PyPI" src="https://img.shields.io/pypi/v/rd0-jinx?color=3775a9&logo=pypi&logoColor=white"></a>
   <img alt="CPU only" src="https://img.shields.io/badge/runs%20on-CPU%20only-0d9488">
   <img alt="No API key" src="https://img.shields.io/badge/API%20key-not%20needed-4f46e5">
