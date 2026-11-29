@@ -35,6 +35,8 @@ def cmd_check(a) -> int:
     t0 = time.perf_counter()
     new = PR.from_dict(_attach_diff(_load(a.new_pr)[0], a.diff))
     queue = [PR.from_dict(d) for d in _load(a.open_queue)]
+    if a.skip_same_author and new.author:
+        queue = [c for c in queue if c.author.casefold() != new.author.casefold()]
     embedder = None
     if a.embed:
         from .embed import Embedder
@@ -103,6 +105,7 @@ def main(argv=None) -> int:
         help="also use a local embedding model (needs rd0-jinx[embed])",
     )
     c.add_argument("--templates", help="template file from `jinx learn-templates`")
+    c.add_argument("--skip-same-author", action="store_true", help="ignore open PRs by the new PR's author")
     c.add_argument("--json", action="store_true")
     c.set_defaults(fn=cmd_check)
     lt = sub.add_parser("learn-templates", help="learn agent boilerplate lines from a PR corpus")

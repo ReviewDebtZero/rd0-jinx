@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.2 (2026-11-29)
 
 - Action: the whole open queue is compared, not just the 200 most recent PRs. Every open PR (up to
   `max-open-prs`, now 10000) is scored on title, description and links; files are fetched only for the
@@ -8,6 +8,12 @@
   vllm-project/vllm (8,286 open PRs) made 104 API calls in 122 s.
 - `Detector.rank` and the new `Detector.order` take an optional `load` callback and `shortlist` size for
   this two-stage ranking; without `load` they behave as before.
+- Action: new `skip-same-author` input (default `"false"`) leaves the PR author's own open PRs out of the
+  queue; `jinx check --skip-same-author` does the same locally.
+- Action: a comment from an earlier run is edited to say no likely duplicate remains when a re-run finds none.
+- Action: API errors and rate limits print a warning and exit 0, so Jinx never fails a contributor's PR.
+- Action: `actions/setup-python` is pinned to a commit SHA.
+- Benchmark: `research/experiments/hotrepos/` (8 large repositories plus openclaw, whole-queue replay).
 
 ## v0.1.1 (2026-11-28)
 

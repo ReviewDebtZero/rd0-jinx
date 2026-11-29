@@ -7,7 +7,7 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
 ## As a GitHub Action
 
 ```yaml
-- uses: ReviewDebtZero/rd0-jinx@v0.1.1
+- uses: ReviewDebtZero/rd0-jinx@v0.1.2
   with:
     threshold: ""        # empty = bundled default (0.5); lower catches more, with more false alarms
     max-open-prs: "10000" # open PRs compared against (listed 100 per API call)
@@ -15,7 +15,18 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
     top: "3"
     embed: "false"       # "true" adds MiniLM (installs PyTorch on every run)
     repo: ""             # empty = this repository; "owner/name" compares against that repo's open PRs
+    skip-same-author: "false"  # "true" leaves out the PR author's own open PRs (stacked or backport series)
 ```
+
+The comment is posted once and edited in place on later runs; if a later run finds no match above the
+threshold, the comment is changed to say so. To re-check on every push, add `synchronize` to the workflow's
+`types` (one run, about 110 API calls on an 8,000-PR queue, per push). If the GitHub API fails or the
+token runs out of calls, Jinx prints a warning and the job still succeeds, so it never fails a contributor's PR.
+
+On large repositories the default threshold is cautious: on 341 maintainer-labelled duplicates from eight
+busy repositories Jinx ranked the right PR first for 72% but scored it above 0.5 for 29%. Most warnings on
+PRs with no duplicate pointed to the same author's follow-up or backport PRs; `skip-same-author: "true"`
+removes those, at the cost of missing an author who reopens the same change as a new PR.
 
 Jinx lists up to `max-open-prs` open PRs and scores every one on title, description and links. It then
 fetches the changed files of only the `shortlist` best of them and rescores those on code overlap, so a run

@@ -6,6 +6,7 @@ import glob
 import json
 import math
 import pathlib
+import random
 import statistics as st
 
 H = pathlib.Path(__file__).parent
@@ -41,11 +42,55 @@ def author(repo, n):
 
 def sweep(pos, neg, s="full"):
     out = []
-    for t in (0.5, 0.6, 0.7, 0.8, 0.9, 0.95):
+    for t in (0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95):
         flag = [bool(p[s] and p[s]["top1"] == p["dup"] and p[s]["top1_score"] >= t) for p in pos]
         fa = [bool(n[s] and n[s]["top1_score"] >= t) for n in neg]
         out.append({"t": t, "flag_dup": wilson(sum(flag), len(flag)), "warn_clean": wilson(sum(fa), len(fa))})
     return out
+
+
+def paired_r1(R, B=2000):
+    """Jinx minus link rule, whole-queue R@1; pairs resampled within each repository (seed 0)."""
+    rnd = random.Random(0)
+    hit = lambda p, key: bool(p["full"] and p["full"].get(key) == 1)
+    groups = [[(hit(p, "rank"), hit(p, "link_rank")) for p in r["pos"]] for r in R]
+    groups = [g for g in groups if g]
+    n = sum(map(len, groups))
+    d = sum(a - b for g in groups for a, b in g) / n
+    boot = sorted(sum(a - b for g in groups for a, b in (rnd.choice(g) for _ in g)) / n for _ in range(B))
+    return {"diff": d, "lo": boot[int(0.025 * B)], "hi": boot[int(0.975 * B) - 1], "n": n}
+
+
+def xa_summary(R, thr):
+    """skip-same-author on (score_xa.py): the query author's own open PRs are left out of the queue."""
+    X = [
+        json.loads(f.read_text()) for r in R if (f := H / f"xa_{r['repo'].replace('/', '__')}.json").exists()
+    ]
+    if len(X) != len(R):
+        return None
+    pos = [p for x in X for p in x["pos"]]
+    neg = [n for x in X for n in x["neg"]]
+    fr = lambda xs: wilson(sum(xs := [bool(x) for x in xs]), len(xs))
+    return {
+        "jinx_r1_full": fr(p["full"] and p["full"].get("rank") == 1 for p in pos),
+        "jinx_r5_full": fr(p["full"] and (p["full"].get("rank") or 99) <= 5 for p in pos),
+        "link_r1_full": fr(p["full"] and p["full"].get("link_rank") == 1 for p in pos),
+        "jinx_warn_dup_full": fr(
+            p["full"] and p["full"].get("rank") == 1 and p["full"]["top1_score"] >= thr for p in pos
+        ),
+        "jinx_warn_neg_full": fr(n["full"] and n["full"]["top1_score"] >= thr for n in neg),
+        "link_warn_neg_full": fr(n["full"] and n["full"]["link_warn"] for n in neg),
+        "sweep_full": [
+            {
+                "t": t,
+                "flag_dup": fr(
+                    p["full"] and p["full"].get("rank") == 1 and p["full"]["top1_score"] >= t for p in pos
+                ),
+                "warn_clean": fr(n["full"] and n["full"]["top1_score"] >= t for n in neg),
+            }
+            for t in (0.1, 0.2, 0.3, 0.4, 0.5)
+        ],
+    }
 
 
 def summary(R):
@@ -96,6 +141,8 @@ def summary(R):
         "jinx_warn_neg_full_cross_author": wilson(sum(neg_cross), len(neg_cross)),
         "sweep_full": sweep(pos, neg),
         "link_warn_neg_full": frac(n["full"] and n["full"]["link_warn"] for n in neg),
+        "jinx_minus_link_r1_full": paired_r1(R),
+        "skip_same_author": xa_summary(R, R[0]["threshold"]),
     }
 
 

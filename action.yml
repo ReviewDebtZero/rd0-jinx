@@ -16,6 +16,9 @@ inputs:
   shortlist:
     description: How many of the best-scoring open PRs get their files fetched and are rescored on code overlap
     default: "20"
+  skip-same-author:
+    description: '"true" leaves the PR author''s own open PRs (stacked or backport series) out of the comparison'
+    default: "false"
   top:
     description: Max matches listed in the comment
     default: "3"
@@ -28,7 +31,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
       with:
         python-version: "3.11"
     - shell: bash
@@ -41,6 +44,7 @@ runs:
         INPUT_THRESHOLD: ${{ inputs.threshold }}
         INPUT_MAX_OPEN_PRS: ${{ inputs.max-open-prs }}
         INPUT_SHORTLIST: ${{ inputs.shortlist }}
+        INPUT_SKIP_SAME_AUTHOR: ${{ inputs.skip-same-author }}
         INPUT_TOP: ${{ inputs.top }}
         INPUT_EMBED: ${{ inputs.embed }}
         INPUT_REPO: ${{ inputs.repo }}

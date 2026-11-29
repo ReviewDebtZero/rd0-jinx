@@ -209,3 +209,63 @@ def test_two_stage_equals_one_stage_when_shortlist_covers_queue():
     two = det.rank(new, bare, top=3, load=lambda c: by[c.number], shortlist=3)
     assert [m.number for m in one] == [m.number for m in two]
     assert [round(m.score, 6) for m in one] == [round(m.score, 6) for m in two]
+
+
+def _api_pr(n, t, b, login=None):
+    return {
+        "number": n,
+        "title": t,
+        "body": b,
+        "user": {"login": login or f"u{n}"},
+        "created_at": f"2026-01-0{n}T00:00:00Z",
+    }
+
+
+_SAME = [{"filename": "auth.py", "patch": "@@ -1,3 +1,4 @@\n+TIMEOUT = 3600 # seconds"}]
+
+
+def test_skip_same_author_drops_own_prs():
+    gh = FakeGH([_api_pr(1, "Fix timeout", "Fixes #9", "me")], {1: _SAME, 2: _SAME})
+    new = {"pull_request": _api_pr(2, "Fix session timeout", "Fixes #9", "Me")}
+    assert action.run(new, gh, None, 50, 3) is not None
+    gh = FakeGH([_api_pr(1, "Fix timeout", "Fixes #9", "me")], {1: _SAME, 2: _SAME})
+    assert action.run(new, gh, None, 50, 3, skip_same_author=True) is None and gh.posted == []
+
+
+class CommentGH(FakeGH):
+    def __init__(self, prs, files, comments):
+        super().__init__(prs, files)
+        self.comments = comments
+
+    def pages(self, path, limit):
+        if path.endswith("/comments"):
+            return self.comments
+        return super().pages(path, limit)
+
+
+def test_stale_comment_is_cleared_once():
+    old = [{"id": 5, "body": action.MARKER + "\n**Jinx:** this PR may duplicate 1 open PR(s)."}]
+    gh = CommentGH([_api_pr(3, "Docs", "typo")], {2: _SAME, 3: []}, old)
+    assert action.run({"pull_request": _api_pr(2, "Fix session timeout", "")}, gh, None, 50, 3) is None
+    assert gh.posted == [("PATCH", "/issues/comments/5", {"body": action.MARKER + "\n" + action.CLEARED})]
+    gh = CommentGH(
+        [_api_pr(3, "Docs", "typo")], {2: _SAME, 3: []}, [{"id": 5, "body": gh.posted[0][2]["body"]}]
+    )
+    action.run({"pull_request": _api_pr(2, "Fix session timeout", "")}, gh, None, 50, 3)
+    assert gh.posted == []
+
+
+def test_main_fails_open_on_api_error(tmp_path, monkeypatch, capsys):
+    import json
+
+    ev = tmp_path / "event.json"
+    ev.write_text(json.dumps({"pull_request": _api_pr(2, "t", "")}))
+    monkeypatch.setenv("GITHUB_EVENT_PATH", str(ev))
+    monkeypatch.setenv("INPUT_GITHUB_TOKEN", "t")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "o/r")
+
+    def boom(*a, **k):
+        raise OSError("HTTP Error 403: rate limit exceeded")
+
+    monkeypatch.setattr(action, "run", boom)
+    assert action.main() == 0 and "::warning::rd0_jinx: skipped" in capsys.readouterr().out
