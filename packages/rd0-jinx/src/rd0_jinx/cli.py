@@ -118,7 +118,7 @@ def cmd_precheck(a) -> int:
     title, body, diff = a.title, a.body or "", ""
     if not a.no_diff:
         base = _git("merge-base", a.base, "HEAD").strip()
-        diff = _git("diff", base)
+        diff = _git("diff", "--no-color", "--no-ext-diff", base)
         subjects = _git("log", "--reverse", "--format=%s", f"{base}..HEAD").splitlines()
         if title is None and subjects:
             title = subjects[0]
