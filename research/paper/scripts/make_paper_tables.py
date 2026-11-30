@@ -157,8 +157,8 @@ TT = [("jinxlex", "Jinx, default (lexical)"), ("jinx", "Jinx with MiniLM"), ("in
 rows = []
 for k, lab in TT:
     r, f = S[(S.group == CA) & (S.method == M[k])].iloc[0], FAc.loc[M[k]]
-    rows.append(("\\rowcolor{jinxrow}" if k == "jinxlex" else "") + f"{lab} & {r['R@1']:.3f} & {100 * f['cross-author correct alerts']:.0f}\\% & "
+    rows.append(("\\rowcolor{jinxrow}" if k == "jinxlex" else "") + f"{lab} & {r['R@1']:.3f} & "
                 + f"{100 * f.FAR:.1f} [{100 * f['FAR lo']:.1f}, {100 * f['FAR hi']:.1f}] & {'yes' if k.startswith('jinx') else 'no'} \\\\")
 pathlib.Path(OUT, "tab_tool.tex").write_text(
-    "\\begin{tabular}{@{}lcccc@{}}\\toprule\nMethod & R@1 & Flagged & False alarms \\% & Explains code \\\\\\midrule\n" + "\n".join(rows)
+    "\\begin{tabular}{@{}lccc@{}}\\toprule\nMethod & R@1 & False alarms \\% & Explains code \\\\\\midrule\n" + "\n".join(rows)
     + "\n\\bottomrule\\end{tabular}\n")

@@ -1,0 +1,402 @@
+[
+{
+"repo": "vercel/next.js",
+"closed": 92507,
+"kept": 94999,
+"phrase": "superseded by",
+"commenter": "aurorascharff",
+"comment_at": "2026-06-20T19:02:21Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 92514,
+"kept": 92501,
+"phrase": "duplicate of",
+"commenter": "mischnic",
+"comment_at": "2026-04-08T12:34:26Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 92613,
+"kept": 92546,
+"phrase": "superseded by",
+"commenter": "devjiwonchoi",
+"comment_at": "2026-04-10T17:51:56Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 92622,
+"kept": 92630,
+"phrase": "in favor of",
+"commenter": "timneutkens",
+"comment_at": "2026-04-15T14:37:22Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 92727,
+"kept": 93740,
+"phrase": "in favor of",
+"commenter": "claygeo",
+"comment_at": "2026-06-19T23:15:19Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 93281,
+"kept": 92590,
+"phrase": "in favor of",
+"commenter": "eps1lon",
+"comment_at": "2026-04-29T14:59:17Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 93410,
+"kept": 93442,
+"phrase": "superseded by",
+"commenter": "aurorascharff",
+"comment_at": "2026-05-03T11:44:09Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 93505,
+"kept": 93465,
+"phrase": "in favor of",
+"commenter": "eps1lon",
+"comment_at": "2026-05-26T17:01:55Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 93581,
+"kept": 93541,
+"phrase": "in favor of",
+"commenter": "eps1lon",
+"comment_at": "2026-05-07T08:13:43Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 93582,
+"kept": 95516,
+"phrase": "in favor of",
+"commenter": "sleitor",
+"comment_at": "2026-10-03T17:49:55Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 93603,
+"kept": 94027,
+"phrase": "superseded by",
+"commenter": "samselikoff",
+"comment_at": "2026-05-21T21:42:38Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 94819,
+"kept": 94820,
+"phrase": "superseded by",
+"commenter": "gaojude",
+"comment_at": "2026-06-15T14:36:21Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 94902,
+"kept": 95393,
+"phrase": "superseded by",
+"commenter": "acdlite",
+"comment_at": "2026-07-02T04:14:50Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 94914,
+"kept": 94555,
+"phrase": "in favor of",
+"commenter": "gaojude",
+"comment_at": "2026-06-17T18:50:03Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 95208,
+"kept": 95207,
+"phrase": "duplicate of",
+"commenter": "eps1lon",
+"comment_at": "2026-06-26T16:50:24Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 95224,
+"kept": 95317,
+"phrase": "superseded by",
+"commenter": "devjiwonchoi",
+"comment_at": "2026-06-30T17:53:27Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 95370,
+"kept": 95607,
+"phrase": "in favor of",
+"commenter": "timneutkens",
+"comment_at": "2026-07-08T20:00:48Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 95388,
+"kept": 95968,
+"phrase": "superseded by",
+"commenter": "devjiwonchoi",
+"comment_at": "2026-07-23T21:28:08Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 95413,
+"kept": 97134,
+"phrase": "in favor of",
+"commenter": "marcoshernanz",
+"comment_at": "2026-08-10T20:04:38Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 95806,
+"kept": 95807,
+"phrase": "superseded by",
+"commenter": "gaearon",
+"comment_at": "2026-07-15T04:48:30Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 95902,
+"kept": 95903,
+"phrase": "superseded by",
+"commenter": "marcoshernanz",
+"comment_at": "2026-07-17T17:19:42Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 96054,
+"kept": 96060,
+"phrase": "replaced by",
+"commenter": "eps1lon",
+"comment_at": "2026-07-23T12:59:49Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 96352,
+"kept": 96433,
+"phrase": "superseded by",
+"commenter": "marcoshernanz",
+"comment_at": "2026-07-31T16:49:08Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 96379,
+"kept": 96678,
+"phrase": "in favor of",
+"commenter": "lukesandberg",
+"comment_at": "2026-08-04T20:57:47Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 96506,
+"kept": 96857,
+"phrase": "superseded by",
+"commenter": "lukesandberg",
+"comment_at": "2026-08-06T19:16:02Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 96621,
+"kept": 96681,
+"phrase": "in favor of",
+"commenter": "lukesandberg",
+"comment_at": "2026-08-04T21:33:50Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 96695,
+"kept": 96259,
+"phrase": "duplicate of",
+"commenter": "LouisTsang-jk",
+"comment_at": "2026-08-07T00:37:44Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 96998,
+"kept": 97132,
+"phrase": "in favor of",
+"commenter": "marcoshernanz",
+"comment_at": "2026-08-10T20:00:36Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 97043,
+"kept": 96447,
+"phrase": "in favor of",
+"commenter": "Kalhama",
+"comment_at": "2026-08-10T13:58:40Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 97391,
+"kept": 97476,
+"phrase": "superseded by",
+"commenter": "unstubbable",
+"comment_at": "2026-08-19T07:42:53Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 97690,
+"kept": 97710,
+"phrase": "in favor of",
+"commenter": "marcoshernanz",
+"comment_at": "2026-08-21T20:08:42Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 97907,
+"kept": 98974,
+"phrase": "superseded by",
+"commenter": "shoemoney",
+"comment_at": "2026-09-27T03:09:46Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 97958,
+"kept": 97993,
+"phrase": "superseded by",
+"commenter": "marcoshernanz",
+"comment_at": "2026-08-27T18:54:13Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98028,
+"kept": 98398,
+"phrase": "in favor of",
+"commenter": "Bekon0700",
+"comment_at": "2026-09-29T10:26:50Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98204,
+"kept": 98661,
+"phrase": "in favor of",
+"commenter": "agentHits",
+"comment_at": "2026-09-15T23:36:42Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98245,
+"kept": 98271,
+"phrase": "duplicate of",
+"commenter": "styfle",
+"comment_at": "2026-11-04T22:41:48Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98460,
+"kept": 98512,
+"phrase": "superseded by",
+"commenter": "gnoff",
+"comment_at": "2026-09-10T19:28:12Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98857,
+"kept": 98971,
+"phrase": "superseded by",
+"commenter": "acdlite",
+"comment_at": "2026-09-21T00:17:35Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98858,
+"kept": 98974,
+"phrase": "superseded by",
+"commenter": "acdlite",
+"comment_at": "2026-09-21T00:17:39Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98890,
+"kept": 98944,
+"phrase": "superseded by",
+"commenter": "gnoff",
+"comment_at": "2026-09-19T22:04:25Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98892,
+"kept": 98950,
+"phrase": "superseded by",
+"commenter": "gnoff",
+"comment_at": "2026-09-19T23:56:21Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 98938,
+"kept": 98973,
+"phrase": "superseded by",
+"commenter": "acdlite",
+"comment_at": "2026-09-21T00:17:37Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 99515,
+"kept": 99702,
+"phrase": "superseded by",
+"commenter": "devjiwonchoi",
+"comment_at": "2026-10-06T03:06:24Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 99516,
+"kept": 99702,
+"phrase": "superseded by",
+"commenter": "devjiwonchoi",
+"comment_at": "2026-10-06T03:06:39Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 99926,
+"kept": 99929,
+"phrase": "superseded by",
+"commenter": "eps1lon",
+"comment_at": "2026-10-09T16:39:40Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 100347,
+"kept": 101105,
+"phrase": "superseded by",
+"commenter": "sleitor",
+"comment_at": "2026-11-09T10:15:50Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 100611,
+"kept": 101477,
+"phrase": "superseded by",
+"commenter": "wwewtech",
+"comment_at": "2026-11-10T11:04:18Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 100913,
+"kept": 101077,
+"phrase": "superseded by",
+"commenter": "unstubbable",
+"comment_at": "2026-11-03T07:52:22Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 101819,
+"kept": 101850,
+"phrase": "superseded by",
+"commenter": "lukesandberg",
+"comment_at": "2026-11-16T23:36:32Z"
+},
+{
+"repo": "vercel/next.js",
+"closed": 102117,
+"kept": 102278,
+"phrase": "replaced by",
+"commenter": "jamiboym",
+"comment_at": "2026-11-24T03:03:46Z"
+}
+]

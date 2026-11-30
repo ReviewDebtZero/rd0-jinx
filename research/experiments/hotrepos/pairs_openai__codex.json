@@ -1,0 +1,530 @@
+[
+{
+"repo": "openai/codex",
+"closed": 16460,
+"kept": 16528,
+"phrase": "in favor of",
+"commenter": "bolinfest",
+"comment_at": "2026-04-03T22:37:11Z"
+},
+{
+"repo": "openai/codex",
+"closed": 16627,
+"kept": 16630,
+"phrase": "in favor of",
+"commenter": "bolinfest",
+"comment_at": "2026-04-02T23:06:23Z"
+},
+{
+"repo": "openai/codex",
+"closed": 17727,
+"kept": 17877,
+"phrase": "in favor of",
+"commenter": "canvrno-oai",
+"comment_at": "2026-04-15T21:32:47Z"
+},
+{
+"repo": "openai/codex",
+"closed": 17873,
+"kept": 17713,
+"phrase": "in favor of",
+"commenter": "celia-oai",
+"comment_at": "2026-04-15T22:12:08Z"
+},
+{
+"repo": "openai/codex",
+"closed": 18032,
+"kept": 18046,
+"phrase": "superseded by",
+"commenter": "starr-openai",
+"comment_at": "2026-04-16T02:07:01Z"
+},
+{
+"repo": "openai/codex",
+"closed": 18232,
+"kept": 18352,
+"phrase": "replaced by",
+"commenter": "wiltzius-openai",
+"comment_at": "2026-04-17T16:55:46Z"
+},
+{
+"repo": "openai/codex",
+"closed": 18758,
+"kept": 18757,
+"phrase": "superseded by",
+"commenter": "efrazer-oai",
+"comment_at": "2026-04-21T03:29:48Z"
+},
+{
+"repo": "openai/codex",
+"closed": 18912,
+"kept": 18909,
+"phrase": "superseded by",
+"commenter": "bolinfest",
+"comment_at": "2026-04-22T00:28:13Z"
+},
+{
+"repo": "openai/codex",
+"closed": 19019,
+"kept": 19050,
+"phrase": "in favor of",
+"commenter": "dylan-hurd-oai",
+"comment_at": "2026-04-27T20:28:08Z"
+},
+{
+"repo": "openai/codex",
+"closed": 19021,
+"kept": 18925,
+"phrase": "in favor of",
+"commenter": "sayan-oai",
+"comment_at": "2026-04-23T00:26:11Z"
+},
+{
+"repo": "openai/codex",
+"closed": 19436,
+"kept": 19447,
+"phrase": "in favor of",
+"commenter": "dylan-hurd-oai",
+"comment_at": "2026-04-25T00:00:02Z"
+},
+{
+"repo": "openai/codex",
+"closed": 19616,
+"kept": 19617,
+"phrase": "replaced by",
+"commenter": "fcoury-oai",
+"comment_at": "2026-04-26T00:45:44Z"
+},
+{
+"repo": "openai/codex",
+"closed": 19626,
+"kept": 19832,
+"phrase": "superseded by",
+"commenter": "friel-openai",
+"comment_at": "2026-04-27T16:23:51Z"
+},
+{
+"repo": "openai/codex",
+"closed": 20709,
+"kept": 20719,
+"phrase": "in favor of",
+"commenter": "aibrahim-oai",
+"comment_at": "2026-05-02T01:44:34Z"
+},
+{
+"repo": "openai/codex",
+"closed": 21151,
+"kept": 21152,
+"phrase": "superseded by",
+"commenter": "abhinav-oai",
+"comment_at": "2026-05-05T05:57:27Z"
+},
+{
+"repo": "openai/codex",
+"closed": 21183,
+"kept": 21184,
+"phrase": "replaced by",
+"commenter": "evawong-oai",
+"comment_at": "2026-05-05T12:23:59Z"
+},
+{
+"repo": "openai/codex",
+"closed": 21634,
+"kept": 22225,
+"phrase": "in favor of",
+"commenter": "ee-oai",
+"comment_at": "2026-05-11T23:12:30Z"
+},
+{
+"repo": "openai/codex",
+"closed": 21888,
+"kept": 22086,
+"phrase": "in favor of",
+"commenter": "cconger",
+"comment_at": "2026-05-13T17:26:32Z"
+},
+{
+"repo": "openai/codex",
+"closed": 22431,
+"kept": 22501,
+"phrase": "in favor of",
+"commenter": "dylan-hurd-oai",
+"comment_at": "2026-05-13T15:27:54Z"
+},
+{
+"repo": "openai/codex",
+"closed": 22509,
+"kept": 23502,
+"phrase": "superseded by",
+"commenter": "etraut-openai",
+"comment_at": "2026-05-20T03:27:20Z"
+},
+{
+"repo": "openai/codex",
+"closed": 22510,
+"kept": 23507,
+"phrase": "superseded by",
+"commenter": "etraut-openai",
+"comment_at": "2026-05-20T03:27:37Z"
+},
+{
+"repo": "openai/codex",
+"closed": 23199,
+"kept": 23226,
+"phrase": "in favor of",
+"commenter": "andmis",
+"comment_at": "2026-05-18T03:26:02Z"
+},
+{
+"repo": "openai/codex",
+"closed": 23492,
+"kept": 25932,
+"phrase": "superseded by",
+"commenter": "cooper-oai",
+"comment_at": "2026-06-02T19:56:08Z"
+},
+{
+"repo": "openai/codex",
+"closed": 23540,
+"kept": 23757,
+"phrase": "in favor of",
+"commenter": "abhinav-oai",
+"comment_at": "2026-05-21T00:02:03Z"
+},
+{
+"repo": "openai/codex",
+"closed": 23557,
+"kept": 23578,
+"phrase": "superseded by",
+"commenter": "fcoury-oai",
+"comment_at": "2026-05-19T23:31:40Z"
+},
+{
+"repo": "openai/codex",
+"closed": 23720,
+"kept": 23721,
+"phrase": "replaced by",
+"commenter": "aibrahim-oai",
+"comment_at": "2026-05-20T16:59:42Z"
+},
+{
+"repo": "openai/codex",
+"closed": 23789,
+"kept": 24149,
+"phrase": "superseded by",
+"commenter": "abhinav-oai",
+"comment_at": "2026-05-22T21:28:35Z"
+},
+{
+"repo": "openai/codex",
+"closed": 24163,
+"kept": 24165,
+"phrase": "in favor of",
+"commenter": "bolinfest",
+"comment_at": "2026-05-22T23:53:52Z"
+},
+{
+"repo": "openai/codex",
+"closed": 24801,
+"kept": 26706,
+"phrase": "in favor of",
+"commenter": "canvrno-oai",
+"comment_at": "2026-06-09T00:35:43Z"
+},
+{
+"repo": "openai/codex",
+"closed": 25101,
+"kept": 25106,
+"phrase": "replaced by",
+"commenter": "jif-oai",
+"comment_at": "2026-05-29T15:05:34Z"
+},
+{
+"repo": "openai/codex",
+"closed": 25112,
+"kept": 26662,
+"phrase": "superseded by",
+"commenter": "btraut-openai",
+"comment_at": "2026-06-05T19:11:59Z"
+},
+{
+"repo": "openai/codex",
+"closed": 25487,
+"kept": 25490,
+"phrase": "superseded by",
+"commenter": "etraut-openai",
+"comment_at": "2026-06-01T03:15:56Z"
+},
+{
+"repo": "openai/codex",
+"closed": 25773,
+"kept": 25777,
+"phrase": "superseded by",
+"commenter": "friel-openai",
+"comment_at": "2026-06-02T05:08:12Z"
+},
+{
+"repo": "openai/codex",
+"closed": 26062,
+"kept": 26287,
+"phrase": "superseded by",
+"commenter": "winston-openai",
+"comment_at": "2026-06-04T01:52:28Z"
+},
+{
+"repo": "openai/codex",
+"closed": 26182,
+"kept": 27078,
+"phrase": "in favor of",
+"commenter": "marksteinbrick-oai",
+"comment_at": "2026-06-08T22:29:36Z"
+},
+{
+"repo": "openai/codex",
+"closed": 26223,
+"kept": 26239,
+"phrase": "superseded by",
+"commenter": "viyatb-oai",
+"comment_at": "2026-06-03T20:25:39Z"
+},
+{
+"repo": "openai/codex",
+"closed": 26224,
+"kept": 26239,
+"phrase": "superseded by",
+"commenter": "viyatb-oai",
+"comment_at": "2026-06-03T20:25:45Z"
+},
+{
+"repo": "openai/codex",
+"closed": 26225,
+"kept": 26239,
+"phrase": "superseded by",
+"commenter": "viyatb-oai",
+"comment_at": "2026-06-03T20:25:45Z"
+},
+{
+"repo": "openai/codex",
+"closed": 26920,
+"kept": 26953,
+"phrase": "superseded by",
+"commenter": "aibrahim-oai",
+"comment_at": "2026-06-08T05:27:07Z"
+},
+{
+"repo": "openai/codex",
+"closed": 26960,
+"kept": 26959,
+"phrase": "duplicate of",
+"commenter": "marksteinbrick-oai",
+"comment_at": "2026-06-08T06:34:23Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27169,
+"kept": 27174,
+"phrase": "superseded by",
+"commenter": "jif-oai",
+"comment_at": "2026-06-09T11:43:37Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27229,
+"kept": 27249,
+"phrase": "replaced by",
+"commenter": "friel-openai",
+"comment_at": "2026-06-09T22:12:37Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27425,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:36Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27426,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:35Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27427,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:35Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27428,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:36Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27429,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:36Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27430,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:35Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27431,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:35Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27432,
+"kept": 27424,
+"phrase": "superseded by",
+"commenter": "anp-oai",
+"comment_at": "2026-06-11T17:38:36Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27929,
+"kept": 27996,
+"phrase": "replaced by",
+"commenter": "aibrahim-oai",
+"comment_at": "2026-06-13T01:10:57Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27930,
+"kept": 27996,
+"phrase": "replaced by",
+"commenter": "aibrahim-oai",
+"comment_at": "2026-06-13T01:10:50Z"
+},
+{
+"repo": "openai/codex",
+"closed": 27931,
+"kept": 27996,
+"phrase": "replaced by",
+"commenter": "aibrahim-oai",
+"comment_at": "2026-06-13T01:10:54Z"
+},
+{
+"repo": "openai/codex",
+"closed": 28118,
+"kept": 28154,
+"phrase": "superseded by",
+"commenter": "jayp-oai",
+"comment_at": "2026-06-14T04:46:14Z"
+},
+{
+"repo": "openai/codex",
+"closed": 28271,
+"kept": 29602,
+"phrase": "in favor of",
+"commenter": "kotakem-openai",
+"comment_at": "2026-06-23T09:38:29Z"
+},
+{
+"repo": "openai/codex",
+"closed": 28324,
+"kept": 28327,
+"phrase": "replaced by",
+"commenter": "jif-oai",
+"comment_at": "2026-06-15T14:18:04Z"
+},
+{
+"repo": "openai/codex",
+"closed": 28591,
+"kept": 31437,
+"phrase": "superseded by",
+"commenter": "iceweasel-oai",
+"comment_at": "2026-07-07T17:09:25Z"
+},
+{
+"repo": "openai/codex",
+"closed": 28945,
+"kept": 29488,
+"phrase": "superseded by",
+"commenter": "drewschuster-openai",
+"comment_at": "2026-06-22T22:22:03Z"
+},
+{
+"repo": "openai/codex",
+"closed": 28970,
+"kept": 28792,
+"phrase": "superseded by",
+"commenter": "shijie-oai",
+"comment_at": "2026-06-18T23:46:46Z"
+},
+{
+"repo": "openai/codex",
+"closed": 29060,
+"kept": 29109,
+"phrase": "superseded by",
+"commenter": "friel-openai",
+"comment_at": "2026-06-19T15:40:11Z"
+},
+{
+"repo": "openai/codex",
+"closed": 29173,
+"kept": 29244,
+"phrase": "superseded by",
+"commenter": "jameswt-oai",
+"comment_at": "2026-06-20T17:35:27Z"
+},
+{
+"repo": "openai/codex",
+"closed": 29521,
+"kept": 29743,
+"phrase": "superseded by",
+"commenter": "bolinfest",
+"comment_at": "2026-06-24T00:02:17Z"
+},
+{
+"repo": "openai/codex",
+"closed": 29578,
+"kept": 29697,
+"phrase": "superseded by",
+"commenter": "winston-openai",
+"comment_at": "2026-07-07T18:02:22Z"
+},
+{
+"repo": "openai/codex",
+"closed": 29735,
+"kept": 29745,
+"phrase": "in favor of",
+"commenter": "sayan-oai",
+"comment_at": "2026-06-23T23:22:59Z"
+},
+{
+"repo": "openai/codex",
+"closed": 29792,
+"kept": 29889,
+"phrase": "in favor of",
+"commenter": "drewschuster-openai",
+"comment_at": "2026-06-24T18:44:07Z"
+},
+{
+"repo": "openai/codex",
+"closed": 29926,
+"kept": 29856,
+"phrase": "superseded by",
+"commenter": "jif-oai",
+"comment_at": "2026-06-25T11:20:02Z"
+}
+]

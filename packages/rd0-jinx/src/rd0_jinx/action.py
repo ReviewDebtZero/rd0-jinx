@@ -16,6 +16,8 @@ from .scorer import Detector
 
 MARKER = "<!-- rd0_jinx:v1 -->"
 API = os.environ.get("GITHUB_API_URL", "https://api.github.com")
+SHORTLIST = 20
+CLEARED = "**Jinx:** no likely duplicate open PR any more (checked again after this PR or the queue changed)."
 
 
 class GitHub:
@@ -28,7 +30,8 @@ class GitHub:
             method=method,
             data=json.dumps(body).encode() if body is not None else None,
         )
-        req.add_header("Authorization", f"Bearer {self.token}")
+        if self.token:
+            req.add_header("Authorization", f"Bearer {self.token}")
         req.add_header("Accept", "application/vnd.github+json")
         req.add_header("X-GitHub-Api-Version", "2022-11-28")
         with urllib.request.urlopen(req, timeout=30) as r:
@@ -99,8 +102,15 @@ def run(
     top: int,
     embed: bool = False,
     queue_gh: GitHub | None = None,
+    shortlist: int = SHORTLIST,
+    skip_same_author: bool = False,
 ) -> str | None:
-    """`gh` reads the new PR and posts the comment; `queue_gh` (default `gh`) reads the open queue."""
+    """`gh` reads the new PR and posts the comment; `queue_gh` (default `gh`) reads the open queue.
+
+    Up to `max_open` open PRs are listed and all are scored on text and links; files are fetched only for
+    the `shortlist` best of them, which are then rescored with code overlap. `skip_same_author` leaves the
+    new PR's author's own open PRs (stacked or backport series) out of the queue. A comment posted by an
+    earlier run is updated in place, including when no match is left above the threshold."""
     queue_gh = queue_gh or gh
     same_repo = queue_gh.repo.casefold() == gh.repo.casefold()
     new = pr_from_api(gh, event["pull_request"])
@@ -110,12 +120,16 @@ def run(
         new = dataclasses.replace(
             new, number=0, title=_refs_into(new.title, q), body=_refs_into(new.body, q), linked_issues=set()
         )
+    me = (new.author or "").casefold()
     open_prs = [
         d
         for d in queue_gh.pages("/pulls?state=open&sort=created&direction=desc", max_open)
         if not (same_repo and d["number"] == new.number)
+        and not (skip_same_author and me and ((d.get("user") or {}).get("login") or "").casefold() == me)
     ]
-    queue = [pr_from_api(queue_gh, d) for d in open_prs]
+    # Listing is cheap (100 PRs per call); files are fetched only for the shortlist.
+    queue = [PR.from_dict(d) for d in open_prs]
+    by_number = {d["number"]: d for d in open_prs}
     embedder = None
     if embed:
         from .embed import Embedder
@@ -123,12 +137,17 @@ def run(
         embedder = Embedder()
     det = Detector(embedder=embedder)
     thr = det.threshold if threshold is None else threshold
-    matches = det.rank(new, queue, top=top)
-    if not any(m.score >= thr for m in matches):
-        return None
-    body = render(new, matches, thr, "" if same_repo else queue_gh.repo)
+    matches = det.rank(
+        new, queue, top=top, load=lambda c: pr_from_api(queue_gh, by_number[c.number]), shortlist=shortlist
+    )
+    hit = any(m.score >= thr for m in matches)
     num = event["pull_request"]["number"]
     old = [c for c in gh.pages(f"/issues/{num}/comments", 300) if MARKER in (c.get("body") or "")]
+    if not hit:
+        if old and CLEARED not in old[0]["body"]:
+            gh.call("PATCH", f"/issues/comments/{old[0]['id']}", {"body": f"{MARKER}\n{CLEARED}"})
+        return None
+    body = render(new, matches, thr, "" if same_repo else queue_gh.repo)
     if old:
         gh.call("PATCH", f"/issues/comments/{old[0]['id']}", {"body": body})
     else:
@@ -146,15 +165,21 @@ def main() -> int:
     token, here = os.environ["INPUT_GITHUB_TOKEN"], os.environ["GITHUB_REPOSITORY"]
     queue_repo = (os.environ.get("INPUT_REPO") or "").strip() or here
     gh = GitHub(token, here)
-    body = run(
-        event,
-        gh,
-        float(thr) if thr else None,
-        int(os.environ.get("INPUT_MAX_OPEN_PRS", "200")),
-        int(os.environ.get("INPUT_TOP", "3")),
-        os.environ.get("INPUT_EMBED", "true").lower() == "true",
-        GitHub(token, queue_repo),
-    )
+    try:
+        body = run(
+            event,
+            gh,
+            float(thr) if thr else None,
+            int(os.environ.get("INPUT_MAX_OPEN_PRS", "10000")),
+            int(os.environ.get("INPUT_TOP", "3")),
+            os.environ.get("INPUT_EMBED", "true").lower() == "true",
+            GitHub(token, queue_repo),
+            int(os.environ.get("INPUT_SHORTLIST") or SHORTLIST),
+            os.environ.get("INPUT_SKIP_SAME_AUTHOR", "false").lower() == "true",
+        )
+    except Exception as e:  # fail open: an API error or rate limit must not fail the contributor's PR
+        print(f"::warning::rd0_jinx: skipped, {type(e).__name__}: {str(e)[:200]}")
+        return 0
     print(body or "rd0_jinx: no likely duplicates")
     return 0
 

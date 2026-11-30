@@ -1,0 +1,2714 @@
+[
+{
+"repo": "pytorch/pytorch",
+"closed": 178985,
+"kept": 178957,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-04-06T15:17:28Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179242,
+"kept": 178957,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-04-06T15:19:57Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179248,
+"kept": 178985,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-04-04T08:57:14Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179437,
+"kept": 178957,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-04-06T15:19:10Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179506,
+"kept": 179849,
+"phrase": "in favor of",
+"commenter": "aditvenk",
+"comment_at": "2026-04-09T22:05:30Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179572,
+"kept": 180575,
+"phrase": "in favor of",
+"commenter": "he-yufeng",
+"comment_at": "2026-04-16T17:56:13Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179631,
+"kept": 181289,
+"phrase": "in favor of",
+"commenter": "colesbury",
+"comment_at": "2026-04-23T21:21:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179639,
+"kept": 188429,
+"phrase": "replaced by",
+"commenter": "jithunnair-amd",
+"comment_at": "2026-06-30T15:02:55Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 179647,
+"kept": 179657,
+"phrase": "in favor of",
+"commenter": "yushangdi",
+"comment_at": "2026-04-08T03:08:24Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 180001,
+"kept": 180582,
+"phrase": "in favor of",
+"commenter": "albanD",
+"comment_at": "2026-04-20T14:07:11Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 180005,
+"kept": 179906,
+"phrase": "duplicate of",
+"commenter": "scotts",
+"comment_at": "2026-04-13T20:10:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 180086,
+"kept": 187141,
+"phrase": "in favor of",
+"commenter": "scotts",
+"comment_at": "2026-06-12T14:12:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 180304,
+"kept": 179661,
+"phrase": "in favor of",
+"commenter": "yushangdi",
+"comment_at": "2026-04-20T21:27:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 180380,
+"kept": 180454,
+"phrase": "in favor of",
+"commenter": "scotts",
+"comment_at": "2026-04-15T11:28:21Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 180700,
+"kept": 180701,
+"phrase": "duplicate of",
+"commenter": "rtimpe",
+"comment_at": "2026-04-17T18:29:12Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 180891,
+"kept": 190014,
+"phrase": "duplicate of",
+"commenter": "malfet",
+"comment_at": "2026-07-16T14:01:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181021,
+"kept": 181104,
+"phrase": "in favor of",
+"commenter": "guilhermeleobas",
+"comment_at": "2026-04-22T17:51:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181180,
+"kept": 181025,
+"phrase": "duplicate of",
+"commenter": "nWEIdia",
+"comment_at": "2026-04-22T23:10:46Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181258,
+"kept": 181270,
+"phrase": "in favor of",
+"commenter": "eqy",
+"comment_at": "2026-04-23T20:37:14Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181394,
+"kept": 181415,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:22Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181399,
+"kept": 181416,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:23Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181400,
+"kept": 181417,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:25Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181401,
+"kept": 181418,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181402,
+"kept": 181419,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:28Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181403,
+"kept": 181420,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:29Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181404,
+"kept": 181421,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:31Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181405,
+"kept": 181422,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181406,
+"kept": 181423,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181407,
+"kept": 181424,
+"phrase": "superseded by",
+"commenter": "D0ubl3-A",
+"comment_at": "2026-04-24T19:26:35Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 181843,
+"kept": 181846,
+"phrase": "in favor of",
+"commenter": "albanD",
+"comment_at": "2026-04-30T16:22:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 182249,
+"kept": 184028,
+"phrase": "superseded by",
+"commenter": "anagnorisis2peripeteia",
+"comment_at": "2026-05-26T21:17:07Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 182269,
+"kept": 188371,
+"phrase": "superseded by",
+"commenter": "qflen",
+"comment_at": "2026-07-20T10:20:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 182337,
+"kept": 182611,
+"phrase": "in favor of",
+"commenter": "shino16",
+"comment_at": "2026-05-08T12:47:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 182344,
+"kept": 184043,
+"phrase": "superseded by",
+"commenter": "jeffdaily",
+"comment_at": "2026-07-15T16:20:33Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 182802,
+"kept": 182803,
+"phrase": "duplicate of",
+"commenter": "rajkumar-prog",
+"comment_at": "2026-05-09T10:53:11Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 182836,
+"kept": 184210,
+"phrase": "duplicate of",
+"commenter": "jithunnair-amd",
+"comment_at": "2026-07-15T01:21:18Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183010,
+"kept": 178264,
+"phrase": "duplicate of",
+"commenter": "jeffdaily",
+"comment_at": "2026-05-11T15:27:48Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183020,
+"kept": 183830,
+"phrase": "in favor of",
+"commenter": "qflen",
+"comment_at": "2026-05-20T21:37:21Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183322,
+"kept": 183342,
+"phrase": "in favor of",
+"commenter": "laithsakka",
+"comment_at": "2026-05-11T17:38:15Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183410,
+"kept": 183448,
+"phrase": "replaced by",
+"commenter": "jeffdaily",
+"comment_at": "2026-05-12T17:05:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183614,
+"kept": 183613,
+"phrase": "in favor of",
+"commenter": "atalman",
+"comment_at": "2026-05-13T20:21:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183709,
+"kept": 183711,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:34:24Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183735,
+"kept": 183917,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:36:29Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183750,
+"kept": 183917,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:36:27Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183751,
+"kept": 183917,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:36:25Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183772,
+"kept": 183917,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:36:31Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183783,
+"kept": 183844,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-15T22:03:56Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183816,
+"kept": 183799,
+"phrase": "superseded by",
+"commenter": "izaitsevfb",
+"comment_at": "2026-05-15T00:12:35Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183824,
+"kept": 183788,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:33:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183826,
+"kept": 183844,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-15T22:04:12Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183827,
+"kept": 183844,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-15T22:03:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183848,
+"kept": 183850,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-15T21:49:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183849,
+"kept": 183850,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-15T21:49:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183851,
+"kept": 183917,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:36:23Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183882,
+"kept": 183917,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:36:22Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183883,
+"kept": 183917,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:36:20Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183929,
+"kept": 183928,
+"phrase": "in favor of",
+"commenter": "malfet",
+"comment_at": "2026-05-15T20:38:50Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183972,
+"kept": 183655,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-17T02:35:48Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 183980,
+"kept": 186414,
+"phrase": "superseded by",
+"commenter": "benjaminglass1",
+"comment_at": "2026-07-16T18:12:10Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184054,
+"kept": 184102,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:53:02Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184095,
+"kept": 183908,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-18T05:08:02Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184102,
+"kept": 188078,
+"phrase": "superseded by",
+"commenter": "jansel",
+"comment_at": "2026-06-25T23:09:06Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184131,
+"kept": 184107,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-18T05:13:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184171,
+"kept": 184338,
+"phrase": "duplicate of",
+"commenter": "karthickai",
+"comment_at": "2026-06-02T21:48:45Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184220,
+"kept": 184217,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-20T03:57:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184252,
+"kept": 184163,
+"phrase": "duplicate of",
+"commenter": "RiyaP2508",
+"comment_at": "2026-05-18T18:56:39Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184492,
+"kept": 183740,
+"phrase": "in favor of",
+"commenter": "PannenetsF",
+"comment_at": "2026-05-28T04:09:45Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184515,
+"kept": 184632,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:52:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184530,
+"kept": 184990,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184551,
+"kept": 183670,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:53:06Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184552,
+"kept": 188072,
+"phrase": "superseded by",
+"commenter": "Naraenda",
+"comment_at": "2026-06-24T15:38:48Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184576,
+"kept": 183715,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:53:00Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184583,
+"kept": 184628,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:52:56Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184613,
+"kept": 184621,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:52:53Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184618,
+"kept": 184621,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:52:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184644,
+"kept": 183654,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-06-08T21:57:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184723,
+"kept": 184873,
+"phrase": "duplicate of",
+"commenter": "zklaus",
+"comment_at": "2026-05-25T12:47:02Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184744,
+"kept": 184740,
+"phrase": "in favor of",
+"commenter": "malfet",
+"comment_at": "2026-05-25T18:47:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184804,
+"kept": 184102,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-24T00:53:04Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184840,
+"kept": 185117,
+"phrase": "duplicate of",
+"commenter": "albanD",
+"comment_at": "2026-08-10T20:33:18Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 184954,
+"kept": 185718,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-06-08T21:57:53Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185049,
+"kept": 184444,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:30Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185071,
+"kept": 185116,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:15Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185076,
+"kept": 185092,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:40Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185130,
+"kept": 185124,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:18Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185279,
+"kept": 184852,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:37Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185311,
+"kept": 183670,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:17Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185312,
+"kept": 184444,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185445,
+"kept": 185124,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:20Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185448,
+"kept": 184990,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-05-30T01:32:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185595,
+"kept": 184976,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-06-08T21:57:49Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185642,
+"kept": 185662,
+"phrase": "replaced by",
+"commenter": "huydhn",
+"comment_at": "2026-05-29T20:10:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185736,
+"kept": 185730,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-06-01T18:37:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185825,
+"kept": 186904,
+"phrase": "superseded by",
+"commenter": "riccardofelluga",
+"comment_at": "2026-06-16T19:55:27Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 185928,
+"kept": 185865,
+"phrase": "in favor of",
+"commenter": "IvanKobzarev",
+"comment_at": "2026-06-02T15:22:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186281,
+"kept": 186379,
+"phrase": "superseded by",
+"commenter": "crystalwhale1024-meta",
+"comment_at": "2026-06-05T18:23:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186303,
+"kept": 186330,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-06-10T02:20:33Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186377,
+"kept": 186141,
+"phrase": "superseded by",
+"commenter": "amdfaa",
+"comment_at": "2026-06-05T18:19:47Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186379,
+"kept": 187580,
+"phrase": "superseded by",
+"commenter": "crystalwhale1024-meta",
+"comment_at": "2026-06-17T17:12:40Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186528,
+"kept": 184585,
+"phrase": "in favor of",
+"commenter": "lyonsno",
+"comment_at": "2026-06-07T19:53:56Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186569,
+"kept": 186566,
+"phrase": "in favor of",
+"commenter": "soulitzer",
+"comment_at": "2026-06-08T15:48:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186641,
+"kept": 187074,
+"phrase": "superseded by",
+"commenter": "reger-men",
+"comment_at": "2026-06-11T19:22:13Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186765,
+"kept": 186881,
+"phrase": "in favor of",
+"commenter": "notandruu",
+"comment_at": "2026-06-12T19:08:18Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186770,
+"kept": 187366,
+"phrase": "in favor of",
+"commenter": "kwen2501",
+"comment_at": "2026-06-15T18:32:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 186904,
+"kept": 188821,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-07-03T04:23:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187054,
+"kept": 188650,
+"phrase": "in favor of",
+"commenter": "Aidyn-A",
+"comment_at": "2026-07-08T05:59:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187092,
+"kept": 183654,
+"phrase": "in favor of",
+"commenter": "Aminsed",
+"comment_at": "2026-06-11T22:37:37Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187134,
+"kept": 189482,
+"phrase": "superseded by",
+"commenter": "edawite",
+"comment_at": "2026-08-01T04:35:11Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187222,
+"kept": 187372,
+"phrase": "superseded by",
+"commenter": "jansel",
+"comment_at": "2026-06-15T22:35:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187271,
+"kept": 187838,
+"phrase": "in favor of",
+"commenter": "pearu",
+"comment_at": "2026-06-26T12:04:57Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187287,
+"kept": 188090,
+"phrase": "in favor of",
+"commenter": "ryanzhang22",
+"comment_at": "2026-06-25T13:21:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187300,
+"kept": 186762,
+"phrase": "in favor of",
+"commenter": "malfet",
+"comment_at": "2026-06-15T05:11:06Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187351,
+"kept": 187264,
+"phrase": "duplicate of",
+"commenter": "ryanzhang22",
+"comment_at": "2026-06-15T15:48:09Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187386,
+"kept": 181519,
+"phrase": "in favor of",
+"commenter": "pianpwk",
+"comment_at": "2026-06-22T16:59:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187392,
+"kept": 187226,
+"phrase": "duplicate of",
+"commenter": "williamwen42",
+"comment_at": "2026-06-15T22:44:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187394,
+"kept": 181519,
+"phrase": "in favor of",
+"commenter": "pianpwk",
+"comment_at": "2026-06-22T16:59:50Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187607,
+"kept": 187626,
+"phrase": "superseded by",
+"commenter": "huydhn",
+"comment_at": "2026-06-18T00:54:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187760,
+"kept": 187742,
+"phrase": "duplicate of",
+"commenter": "he-yufeng",
+"comment_at": "2026-06-20T08:25:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187766,
+"kept": 187671,
+"phrase": "duplicate of",
+"commenter": "malfet",
+"comment_at": "2026-06-24T04:21:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187826,
+"kept": 188924,
+"phrase": "superseded by",
+"commenter": "luhenry",
+"comment_at": "2026-07-08T20:47:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187830,
+"kept": 187356,
+"phrase": "same as",
+"commenter": "jansel",
+"comment_at": "2026-06-23T22:34:56Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187889,
+"kept": 185501,
+"phrase": "in favor of",
+"commenter": "jansel",
+"comment_at": "2026-07-05T05:20:15Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187917,
+"kept": 188822,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-07-03T04:23:03Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187918,
+"kept": 188823,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-07-03T04:23:04Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 187934,
+"kept": 182749,
+"phrase": "in favor of",
+"commenter": "anagnorisis2peripeteia",
+"comment_at": "2026-06-23T11:23:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188007,
+"kept": 188017,
+"phrase": "superseded by",
+"commenter": "huydhn",
+"comment_at": "2026-06-24T02:34:30Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188042,
+"kept": 189181,
+"phrase": "superseded by",
+"commenter": "izaitsevfb",
+"comment_at": "2026-07-15T22:24:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188046,
+"kept": 188156,
+"phrase": "in favor of",
+"commenter": "anagnorisis2peripeteia",
+"comment_at": "2026-06-25T14:48:07Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188079,
+"kept": 189304,
+"phrase": "in favor of",
+"commenter": "gplutop7",
+"comment_at": "2026-07-08T21:23:43Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188085,
+"kept": 188156,
+"phrase": "in favor of",
+"commenter": "anagnorisis2peripeteia",
+"comment_at": "2026-06-25T14:48:05Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188125,
+"kept": 189277,
+"phrase": "superseded by",
+"commenter": "MatzeB",
+"comment_at": "2026-07-15T18:27:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188173,
+"kept": 189601,
+"phrase": "in favor of",
+"commenter": "williamwen42",
+"comment_at": "2026-07-25T00:44:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188387,
+"kept": 186479,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-07-05T05:05:29Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188421,
+"kept": 188424,
+"phrase": "superseded by",
+"commenter": "amdfaa",
+"comment_at": "2026-06-29T14:38:23Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188636,
+"kept": 190965,
+"phrase": "superseded by",
+"commenter": "sanketpurandare",
+"comment_at": "2026-07-24T02:24:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188724,
+"kept": 188454,
+"phrase": "in favor of",
+"commenter": "amdfaa",
+"comment_at": "2026-07-01T20:11:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188738,
+"kept": 188622,
+"phrase": "duplicate of",
+"commenter": "williamwen42",
+"comment_at": "2026-07-01T21:27:06Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 188747,
+"kept": 189817,
+"phrase": "in favour of",
+"commenter": "thisisatharva-rh",
+"comment_at": "2026-07-14T02:45:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189023,
+"kept": 189248,
+"phrase": "in favor of",
+"commenter": "lxcxjxhx",
+"comment_at": "2026-07-08T08:42:08Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189029,
+"kept": 189030,
+"phrase": "superseded by",
+"commenter": "frgossen",
+"comment_at": "2026-07-06T15:06:11Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189059,
+"kept": 189101,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-06T22:08:28Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189104,
+"kept": 189276,
+"phrase": "in favor of",
+"commenter": "ryanzhang22",
+"comment_at": "2026-07-08T16:54:43Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189145,
+"kept": 188406,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-07-14T23:39:28Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189266,
+"kept": 189722,
+"phrase": "in favor of",
+"commenter": "jithunnair-amd",
+"comment_at": "2026-07-15T01:28:59Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189272,
+"kept": 188963,
+"phrase": "in favor of",
+"commenter": "daisyden",
+"comment_at": "2026-07-09T01:59:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189276,
+"kept": 189542,
+"phrase": "in favor of",
+"commenter": "ryanzhang22",
+"comment_at": "2026-07-10T17:18:46Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189295,
+"kept": 189498,
+"phrase": "in favor of",
+"commenter": "frgossen",
+"comment_at": "2026-07-13T14:01:07Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189565,
+"kept": 187989,
+"phrase": "in favor of",
+"commenter": "adhi29",
+"comment_at": "2026-07-13T05:38:40Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189686,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "danieldale2026",
+"comment_at": "2026-07-20T07:49:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189693,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "danieldale2026",
+"comment_at": "2026-07-20T09:12:00Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189694,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "danieldale2026",
+"comment_at": "2026-07-20T09:13:05Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189695,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "danieldale2026",
+"comment_at": "2026-07-20T09:14:22Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189697,
+"kept": 188959,
+"phrase": "duplicate of",
+"commenter": "CodersAcademy006",
+"comment_at": "2026-08-02T13:04:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189713,
+"kept": 195547,
+"phrase": "duplicate of",
+"commenter": "CodersAcademy006",
+"comment_at": "2026-09-25T18:46:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189714,
+"kept": 195547,
+"phrase": "duplicate of",
+"commenter": "CodersAcademy006",
+"comment_at": "2026-09-25T18:46:28Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189792,
+"kept": 189877,
+"phrase": "in favor of",
+"commenter": "janeyx99",
+"comment_at": "2026-07-14T17:17:17Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189812,
+"kept": 189813,
+"phrase": "superseded by",
+"commenter": "williamwen42",
+"comment_at": "2026-07-14T02:05:40Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189813,
+"kept": 189913,
+"phrase": "superseded by",
+"commenter": "williamwen42",
+"comment_at": "2026-07-17T17:34:33Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189942,
+"kept": 189943,
+"phrase": "superseded by",
+"commenter": "MatzeB",
+"comment_at": "2026-07-23T00:18:24Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 189951,
+"kept": 189891,
+"phrase": "duplicate of",
+"commenter": "suo",
+"comment_at": "2026-07-14T22:31:39Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190019,
+"kept": 190026,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-15T17:38:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190022,
+"kept": 190071,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-15T22:05:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190023,
+"kept": 190032,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-15T17:38:37Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190025,
+"kept": 190071,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-15T18:02:30Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190026,
+"kept": 190073,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-15T18:02:33Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190031,
+"kept": 189886,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-15T17:38:39Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190033,
+"kept": 189886,
+"phrase": "duplicate of",
+"commenter": "bobrenjc93",
+"comment_at": "2026-07-15T17:38:35Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190065,
+"kept": 189659,
+"phrase": "in favor of",
+"commenter": "bogatyy",
+"comment_at": "2026-07-18T02:03:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190177,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-07-20T03:45:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190178,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-07-20T03:46:09Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190179,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-07-20T03:45:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190180,
+"kept": 187650,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-07-20T03:45:18Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190184,
+"kept": 190144,
+"phrase": "in favor of",
+"commenter": "CodersAcademy006",
+"comment_at": "2026-07-16T14:43:59Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190219,
+"kept": 193216,
+"phrase": "superseded by",
+"commenter": "frgossen",
+"comment_at": "2026-08-20T15:54:25Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190281,
+"kept": 190224,
+"phrase": "duplicate of",
+"commenter": "d4l3k",
+"comment_at": "2026-07-20T22:12:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190471,
+"kept": 190428,
+"phrase": "superseded by",
+"commenter": "guan404ming",
+"comment_at": "2026-09-29T06:37:55Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190539,
+"kept": 190224,
+"phrase": "duplicate of",
+"commenter": "d4l3k",
+"comment_at": "2026-07-20T22:12:11Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190586,
+"kept": 190749,
+"phrase": "in favor of",
+"commenter": "atalman",
+"comment_at": "2026-07-22T01:22:50Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190662,
+"kept": 185184,
+"phrase": "in favor of",
+"commenter": "zhongsuny2-prog",
+"comment_at": "2026-08-03T12:33:25Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190667,
+"kept": 190672,
+"phrase": "replaced by",
+"commenter": "danieldale2026",
+"comment_at": "2026-07-21T13:56:47Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190680,
+"kept": 195597,
+"phrase": "superseded by",
+"commenter": "jeffdaily",
+"comment_at": "2026-09-09T04:08:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190707,
+"kept": 190689,
+"phrase": "duplicate of",
+"commenter": "karthickai",
+"comment_at": "2026-07-21T19:14:00Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 190788,
+"kept": 192379,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-08-18T04:19:50Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191072,
+"kept": 191074,
+"phrase": "superseded by",
+"commenter": "williamwen42",
+"comment_at": "2026-07-25T00:57:49Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191149,
+"kept": 199042,
+"phrase": "superseded by",
+"commenter": "AbQaadir",
+"comment_at": "2026-09-29T18:08:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191161,
+"kept": 192046,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-08-04T11:06:16Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191162,
+"kept": 192046,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-08-04T11:07:22Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191172,
+"kept": 192896,
+"phrase": "in favor of",
+"commenter": "yeyehaha",
+"comment_at": "2026-08-11T03:37:52Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191269,
+"kept": 186880,
+"phrase": "in favor of",
+"commenter": "SakshamKapoor2911",
+"comment_at": "2026-09-10T01:50:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191366,
+"kept": 191450,
+"phrase": "in favor of",
+"commenter": "jithunnair-amd",
+"comment_at": "2026-07-29T06:30:27Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191439,
+"kept": 191607,
+"phrase": "superseded by",
+"commenter": "mannemkarthik010",
+"comment_at": "2026-08-03T16:51:04Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191443,
+"kept": 190289,
+"phrase": "superseded by",
+"commenter": "weifengpy",
+"comment_at": "2026-07-29T08:28:30Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191616,
+"kept": 192005,
+"phrase": "in favor of",
+"commenter": "jeffdaily",
+"comment_at": "2026-08-04T15:17:17Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191675,
+"kept": 192005,
+"phrase": "in favor of",
+"commenter": "jeffdaily",
+"comment_at": "2026-08-04T15:18:09Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191730,
+"kept": 192109,
+"phrase": "superseded by",
+"commenter": "leveretconey",
+"comment_at": "2026-08-13T12:35:33Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191820,
+"kept": 191823,
+"phrase": "superseded by",
+"commenter": "huydhn",
+"comment_at": "2026-08-01T02:51:59Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191903,
+"kept": 192513,
+"phrase": "in favor of",
+"commenter": "drisspg",
+"comment_at": "2026-08-10T17:53:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 191908,
+"kept": 192046,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-08-04T11:07:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192015,
+"kept": 192046,
+"phrase": "superseded by",
+"commenter": "shichuanliujie9527",
+"comment_at": "2026-08-04T11:07:03Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192055,
+"kept": 192074,
+"phrase": "in favor of",
+"commenter": "drisspg",
+"comment_at": "2026-08-10T17:10:19Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192166,
+"kept": 192169,
+"phrase": "in favor of",
+"commenter": "can-gaa-hou",
+"comment_at": "2026-08-05T03:14:52Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192195,
+"kept": 192196,
+"phrase": "in favor of",
+"commenter": "Beaver2323",
+"comment_at": "2026-08-11T07:59:00Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192249,
+"kept": 192243,
+"phrase": "superseded by",
+"commenter": "vishalgoyal316",
+"comment_at": "2026-08-12T07:07:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192267,
+"kept": 185467,
+"phrase": "duplicate of",
+"commenter": "aperson30",
+"comment_at": "2026-08-05T23:19:21Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192292,
+"kept": 192474,
+"phrase": "duplicate of",
+"commenter": "drisspg",
+"comment_at": "2026-08-10T18:08:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192299,
+"kept": 194998,
+"phrase": "superseded by",
+"commenter": "yeyehaha",
+"comment_at": "2026-09-20T13:49:02Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192306,
+"kept": 192243,
+"phrase": "superseded by",
+"commenter": "vishalgoyal316",
+"comment_at": "2026-08-12T07:07:53Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192368,
+"kept": 192526,
+"phrase": "replaced by",
+"commenter": "aorenste",
+"comment_at": "2026-08-07T21:51:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192396,
+"kept": 192459,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T06:59:43Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192397,
+"kept": 192459,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T06:59:45Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192459,
+"kept": 192560,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T23:34:40Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192460,
+"kept": 192560,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T23:34:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192466,
+"kept": 192532,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T18:29:57Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192467,
+"kept": 192532,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T18:29:59Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192468,
+"kept": 192532,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T18:30:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192532,
+"kept": 192560,
+"phrase": "replaced by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T23:34:43Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192533,
+"kept": 192560,
+"phrase": "replaced by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T23:34:45Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192534,
+"kept": 192560,
+"phrase": "replaced by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T23:34:47Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192535,
+"kept": 192560,
+"phrase": "replaced by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T23:34:49Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192536,
+"kept": 192560,
+"phrase": "replaced by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-07T23:34:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192560,
+"kept": 193235,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-13T20:54:17Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192561,
+"kept": 192570,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-08T00:27:52Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192570,
+"kept": 193229,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-13T20:54:14Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192602,
+"kept": 192608,
+"phrase": "superseded by",
+"commenter": "ezyang",
+"comment_at": "2026-08-08T14:26:45Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192619,
+"kept": 192474,
+"phrase": "duplicate of",
+"commenter": "drisspg",
+"comment_at": "2026-08-10T17:49:37Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192689,
+"kept": 192686,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:18:31Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192690,
+"kept": 192686,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:18:27Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192778,
+"kept": 192782,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:37:02Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192782,
+"kept": 192793,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:41:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192783,
+"kept": 192782,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:36:59Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192784,
+"kept": 192793,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:27:17Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192785,
+"kept": 192793,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:27:20Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192787,
+"kept": 192782,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:37:06Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192788,
+"kept": 192793,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:27:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192789,
+"kept": 192793,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:27:23Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192791,
+"kept": 192793,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:46:23Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192898,
+"kept": 194940,
+"phrase": "superseded by",
+"commenter": "jeffdaily",
+"comment_at": "2026-09-01T20:56:11Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192923,
+"kept": 192782,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-11T08:37:09Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 192958,
+"kept": 202776,
+"phrase": "in favor of",
+"commenter": "songzibo",
+"comment_at": "2026-11-18T03:40:07Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193064,
+"kept": 192935,
+"phrase": "superseded by",
+"commenter": "taochong123456",
+"comment_at": "2026-08-12T00:44:59Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193070,
+"kept": 191919,
+"phrase": "superseded by",
+"commenter": "danieldale2026",
+"comment_at": "2026-08-29T03:56:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193191,
+"kept": 193623,
+"phrase": "superseded by",
+"commenter": "JaynouOliver",
+"comment_at": "2026-08-15T07:30:08Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193228,
+"kept": 193235,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-12T23:34:14Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193389,
+"kept": 197000,
+"phrase": "in favor of",
+"commenter": "malfet",
+"comment_at": "2026-09-14T17:38:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193585,
+"kept": 188114,
+"phrase": "superseded by",
+"commenter": "doplxyz",
+"comment_at": "2026-08-18T03:27:12Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193616,
+"kept": 193855,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-08-17T22:50:38Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193717,
+"kept": 193727,
+"phrase": "in favor of",
+"commenter": "indrajeetapache",
+"comment_at": "2026-08-18T11:35:15Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 193853,
+"kept": 193949,
+"phrase": "in favor of",
+"commenter": "eqy",
+"comment_at": "2026-08-18T15:26:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194134,
+"kept": 191453,
+"phrase": "superseded by",
+"commenter": "eyad6789",
+"comment_at": "2026-08-22T17:47:13Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194256,
+"kept": 194985,
+"phrase": "superseded by",
+"commenter": "jeffdaily",
+"comment_at": "2026-09-02T21:31:49Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194349,
+"kept": 194352,
+"phrase": "superseded by",
+"commenter": "cyyever",
+"comment_at": "2026-08-21T10:47:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194407,
+"kept": 194409,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-08-21T20:10:55Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194581,
+"kept": 194032,
+"phrase": "duplicate of",
+"commenter": "XiaobingSuper",
+"comment_at": "2026-08-24T10:17:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194846,
+"kept": 194851,
+"phrase": "superseded by",
+"commenter": "ngimel",
+"comment_at": "2026-08-26T05:35:13Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194847,
+"kept": 194851,
+"phrase": "superseded by",
+"commenter": "ngimel",
+"comment_at": "2026-08-26T05:35:24Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194848,
+"kept": 194851,
+"phrase": "superseded by",
+"commenter": "ngimel",
+"comment_at": "2026-08-26T05:35:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194910,
+"kept": 195596,
+"phrase": "in favor of",
+"commenter": "kapilsh",
+"comment_at": "2026-09-02T00:36:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194932,
+"kept": 196065,
+"phrase": "in favor of",
+"commenter": "ryanzhang22",
+"comment_at": "2026-09-04T19:57:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194944,
+"kept": 195147,
+"phrase": "superseded by",
+"commenter": "MohammadSadeghSalehi",
+"comment_at": "2026-08-31T12:22:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 194965,
+"kept": 194966,
+"phrase": "duplicate of",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:03Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195044,
+"kept": 195360,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:13Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195151,
+"kept": 195152,
+"phrase": "superseded by",
+"commenter": "atalman",
+"comment_at": "2026-08-28T15:08:11Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195235,
+"kept": 195212,
+"phrase": "duplicate of",
+"commenter": "jansel",
+"comment_at": "2026-08-29T20:14:31Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195240,
+"kept": 203985,
+"phrase": "in favor of",
+"commenter": "nWEIdia",
+"comment_at": "2026-11-09T19:38:41Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195346,
+"kept": 195353,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195349,
+"kept": 195361,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195350,
+"kept": 195362,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195351,
+"kept": 195362,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:38Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195352,
+"kept": 195360,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:40Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195588,
+"kept": 195516,
+"phrase": "duplicate of",
+"commenter": "nWEIdia",
+"comment_at": "2026-09-01T15:45:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195597,
+"kept": 197429,
+"phrase": "superseded by",
+"commenter": "ethanwee1",
+"comment_at": "2026-09-17T16:41:26Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195688,
+"kept": 195357,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-03T17:37:48Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195848,
+"kept": 191171,
+"phrase": "superseded by",
+"commenter": "danieldale2026",
+"comment_at": "2026-09-16T10:05:21Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195850,
+"kept": 192957,
+"phrase": "superseded by",
+"commenter": "danieldale2026",
+"comment_at": "2026-09-20T07:43:17Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 195940,
+"kept": 195939,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-09-17T21:43:12Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196130,
+"kept": 192251,
+"phrase": "in favor of",
+"commenter": "Mannava-Daasaradhi",
+"comment_at": "2026-11-26T04:19:39Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196244,
+"kept": 196245,
+"phrase": "in favor of",
+"commenter": "cyyever",
+"comment_at": "2026-09-07T23:14:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196359,
+"kept": 196124,
+"phrase": "in favor of",
+"commenter": "guilhermeleobas",
+"comment_at": "2026-10-01T18:58:36Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196397,
+"kept": 196399,
+"phrase": "superseded by",
+"commenter": "pablo-garay",
+"comment_at": "2026-09-09T03:54:00Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196425,
+"kept": 199814,
+"phrase": "in favor of",
+"commenter": "guilhermeleobas",
+"comment_at": "2026-11-11T02:12:15Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196466,
+"kept": 193961,
+"phrase": "duplicate of",
+"commenter": "kdrozd-dev",
+"comment_at": "2026-09-23T07:14:04Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196469,
+"kept": 196505,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-09T20:37:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196480,
+"kept": 196479,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-09T22:13:28Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196558,
+"kept": 184976,
+"phrase": "in favor of",
+"commenter": "lampn95",
+"comment_at": "2026-09-10T08:32:55Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196569,
+"kept": 193790,
+"phrase": "duplicate of",
+"commenter": "ZhaoqiongZ",
+"comment_at": "2026-11-03T06:51:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196584,
+"kept": 198073,
+"phrase": "superseded by",
+"commenter": "lstojilj-amd",
+"comment_at": "2026-10-12T15:01:47Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196632,
+"kept": 200722,
+"phrase": "superseded by",
+"commenter": "jeffdaily",
+"comment_at": "2026-10-20T05:03:40Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196713,
+"kept": 203280,
+"phrase": "superseded by",
+"commenter": "kevzhuo",
+"comment_at": "2026-11-03T21:05:45Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196737,
+"kept": 189955,
+"phrase": "in favor of",
+"commenter": "janbernloehr",
+"comment_at": "2026-09-11T20:45:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196742,
+"kept": 197904,
+"phrase": "superseded by",
+"commenter": "lstojilj-amd",
+"comment_at": "2026-10-12T15:01:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 196755,
+"kept": 197564,
+"phrase": "superseded by",
+"commenter": "lstojilj-amd",
+"comment_at": "2026-10-12T15:02:06Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197305,
+"kept": 196805,
+"phrase": "superseded by",
+"commenter": "garroud",
+"comment_at": "2026-09-16T18:49:19Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197306,
+"kept": 196806,
+"phrase": "superseded by",
+"commenter": "garroud",
+"comment_at": "2026-09-16T18:49:21Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197307,
+"kept": 196807,
+"phrase": "superseded by",
+"commenter": "garroud",
+"comment_at": "2026-09-16T18:49:23Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197308,
+"kept": 196808,
+"phrase": "superseded by",
+"commenter": "garroud",
+"comment_at": "2026-09-16T18:49:25Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197309,
+"kept": 196809,
+"phrase": "superseded by",
+"commenter": "garroud",
+"comment_at": "2026-09-16T18:49:27Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197310,
+"kept": 196810,
+"phrase": "superseded by",
+"commenter": "garroud",
+"comment_at": "2026-09-16T18:49:30Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197411,
+"kept": 200074,
+"phrase": "superseded by",
+"commenter": "jeffdaily",
+"comment_at": "2026-10-08T17:35:46Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197445,
+"kept": 197447,
+"phrase": "superseded by",
+"commenter": "frgossen",
+"comment_at": "2026-09-17T18:36:34Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197447,
+"kept": 197468,
+"phrase": "superseded by",
+"commenter": "frgossen",
+"comment_at": "2026-09-22T00:32:01Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197473,
+"kept": 197185,
+"phrase": "superseded by",
+"commenter": "jeffdaily",
+"comment_at": "2026-09-18T13:41:52Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197758,
+"kept": 198044,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:52Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197759,
+"kept": 198045,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197760,
+"kept": 198046,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:56Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197761,
+"kept": 198047,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197821,
+"kept": 198043,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:50Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 197835,
+"kept": 198042,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:48Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198026,
+"kept": 198040,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:43Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198034,
+"kept": 198041,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-21T22:09:46Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198098,
+"kept": 198419,
+"phrase": "in favor of",
+"commenter": "ngimel",
+"comment_at": "2026-09-23T22:01:12Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198308,
+"kept": 198309,
+"phrase": "superseded by",
+"commenter": "gavinwang269",
+"comment_at": "2026-09-23T03:16:21Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198362,
+"kept": 198360,
+"phrase": "superseded by",
+"commenter": "gavinwang269",
+"comment_at": "2026-11-03T08:31:32Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198699,
+"kept": 198705,
+"phrase": "superseded by",
+"commenter": "huydhn",
+"comment_at": "2026-09-26T02:10:55Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198702,
+"kept": 198706,
+"phrase": "superseded by",
+"commenter": "huydhn",
+"comment_at": "2026-09-26T02:10:57Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198737,
+"kept": 205793,
+"phrase": "superseded by",
+"commenter": "demandal25",
+"comment_at": "2026-11-20T02:16:56Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198760,
+"kept": 198781,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-27T13:13:58Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 198990,
+"kept": 199985,
+"phrase": "in favor of",
+"commenter": "TANGBUDU",
+"comment_at": "2026-10-08T01:08:33Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 199161,
+"kept": 199153,
+"phrase": "duplicate of",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-30T16:04:18Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 199162,
+"kept": 199154,
+"phrase": "duplicate of",
+"commenter": "bobrenjc93",
+"comment_at": "2026-09-30T16:04:21Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 199442,
+"kept": 201763,
+"phrase": "same as",
+"commenter": "Tigojiang",
+"comment_at": "2026-10-30T19:02:05Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 199994,
+"kept": 199991,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-11-23T23:45:53Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 200249,
+"kept": 197227,
+"phrase": "superseded by",
+"commenter": "pearu",
+"comment_at": "2026-11-13T12:04:42Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 200340,
+"kept": 200430,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-11-25T20:39:56Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 200555,
+"kept": 196124,
+"phrase": "duplicate of",
+"commenter": "Sahil170595",
+"comment_at": "2026-10-11T17:49:49Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 200595,
+"kept": 200653,
+"phrase": "superseded by",
+"commenter": "puneetmatharu",
+"comment_at": "2026-10-26T20:34:46Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 201412,
+"kept": 201405,
+"phrase": "duplicate of",
+"commenter": "d4l3k",
+"comment_at": "2026-10-19T07:32:07Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 201816,
+"kept": 201756,
+"phrase": "superseded by",
+"commenter": "he-yufeng",
+"comment_at": "2026-10-23T14:59:38Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 201866,
+"kept": 203280,
+"phrase": "superseded by",
+"commenter": "kevzhuo",
+"comment_at": "2026-11-03T21:05:47Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 202020,
+"kept": 202071,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-10-26T15:13:19Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 202071,
+"kept": 202088,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-10-26T15:59:49Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 202088,
+"kept": 202100,
+"phrase": "superseded by",
+"commenter": "bobrenjc93",
+"comment_at": "2026-10-26T17:00:04Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 202432,
+"kept": 202198,
+"phrase": "in favor of",
+"commenter": "KarhouTam",
+"comment_at": "2026-11-04T09:03:02Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 203871,
+"kept": 203888,
+"phrase": "superseded by",
+"commenter": "jananisriram",
+"comment_at": "2026-11-25T02:49:19Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 204529,
+"kept": 204527,
+"phrase": "duplicate of",
+"commenter": "bobrenjc93",
+"comment_at": "2026-11-12T01:00:00Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 204537,
+"kept": 204539,
+"phrase": "superseded by",
+"commenter": "MirrorZ",
+"comment_at": "2026-11-12T02:27:22Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 206329,
+"kept": 206389,
+"phrase": "superseded by",
+"commenter": "YuvrajLamba01",
+"comment_at": "2026-11-27T19:47:44Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 206368,
+"kept": 206393,
+"phrase": "in favor of",
+"commenter": "huydhn",
+"comment_at": "2026-11-24T03:57:54Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 206369,
+"kept": 206393,
+"phrase": "in favor of",
+"commenter": "huydhn",
+"comment_at": "2026-11-24T03:57:51Z"
+},
+{
+"repo": "pytorch/pytorch",
+"closed": 206388,
+"kept": 206393,
+"phrase": "in favor of",
+"commenter": "huydhn",
+"comment_at": "2026-11-24T03:57:48Z"
+}
+]

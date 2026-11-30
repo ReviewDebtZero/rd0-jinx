@@ -1,0 +1,3690 @@
+[
+{
+"repo": "sgl-project/sglang",
+"closed": 21984,
+"kept": 21987,
+"phrase": "in favor of",
+"commenter": "kpham-sgl",
+"comment_at": "2026-04-03T02:33:03Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 22275,
+"kept": 26161,
+"phrase": "replaced by",
+"commenter": "huangtingwei9988",
+"comment_at": "2026-06-02T01:48:48Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 22513,
+"kept": 25655,
+"phrase": "superseded by",
+"commenter": "Godmook",
+"comment_at": "2026-06-06T23:58:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23116,
+"kept": 23085,
+"phrase": "duplicate of",
+"commenter": "hnyls2002",
+"comment_at": "2026-08-18T20:54:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23166,
+"kept": 23270,
+"phrase": "superseded by",
+"commenter": "froststeam",
+"comment_at": "2026-04-21T02:09:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23176,
+"kept": 24164,
+"phrase": "superseded by",
+"commenter": "Kangyan-Zhou",
+"comment_at": "2026-04-30T20:11:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23239,
+"kept": 37771,
+"phrase": "replaced by",
+"commenter": "xiezhq-hermann",
+"comment_at": "2026-10-13T00:16:18Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23282,
+"kept": 39031,
+"phrase": "superseded by",
+"commenter": "fortunecookiee",
+"comment_at": "2026-09-11T06:06:27Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23369,
+"kept": 32392,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-08-18T21:57:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23370,
+"kept": 32392,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-08-19T01:40:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23371,
+"kept": 32392,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-08-19T01:40:37Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23462,
+"kept": 20918,
+"phrase": "same as",
+"commenter": "Li-brua",
+"comment_at": "2026-05-13T08:16:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 23895,
+"kept": 43960,
+"phrase": "superseded by",
+"commenter": "hope1262946533",
+"comment_at": "2026-10-13T02:48:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24068,
+"kept": 24087,
+"phrase": "in favor of",
+"commenter": "smb2love",
+"comment_at": "2026-04-30T11:49:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24088,
+"kept": 25461,
+"phrase": "in favor of",
+"commenter": "kpham-sgl",
+"comment_at": "2026-05-17T21:19:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24186,
+"kept": 23625,
+"phrase": "superseded by",
+"commenter": "alisonshao",
+"comment_at": "2026-05-06T22:26:48Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24189,
+"kept": 24278,
+"phrase": "superseded by",
+"commenter": "Kangyan-Zhou",
+"comment_at": "2026-05-02T19:09:11Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24443,
+"kept": 35634,
+"phrase": "in favor of",
+"commenter": "dmvevents",
+"comment_at": "2026-09-01T11:57:11Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24446,
+"kept": 24475,
+"phrase": "in favor of",
+"commenter": "OCWC22",
+"comment_at": "2026-05-06T04:04:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24781,
+"kept": 28608,
+"phrase": "superseded by",
+"commenter": "chengcuiping",
+"comment_at": "2026-06-18T04:06:45Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24936,
+"kept": 24914,
+"phrase": "in favor of",
+"commenter": "alisonshao",
+"comment_at": "2026-05-11T04:38:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 24985,
+"kept": 27471,
+"phrase": "in favor of",
+"commenter": "kpham-sgl",
+"comment_at": "2026-06-09T05:17:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25149,
+"kept": 25881,
+"phrase": "in favor of",
+"commenter": "Kontinuation",
+"comment_at": "2026-05-20T12:38:52Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25229,
+"kept": 25233,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-05-14T04:45:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25235,
+"kept": 26348,
+"phrase": "superseded by",
+"commenter": "weireweire",
+"comment_at": "2026-06-15T09:05:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25276,
+"kept": 26274,
+"phrase": "replaced by",
+"commenter": "ChefWu551",
+"comment_at": "2026-05-25T08:07:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25313,
+"kept": 25353,
+"phrase": "in favor of",
+"commenter": "Raiden-Makoto",
+"comment_at": "2026-05-15T15:46:52Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25323,
+"kept": 25338,
+"phrase": "superseded by",
+"commenter": "Kangyan-Zhou",
+"comment_at": "2026-05-15T02:52:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25479,
+"kept": 25481,
+"phrase": "superseded by",
+"commenter": "Yeuvoir",
+"comment_at": "2026-05-16T14:36:24Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25515,
+"kept": 38668,
+"phrase": "superseded by",
+"commenter": "yushuosun",
+"comment_at": "2026-09-14T14:34:24Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 25928,
+"kept": 26151,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-05-23T04:14:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26093,
+"kept": 26117,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-05-22T11:53:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26102,
+"kept": 26116,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-05-22T11:53:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26168,
+"kept": 26665,
+"phrase": "superseded by",
+"commenter": "ch-wan",
+"comment_at": "2026-05-29T05:56:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26218,
+"kept": 27770,
+"phrase": "superseded by",
+"commenter": "ishandhanani",
+"comment_at": "2026-06-10T08:09:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26223,
+"kept": 28035,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-06-18T18:43:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26296,
+"kept": 26299,
+"phrase": "superseded by",
+"commenter": "abinggo",
+"comment_at": "2026-05-27T03:20:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26325,
+"kept": 27506,
+"phrase": "superseded by",
+"commenter": "fzyzcjy",
+"comment_at": "2026-06-07T14:59:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26386,
+"kept": 26400,
+"phrase": "same as",
+"commenter": "CarrotSwordsman",
+"comment_at": "2026-06-04T08:50:27Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26495,
+"kept": 31517,
+"phrase": "superseded by",
+"commenter": "mispa-ms",
+"comment_at": "2026-07-28T16:19:38Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26531,
+"kept": 26966,
+"phrase": "in favor of",
+"commenter": "kpham-sgl",
+"comment_at": "2026-06-01T23:19:45Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26631,
+"kept": 26834,
+"phrase": "in favor of",
+"commenter": "Anai-Guo",
+"comment_at": "2026-06-14T16:12:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26823,
+"kept": 26834,
+"phrase": "superseded by",
+"commenter": "he-yufeng",
+"comment_at": "2026-06-12T16:28:30Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26855,
+"kept": 25002,
+"phrase": "in favor of",
+"commenter": "kpham-sgl",
+"comment_at": "2026-06-05T20:46:47Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 26952,
+"kept": 26882,
+"phrase": "duplicate of",
+"commenter": "yeahdongcn",
+"comment_at": "2026-06-03T02:07:50Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27020,
+"kept": 33354,
+"phrase": "replaced by",
+"commenter": "Xia-Weiwen",
+"comment_at": "2026-08-18T05:17:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27067,
+"kept": 27326,
+"phrase": "superseded by",
+"commenter": "Cerdore",
+"comment_at": "2026-06-05T02:21:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27141,
+"kept": 30359,
+"phrase": "in favor of",
+"commenter": "ntgiang71096",
+"comment_at": "2026-07-15T09:08:39Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27251,
+"kept": 27189,
+"phrase": "duplicate of",
+"commenter": "sxl1993",
+"comment_at": "2026-06-04T08:25:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27290,
+"kept": 21799,
+"phrase": "in favor of",
+"commenter": "inin-zou",
+"comment_at": "2026-06-04T18:22:38Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27686,
+"kept": 27972,
+"phrase": "superseded by",
+"commenter": "mustafa-khalid",
+"comment_at": "2026-09-01T03:10:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27843,
+"kept": 27848,
+"phrase": "superseded by",
+"commenter": "zijiexia",
+"comment_at": "2026-06-10T23:32:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27849,
+"kept": 27851,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-11T00:38:21Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27851,
+"kept": 27947,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-11T21:27:27Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27961,
+"kept": 27947,
+"phrase": "in favor of",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-11T21:46:04Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 27995,
+"kept": 29882,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-10-14T22:27:03Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28015,
+"kept": 33743,
+"phrase": "superseded by",
+"commenter": "janbernloehr",
+"comment_at": "2026-09-15T10:15:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28104,
+"kept": 29089,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-06-24T00:05:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28212,
+"kept": 28214,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-14T22:06:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28219,
+"kept": 29622,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-07-30T00:53:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28234,
+"kept": 28228,
+"phrase": "superseded by",
+"commenter": "waynehacking8",
+"comment_at": "2026-06-15T13:08:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28248,
+"kept": 28249,
+"phrase": "in favor of",
+"commenter": "bingxche",
+"comment_at": "2026-06-15T06:33:35Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28251,
+"kept": 31447,
+"phrase": "superseded by",
+"commenter": "elvischenv",
+"comment_at": "2026-08-13T16:40:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28257,
+"kept": 40777,
+"phrase": "superseded by",
+"commenter": "waynehacking8",
+"comment_at": "2026-10-02T06:14:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28323,
+"kept": 27947,
+"phrase": "in favor of",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-16T05:47:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28329,
+"kept": 38675,
+"phrase": "superseded by",
+"commenter": "arathi-hlab",
+"comment_at": "2026-09-09T11:59:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28485,
+"kept": 28601,
+"phrase": "superseded by",
+"commenter": "yinli-systems",
+"comment_at": "2026-08-10T13:00:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28517,
+"kept": 26773,
+"phrase": "in favor of",
+"commenter": "JustinTong0323",
+"comment_at": "2026-06-17T16:27:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28519,
+"kept": 28560,
+"phrase": "in favor of",
+"commenter": "EazyReal",
+"comment_at": "2026-08-12T04:36:27Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28523,
+"kept": 34329,
+"phrase": "replaced by",
+"commenter": "huangtingwei9988",
+"comment_at": "2026-08-11T09:28:45Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28549,
+"kept": 28434,
+"phrase": "in favor of",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-18T21:59:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28562,
+"kept": 31520,
+"phrase": "in favor of",
+"commenter": "yushengsu-thu",
+"comment_at": "2026-07-23T20:52:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28681,
+"kept": 28693,
+"phrase": "superseded by",
+"commenter": "Jiminator",
+"comment_at": "2026-06-19T00:48:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28743,
+"kept": 29373,
+"phrase": "superseded by",
+"commenter": "andyluo7",
+"comment_at": "2026-06-30T21:22:38Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28798,
+"kept": 28794,
+"phrase": "in favor of",
+"commenter": "EazyReal",
+"comment_at": "2026-08-12T03:27:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28803,
+"kept": 32481,
+"phrase": "superseded by",
+"commenter": "EazyReal",
+"comment_at": "2026-08-12T03:02:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28828,
+"kept": 26752,
+"phrase": "in favor of",
+"commenter": "idkroff",
+"comment_at": "2026-06-21T08:25:14Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28843,
+"kept": 28363,
+"phrase": "in favor of",
+"commenter": "thanhhao98",
+"comment_at": "2026-06-21T23:29:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28848,
+"kept": 28850,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-22T18:53:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28861,
+"kept": 31769,
+"phrase": "superseded by",
+"commenter": "EazyReal",
+"comment_at": "2026-08-12T00:59:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28914,
+"kept": 28994,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-06-25T14:11:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28917,
+"kept": 28964,
+"phrase": "superseded by",
+"commenter": "zijiexia",
+"comment_at": "2026-06-22T21:32:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28931,
+"kept": 30827,
+"phrase": "in favor of",
+"commenter": "jesco-absolut",
+"comment_at": "2026-08-01T03:22:33Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28959,
+"kept": 28967,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-06-22T22:53:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 28985,
+"kept": 28994,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-06-25T14:11:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29006,
+"kept": 29020,
+"phrase": "superseded by",
+"commenter": "hhhhhhhhhhhhhhhhho",
+"comment_at": "2026-06-23T08:33:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29176,
+"kept": 29273,
+"phrase": "replaced by",
+"commenter": "LingZ315",
+"comment_at": "2026-06-25T06:38:39Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29178,
+"kept": 28746,
+"phrase": "superseded by",
+"commenter": "kangwangamd",
+"comment_at": "2026-07-13T09:58:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29183,
+"kept": 28609,
+"phrase": "in favor of",
+"commenter": "JustinTong0323",
+"comment_at": "2026-06-25T09:53:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29305,
+"kept": 29304,
+"phrase": "same as",
+"commenter": "jethac",
+"comment_at": "2026-06-25T12:34:12Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29418,
+"kept": 29419,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-06-26T09:23:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29473,
+"kept": 29398,
+"phrase": "in favor of",
+"commenter": "ajinkyajawale14499",
+"comment_at": "2026-06-27T09:59:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29637,
+"kept": 34329,
+"phrase": "replaced by",
+"commenter": "xiezhq-hermann",
+"comment_at": "2026-08-11T00:23:23Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29713,
+"kept": 29715,
+"phrase": "in favor of",
+"commenter": "kpham-sgl",
+"comment_at": "2026-06-30T05:56:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29714,
+"kept": 29713,
+"phrase": "duplicate of",
+"commenter": "inkcherry",
+"comment_at": "2026-06-30T05:09:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29724,
+"kept": 29798,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-07-06T05:55:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29846,
+"kept": 29845,
+"phrase": "duplicate of",
+"commenter": "mattteochen",
+"comment_at": "2026-07-01T12:12:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29847,
+"kept": 31435,
+"phrase": "superseded by",
+"commenter": "taoyuanyuan",
+"comment_at": "2026-07-22T09:46:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29856,
+"kept": 29783,
+"phrase": "same as",
+"commenter": "nvpohanh",
+"comment_at": "2026-07-14T03:30:24Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29922,
+"kept": 29771,
+"phrase": "superseded by",
+"commenter": "BBuf",
+"comment_at": "2026-07-02T11:52:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29928,
+"kept": 29882,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-10-14T22:27:08Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 29966,
+"kept": 30020,
+"phrase": "superseded by",
+"commenter": "BBuf",
+"comment_at": "2026-07-03T07:44:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30078,
+"kept": 27906,
+"phrase": "superseded by",
+"commenter": "mmangkad",
+"comment_at": "2026-07-06T09:00:12Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30167,
+"kept": 31343,
+"phrase": "superseded by",
+"commenter": "yhyang201",
+"comment_at": "2026-07-15T14:40:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30195,
+"kept": 30422,
+"phrase": "superseded by",
+"commenter": "Raiden-Makoto",
+"comment_at": "2026-07-08T03:17:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30213,
+"kept": 30212,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-07-06T19:21:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30219,
+"kept": 30212,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-07-06T19:21:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30220,
+"kept": 30212,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-07-06T19:22:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30301,
+"kept": 30352,
+"phrase": "duplicate of",
+"commenter": "iyastreb",
+"comment_at": "2026-07-09T04:37:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30375,
+"kept": 30372,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-07-07T14:16:52Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30379,
+"kept": 30565,
+"phrase": "in favor of",
+"commenter": "fanxingran",
+"comment_at": "2026-07-09T02:48:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30486,
+"kept": 31565,
+"phrase": "superseded by",
+"commenter": "zhihengy",
+"comment_at": "2026-08-10T00:57:05Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30488,
+"kept": 30345,
+"phrase": "duplicate of",
+"commenter": "dayanandav",
+"comment_at": "2026-07-08T07:28:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30516,
+"kept": 31558,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-07-20T09:43:38Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30544,
+"kept": 30533,
+"phrase": "in favor of",
+"commenter": "JustinTong0323",
+"comment_at": "2026-07-13T13:52:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30561,
+"kept": 30950,
+"phrase": "in favor of",
+"commenter": "SriRangaTarun",
+"comment_at": "2026-07-18T21:09:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30659,
+"kept": 28370,
+"phrase": "in favor of",
+"commenter": "JustinTong0323",
+"comment_at": "2026-07-11T11:26:44Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30666,
+"kept": 30653,
+"phrase": "duplicate of",
+"commenter": "mattteochen",
+"comment_at": "2026-07-09T13:55:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30807,
+"kept": 31628,
+"phrase": "superseded by",
+"commenter": "kpham-sgl",
+"comment_at": "2026-07-18T00:05:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30860,
+"kept": 31904,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-07-24T11:39:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30862,
+"kept": 31474,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-07-20T05:13:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30886,
+"kept": 34300,
+"phrase": "superseded by",
+"commenter": "now-ing",
+"comment_at": "2026-09-07T02:07:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30923,
+"kept": 30531,
+"phrase": "in favor of",
+"commenter": "ChangyiYang",
+"comment_at": "2026-07-13T04:04:18Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 30933,
+"kept": 27170,
+"phrase": "in favor of",
+"commenter": "ErenAta16",
+"comment_at": "2026-07-13T01:58:16Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31108,
+"kept": 30334,
+"phrase": "in favor of",
+"commenter": "preslavle",
+"comment_at": "2026-07-16T03:25:59Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31228,
+"kept": 30942,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-07-15T00:39:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31278,
+"kept": 31279,
+"phrase": "superseded by",
+"commenter": "guapisolo",
+"comment_at": "2026-07-15T04:48:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31297,
+"kept": 30838,
+"phrase": "in favor of",
+"commenter": "jessiewei7",
+"comment_at": "2026-07-15T14:46:45Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31349,
+"kept": 31387,
+"phrase": "superseded by",
+"commenter": "StevenWang-CY",
+"comment_at": "2026-07-16T01:04:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31408,
+"kept": 31470,
+"phrase": "superseded by",
+"commenter": "djns99",
+"comment_at": "2026-07-19T23:06:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31435,
+"kept": 35309,
+"phrase": "replaced by",
+"commenter": "taoyuanyuan",
+"comment_at": "2026-08-18T10:12:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31617,
+"kept": 31727,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-07-20T19:44:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31693,
+"kept": 31666,
+"phrase": "in favor of",
+"commenter": "BBuf",
+"comment_at": "2026-07-22T00:58:30Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31694,
+"kept": 31666,
+"phrase": "in favor of",
+"commenter": "BBuf",
+"comment_at": "2026-07-22T00:58:33Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31695,
+"kept": 31666,
+"phrase": "in favor of",
+"commenter": "BBuf",
+"comment_at": "2026-07-22T00:58:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31696,
+"kept": 31666,
+"phrase": "in favor of",
+"commenter": "BBuf",
+"comment_at": "2026-07-22T00:58:39Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31697,
+"kept": 31666,
+"phrase": "in favor of",
+"commenter": "BBuf",
+"comment_at": "2026-07-22T00:58:42Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 31984,
+"kept": 32017,
+"phrase": "superseded by",
+"commenter": "yh0903",
+"comment_at": "2026-07-22T04:53:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32026,
+"kept": 33340,
+"phrase": "superseded by",
+"commenter": "shuwang21",
+"comment_at": "2026-08-03T08:27:16Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32167,
+"kept": 50615,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-11-25T00:41:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32233,
+"kept": 32262,
+"phrase": "superseded by",
+"commenter": "YAMY1234",
+"comment_at": "2026-07-23T22:22:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32299,
+"kept": 36626,
+"phrase": "superseded by",
+"commenter": "adolphinvx",
+"comment_at": "2026-08-31T15:52:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32404,
+"kept": 36595,
+"phrase": "replaced by",
+"commenter": "mickqian",
+"comment_at": "2026-08-27T08:02:20Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32442,
+"kept": 34166,
+"phrase": "superseded by",
+"commenter": "now-ing",
+"comment_at": "2026-09-06T04:03:11Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32445,
+"kept": 32447,
+"phrase": "superseded by",
+"commenter": "xiaolin2004",
+"comment_at": "2026-07-27T07:22:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32446,
+"kept": 30578,
+"phrase": "duplicate of",
+"commenter": "yeahdongcn",
+"comment_at": "2026-07-27T01:00:33Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32455,
+"kept": 38652,
+"phrase": "superseded by",
+"commenter": "sahibpreetsingh12",
+"comment_at": "2026-10-07T23:45:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32463,
+"kept": 32445,
+"phrase": "duplicate of",
+"commenter": "yeahdongcn",
+"comment_at": "2026-07-27T07:53:22Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32510,
+"kept": 32523,
+"phrase": "superseded by",
+"commenter": "Bakerjc-bgner",
+"comment_at": "2026-07-27T11:53:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32520,
+"kept": 32115,
+"phrase": "duplicate of",
+"commenter": "yeahdongcn",
+"comment_at": "2026-07-27T11:49:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32561,
+"kept": 32494,
+"phrase": "in favor of",
+"commenter": "shotsan",
+"comment_at": "2026-07-28T18:35:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32567,
+"kept": 33530,
+"phrase": "in favour of",
+"commenter": "Mapika",
+"comment_at": "2026-08-04T09:53:50Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32622,
+"kept": 32447,
+"phrase": "duplicate of",
+"commenter": "yeahdongcn",
+"comment_at": "2026-07-28T07:58:30Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32626,
+"kept": 32627,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-07-28T07:36:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32662,
+"kept": 33370,
+"phrase": "superseded by",
+"commenter": "wuyl1",
+"comment_at": "2026-08-03T08:28:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32738,
+"kept": 32918,
+"phrase": "in favor of",
+"commenter": "aqni",
+"comment_at": "2026-08-17T04:00:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32821,
+"kept": 35269,
+"phrase": "superseded by",
+"commenter": "aleksandar-kovacic",
+"comment_at": "2026-08-23T15:00:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32839,
+"kept": 31727,
+"phrase": "superseded by",
+"commenter": "Lzy17",
+"comment_at": "2026-08-17T17:23:14Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 32898,
+"kept": 37654,
+"phrase": "superseded by",
+"commenter": "imReese",
+"comment_at": "2026-09-08T09:40:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33060,
+"kept": 34066,
+"phrase": "superseded by",
+"commenter": "foraxe",
+"comment_at": "2026-08-25T03:03:27Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33082,
+"kept": 33083,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-07-31T14:24:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33145,
+"kept": 33140,
+"phrase": "in favor of",
+"commenter": "JustinTong0323",
+"comment_at": "2026-08-03T13:41:11Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33342,
+"kept": 33128,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-08-03T05:12:23Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33620,
+"kept": 34317,
+"phrase": "superseded by",
+"commenter": "Raiden-Makoto",
+"comment_at": "2026-08-10T20:09:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33640,
+"kept": 32689,
+"phrase": "in favor of",
+"commenter": "pavithranrao",
+"comment_at": "2026-08-08T16:57:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33647,
+"kept": 34299,
+"phrase": "in favor of",
+"commenter": "yyihuang",
+"comment_at": "2026-08-13T17:09:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33677,
+"kept": 33680,
+"phrase": "replaced by",
+"commenter": "bingxche",
+"comment_at": "2026-08-05T08:52:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33680,
+"kept": 33774,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-08-06T01:07:59Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33681,
+"kept": 34986,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-17T14:33:37Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33792,
+"kept": 33826,
+"phrase": "superseded by",
+"commenter": "kangwangamd",
+"comment_at": "2026-08-06T07:31:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33897,
+"kept": 33903,
+"phrase": "superseded by",
+"commenter": "sshleifer",
+"comment_at": "2026-08-06T20:33:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 33988,
+"kept": 35792,
+"phrase": "superseded by",
+"commenter": "Smallfu666",
+"comment_at": "2026-08-21T05:11:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34005,
+"kept": 35546,
+"phrase": "superseded by",
+"commenter": "chuyeh",
+"comment_at": "2026-09-03T02:06:50Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34071,
+"kept": 34186,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-08-30T00:56:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34139,
+"kept": 33312,
+"phrase": "superseded by",
+"commenter": "mmangkad",
+"comment_at": "2026-08-11T16:58:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34151,
+"kept": 34153,
+"phrase": "superseded by",
+"commenter": "jeremyzhang866",
+"comment_at": "2026-08-09T03:59:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34221,
+"kept": 33216,
+"phrase": "in favor of",
+"commenter": "DevashishLal-CB",
+"comment_at": "2026-08-10T18:14:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34279,
+"kept": 34283,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-08-10T11:35:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34339,
+"kept": 34501,
+"phrase": "superseded by",
+"commenter": "chinazhangchao",
+"comment_at": "2026-08-12T03:07:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34352,
+"kept": 34481,
+"phrase": "in favour of",
+"commenter": "kangwangamd",
+"comment_at": "2026-08-19T05:57:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34378,
+"kept": 35672,
+"phrase": "in favor of",
+"commenter": "hekhong-png",
+"comment_at": "2026-09-07T03:17:24Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34386,
+"kept": 35231,
+"phrase": "in favor of",
+"commenter": "hekhong-png",
+"comment_at": "2026-09-07T03:17:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34390,
+"kept": 34391,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-11T08:37:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34402,
+"kept": 44495,
+"phrase": "superseded by",
+"commenter": "foraxe",
+"comment_at": "2026-10-15T13:52:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34455,
+"kept": 33059,
+"phrase": "superseded by",
+"commenter": "tanth47",
+"comment_at": "2026-08-21T07:11:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34551,
+"kept": 34558,
+"phrase": "superseded by",
+"commenter": "jeremyzhang866",
+"comment_at": "2026-08-12T09:38:18Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34583,
+"kept": 36527,
+"phrase": "superseded by",
+"commenter": "vvagaytsev",
+"comment_at": "2026-09-16T12:07:59Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34688,
+"kept": 34692,
+"phrase": "in favor of",
+"commenter": "ting-hong-shieh",
+"comment_at": "2026-08-13T23:15:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34691,
+"kept": 34766,
+"phrase": "superseded by",
+"commenter": "mmangkad",
+"comment_at": "2026-08-14T02:14:39Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34704,
+"kept": 44495,
+"phrase": "superseded by",
+"commenter": "foraxe",
+"comment_at": "2026-10-15T13:52:37Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34738,
+"kept": 36049,
+"phrase": "superseded by",
+"commenter": "fly-go-run",
+"comment_at": "2026-08-23T07:36:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34807,
+"kept": 34809,
+"phrase": "superseded by",
+"commenter": "zijiexia",
+"comment_at": "2026-08-14T04:34:04Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34924,
+"kept": 33676,
+"phrase": "superseded by",
+"commenter": "Liu-Steve",
+"comment_at": "2026-08-17T11:12:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34946,
+"kept": 34299,
+"phrase": "superseded by",
+"commenter": "yyihuang",
+"comment_at": "2026-10-03T12:50:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34965,
+"kept": 34988,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-16T11:01:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 34975,
+"kept": 36317,
+"phrase": "superseded by",
+"commenter": "ffahleraz",
+"comment_at": "2026-08-28T02:44:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35048,
+"kept": 27267,
+"phrase": "in favor of",
+"commenter": "luke-edward",
+"comment_at": "2026-09-25T02:59:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35075,
+"kept": 35105,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-17T07:11:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35138,
+"kept": 35742,
+"phrase": "replaced by",
+"commenter": "airMeng",
+"comment_at": "2026-08-21T18:00:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35212,
+"kept": 35304,
+"phrase": "superseded by",
+"commenter": "desmond-intel",
+"comment_at": "2026-08-18T09:20:02Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35213,
+"kept": 35304,
+"phrase": "superseded by",
+"commenter": "desmond-intel",
+"comment_at": "2026-08-18T09:20:04Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35288,
+"kept": 34859,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-08-21T00:11:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35328,
+"kept": 35400,
+"phrase": "superseded by",
+"commenter": "yyihuang",
+"comment_at": "2026-08-18T22:46:44Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35365,
+"kept": 35367,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-08-18T18:05:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35366,
+"kept": 35367,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-08-18T18:05:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35378,
+"kept": 36751,
+"phrase": "superseded by",
+"commenter": "paulzhang-tm",
+"comment_at": "2026-08-27T23:59:33Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35422,
+"kept": 35617,
+"phrase": "superseded by",
+"commenter": "zhachar14h-cell",
+"comment_at": "2026-08-20T02:44:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35449,
+"kept": 35467,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-08-19T08:00:16Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35457,
+"kept": 30105,
+"phrase": "superseded by",
+"commenter": "chuyeh",
+"comment_at": "2026-08-23T02:43:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35462,
+"kept": 35496,
+"phrase": "superseded by",
+"commenter": "LingZ315",
+"comment_at": "2026-08-20T01:41:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35468,
+"kept": 40573,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-09-21T11:20:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35655,
+"kept": 35663,
+"phrase": "superseded by",
+"commenter": "Jiminator",
+"comment_at": "2026-08-20T07:21:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35744,
+"kept": 34446,
+"phrase": "superseded by",
+"commenter": "RyanL2",
+"comment_at": "2026-09-15T00:21:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35749,
+"kept": 35882,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-22T15:19:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35793,
+"kept": 40075,
+"phrase": "superseded by",
+"commenter": "nanjiangwill",
+"comment_at": "2026-09-20T17:30:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35864,
+"kept": 35304,
+"phrase": "in favor of",
+"commenter": "desmond-intel",
+"comment_at": "2026-08-24T08:16:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35889,
+"kept": 36866,
+"phrase": "superseded by",
+"commenter": "rkarhila-amd",
+"comment_at": "2026-09-23T14:15:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35936,
+"kept": 35255,
+"phrase": "superseded by",
+"commenter": "SAXEM1997",
+"comment_at": "2026-09-07T03:07:20Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 35966,
+"kept": 36630,
+"phrase": "replaced by",
+"commenter": "ByronHsu",
+"comment_at": "2026-08-27T05:56:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36021,
+"kept": 34446,
+"phrase": "in favor of",
+"commenter": "mvanhorn",
+"comment_at": "2026-10-31T15:02:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36202,
+"kept": 34011,
+"phrase": "duplicate of",
+"commenter": "reger-men",
+"comment_at": "2026-09-11T13:51:20Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36210,
+"kept": 34693,
+"phrase": "superseded by",
+"commenter": "leejnau",
+"comment_at": "2026-10-07T02:01:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36323,
+"kept": 38441,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-09-08T11:22:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36372,
+"kept": 38159,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-09-08T03:32:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36421,
+"kept": 36424,
+"phrase": "superseded by",
+"commenter": "Jialin",
+"comment_at": "2026-08-26T03:31:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36455,
+"kept": 39777,
+"phrase": "superseded by",
+"commenter": "charliechenye",
+"comment_at": "2026-11-05T04:52:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36487,
+"kept": 31724,
+"phrase": "in favor of",
+"commenter": "quantz8a",
+"comment_at": "2026-09-05T15:29:12Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36540,
+"kept": 36630,
+"phrase": "superseded by",
+"commenter": "joev-harmonic",
+"comment_at": "2026-09-16T15:14:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36619,
+"kept": 36725,
+"phrase": "superseded by",
+"commenter": "ch-wan",
+"comment_at": "2026-08-27T19:58:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36671,
+"kept": 35608,
+"phrase": "in favor of",
+"commenter": "CarrotSwordsman",
+"comment_at": "2026-08-28T08:53:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36697,
+"kept": 35503,
+"phrase": "in favor of",
+"commenter": "CarrotSwordsman",
+"comment_at": "2026-08-28T08:54:05Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36722,
+"kept": 36873,
+"phrase": "superseded by",
+"commenter": "Mindlx",
+"comment_at": "2026-08-29T01:33:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36751,
+"kept": 38159,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-09-08T05:19:38Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36857,
+"kept": 37984,
+"phrase": "superseded by",
+"commenter": "janbernloehr",
+"comment_at": "2026-09-04T09:30:14Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36927,
+"kept": 36922,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-28T23:20:22Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36930,
+"kept": 36832,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-29T00:18:02Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 36936,
+"kept": 36945,
+"phrase": "in favor of",
+"commenter": "kflansburg",
+"comment_at": "2026-08-29T19:53:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37000,
+"kept": 34712,
+"phrase": "in favor of",
+"commenter": "YuvrajSinghBhadoria2",
+"comment_at": "2026-09-06T04:32:11Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37039,
+"kept": 36916,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-29T13:25:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37041,
+"kept": 37049,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-29T14:47:52Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37044,
+"kept": 37049,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-29T14:47:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37045,
+"kept": 37049,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-29T14:47:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37046,
+"kept": 37049,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-08-29T14:48:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37053,
+"kept": 37054,
+"phrase": "superseded by",
+"commenter": "zomglings",
+"comment_at": "2026-08-29T15:31:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37176,
+"kept": 44151,
+"phrase": "superseded by",
+"commenter": "fortunecookiee",
+"comment_at": "2026-10-14T00:38:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37178,
+"kept": 37035,
+"phrase": "duplicate of",
+"commenter": "yeahdongcn",
+"comment_at": "2026-08-31T03:08:42Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37181,
+"kept": 44152,
+"phrase": "superseded by",
+"commenter": "fortunecookiee",
+"comment_at": "2026-10-14T00:39:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37184,
+"kept": 44152,
+"phrase": "superseded by",
+"commenter": "fortunecookiee",
+"comment_at": "2026-10-14T00:39:03Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37185,
+"kept": 44152,
+"phrase": "superseded by",
+"commenter": "fortunecookiee",
+"comment_at": "2026-10-14T00:39:05Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37197,
+"kept": 36985,
+"phrase": "duplicate of",
+"commenter": "zianglih",
+"comment_at": "2026-08-31T04:59:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37211,
+"kept": 38160,
+"phrase": "superseded by",
+"commenter": "whn09",
+"comment_at": "2026-10-08T07:05:30Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37217,
+"kept": 37236,
+"phrase": "superseded by",
+"commenter": "shiyang814-cpu",
+"comment_at": "2026-09-14T02:50:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37276,
+"kept": 42649,
+"phrase": "superseded by",
+"commenter": "xiezhq-hermann",
+"comment_at": "2026-11-10T03:21:35Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37403,
+"kept": 37409,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-01T11:22:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37415,
+"kept": 37506,
+"phrase": "superseded by",
+"commenter": "ch-wan",
+"comment_at": "2026-09-02T01:53:42Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37416,
+"kept": 37506,
+"phrase": "superseded by",
+"commenter": "ch-wan",
+"comment_at": "2026-09-02T01:53:44Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37417,
+"kept": 37506,
+"phrase": "superseded by",
+"commenter": "ch-wan",
+"comment_at": "2026-09-02T01:53:45Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37428,
+"kept": 37436,
+"phrase": "superseded by",
+"commenter": "BBuf",
+"comment_at": "2026-09-02T00:01:50Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37429,
+"kept": 37436,
+"phrase": "superseded by",
+"commenter": "BBuf",
+"comment_at": "2026-09-02T00:01:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37433,
+"kept": 37436,
+"phrase": "superseded by",
+"commenter": "BBuf",
+"comment_at": "2026-09-02T00:01:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37455,
+"kept": 37636,
+"phrase": "superseded by",
+"commenter": "Jialin",
+"comment_at": "2026-09-02T17:53:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37499,
+"kept": 39449,
+"phrase": "in favor of",
+"commenter": "koladefaj",
+"comment_at": "2026-10-01T16:35:23Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37568,
+"kept": 37577,
+"phrase": "in favor of",
+"commenter": "NihPat95",
+"comment_at": "2026-09-28T21:42:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37582,
+"kept": 37586,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-02T09:52:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37605,
+"kept": 35255,
+"phrase": "superseded by",
+"commenter": "imReese",
+"comment_at": "2026-09-08T09:40:50Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37684,
+"kept": 37721,
+"phrase": "superseded by",
+"commenter": "SamDJ101",
+"comment_at": "2026-09-03T06:00:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37749,
+"kept": 37777,
+"phrase": "superseded by",
+"commenter": "foraxe",
+"comment_at": "2026-09-03T10:27:33Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37780,
+"kept": 39840,
+"phrase": "in favor of",
+"commenter": "fengshaoyi-amd",
+"comment_at": "2026-09-28T09:38:21Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37819,
+"kept": 38441,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-09-08T11:21:08Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37847,
+"kept": 30575,
+"phrase": "in favor of",
+"commenter": "chrisaberger",
+"comment_at": "2026-09-11T16:29:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37868,
+"kept": 37871,
+"phrase": "superseded by",
+"commenter": "NVShreyas",
+"comment_at": "2026-09-03T20:10:03Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37902,
+"kept": 37901,
+"phrase": "superseded by",
+"commenter": "CyberSecurityErial",
+"comment_at": "2026-09-04T02:34:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37940,
+"kept": 44603,
+"phrase": "in favor of",
+"commenter": "niehen6174",
+"comment_at": "2026-10-21T06:35:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 37996,
+"kept": 38001,
+"phrase": "superseded by",
+"commenter": "BBuf",
+"comment_at": "2026-09-04T11:08:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38016,
+"kept": 33672,
+"phrase": "duplicate of",
+"commenter": "DarkSharpness",
+"comment_at": "2026-09-05T14:37:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38025,
+"kept": 37510,
+"phrase": "superseded by",
+"commenter": "mmangkad",
+"comment_at": "2026-09-05T03:59:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38087,
+"kept": 38003,
+"phrase": "in favor of",
+"commenter": "UgaTheDev",
+"comment_at": "2026-09-29T21:50:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38090,
+"kept": 38097,
+"phrase": "superseded by",
+"commenter": "CharlesXu-HQ",
+"comment_at": "2026-09-05T03:55:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38091,
+"kept": 38096,
+"phrase": "superseded by",
+"commenter": "CharlesXu-HQ",
+"comment_at": "2026-09-05T03:55:02Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38164,
+"kept": 35645,
+"phrase": "in favor of",
+"commenter": "ormandj",
+"comment_at": "2026-09-30T01:38:59Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38173,
+"kept": 37721,
+"phrase": "in favor of",
+"commenter": "now-ing",
+"comment_at": "2026-09-06T03:44:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38282,
+"kept": 39392,
+"phrase": "superseded by",
+"commenter": "bobboli",
+"comment_at": "2026-09-14T08:47:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38287,
+"kept": 37303,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-15T00:18:23Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38294,
+"kept": 39116,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-14T08:37:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38298,
+"kept": 51661,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-11-20T09:16:18Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38316,
+"kept": 47626,
+"phrase": "in favor of",
+"commenter": "xiezhq-hermann",
+"comment_at": "2026-11-06T01:29:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38392,
+"kept": 39053,
+"phrase": "superseded by",
+"commenter": "tlysanhuo",
+"comment_at": "2026-09-11T08:00:08Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38393,
+"kept": 38390,
+"phrase": "duplicate of",
+"commenter": "imitater-dou",
+"comment_at": "2026-09-08T02:43:47Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38410,
+"kept": 38456,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-08T08:22:30Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38501,
+"kept": 38594,
+"phrase": "superseded by",
+"commenter": "quantz8a",
+"comment_at": "2026-09-09T01:52:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38507,
+"kept": 38469,
+"phrase": "in favor of",
+"commenter": "LJL36",
+"comment_at": "2026-09-08T13:41:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38610,
+"kept": 38613,
+"phrase": "in favor of",
+"commenter": "Lipenghee",
+"comment_at": "2026-09-14T07:48:22Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38613,
+"kept": 39026,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-09-22T07:41:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38646,
+"kept": 45417,
+"phrase": "superseded by",
+"commenter": "AliceChenyy",
+"comment_at": "2026-11-20T08:06:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38664,
+"kept": 38668,
+"phrase": "superseded by",
+"commenter": "yushuosun",
+"comment_at": "2026-09-14T14:34:23Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38670,
+"kept": 38102,
+"phrase": "in favor of",
+"commenter": "JUNQINGV587",
+"comment_at": "2026-09-10T07:06:48Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38683,
+"kept": 41353,
+"phrase": "superseded by",
+"commenter": "Laceprndpm",
+"comment_at": "2026-09-27T05:08:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38696,
+"kept": 39329,
+"phrase": "superseded by",
+"commenter": "merrymercy",
+"comment_at": "2026-09-14T00:36:22Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38743,
+"kept": 39006,
+"phrase": "superseded by",
+"commenter": "Kangyan-Zhou",
+"comment_at": "2026-09-11T04:12:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38781,
+"kept": 38621,
+"phrase": "superseded by",
+"commenter": "divyvasal",
+"comment_at": "2026-09-10T05:58:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38790,
+"kept": 39487,
+"phrase": "superseded by",
+"commenter": "Phoenix3334",
+"comment_at": "2026-09-15T06:22:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38808,
+"kept": 35809,
+"phrase": "duplicate of",
+"commenter": "fechaMe",
+"comment_at": "2026-09-15T21:42:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38812,
+"kept": 49534,
+"phrase": "replaced by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-11-10T20:51:05Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38813,
+"kept": 49614,
+"phrase": "in favor of",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-11-10T20:52:24Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38880,
+"kept": 38958,
+"phrase": "superseded by",
+"commenter": "mmangkad",
+"comment_at": "2026-09-11T05:25:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38885,
+"kept": 38895,
+"phrase": "superseded by",
+"commenter": "yp19961009",
+"comment_at": "2026-09-10T13:02:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38892,
+"kept": 38894,
+"phrase": "superseded by",
+"commenter": "yp19961009",
+"comment_at": "2026-09-10T12:59:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38893,
+"kept": 38894,
+"phrase": "superseded by",
+"commenter": "yp19961009",
+"comment_at": "2026-09-10T12:59:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38894,
+"kept": 38896,
+"phrase": "superseded by",
+"commenter": "yp19961009",
+"comment_at": "2026-09-10T13:02:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38956,
+"kept": 40209,
+"phrase": "superseded by",
+"commenter": "Stelath",
+"comment_at": "2026-09-18T17:31:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 38999,
+"kept": 38546,
+"phrase": "superseded by",
+"commenter": "Jacob0226",
+"comment_at": "2026-09-14T03:57:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39005,
+"kept": 39044,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-11T07:20:22Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39020,
+"kept": 39019,
+"phrase": "duplicate of",
+"commenter": "mmangkad",
+"comment_at": "2026-09-11T05:21:27Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39031,
+"kept": 44152,
+"phrase": "superseded by",
+"commenter": "fortunecookiee",
+"comment_at": "2026-10-14T00:38:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39075,
+"kept": 34432,
+"phrase": "superseded by",
+"commenter": "Thisish3",
+"comment_at": "2026-10-17T13:47:59Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39093,
+"kept": 39840,
+"phrase": "in favor of",
+"commenter": "haishuok0525",
+"comment_at": "2026-09-22T09:46:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39149,
+"kept": 39267,
+"phrase": "superseded by",
+"commenter": "yuafng",
+"comment_at": "2026-09-13T04:18:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39181,
+"kept": 39177,
+"phrase": "superseded by",
+"commenter": "cctry",
+"comment_at": "2026-09-12T05:22:30Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39183,
+"kept": 39176,
+"phrase": "duplicate of",
+"commenter": "cctry",
+"comment_at": "2026-09-12T05:22:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39184,
+"kept": 39182,
+"phrase": "duplicate of",
+"commenter": "cctry",
+"comment_at": "2026-09-12T05:22:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39189,
+"kept": 39190,
+"phrase": "superseded by",
+"commenter": "kpham-sgl",
+"comment_at": "2026-09-12T06:08:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39209,
+"kept": 37584,
+"phrase": "superseded by",
+"commenter": "he-yufeng",
+"comment_at": "2026-11-15T18:55:04Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39248,
+"kept": 39688,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-09-24T10:26:38Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39261,
+"kept": 41208,
+"phrase": "superseded by",
+"commenter": "kushaldabbe",
+"comment_at": "2026-10-24T05:24:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39307,
+"kept": 49443,
+"phrase": "replaced by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-11-10T20:52:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39350,
+"kept": 39688,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-09-24T10:26:42Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39387,
+"kept": 39426,
+"phrase": "superseded by",
+"commenter": "tomjen12",
+"comment_at": "2026-09-17T15:09:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39511,
+"kept": 45016,
+"phrase": "superseded by",
+"commenter": "isytwu",
+"comment_at": "2026-10-18T16:40:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39514,
+"kept": 40568,
+"phrase": "in favor of",
+"commenter": "niehen6174",
+"comment_at": "2026-10-07T02:57:42Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39558,
+"kept": 41065,
+"phrase": "superseded by",
+"commenter": "janbernloehr",
+"comment_at": "2026-09-29T20:15:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39563,
+"kept": 39688,
+"phrase": "superseded by",
+"commenter": "mmangkad",
+"comment_at": "2026-09-22T03:35:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39628,
+"kept": 41357,
+"phrase": "superseded by",
+"commenter": "xiaohong42",
+"comment_at": "2026-09-26T16:14:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39642,
+"kept": 44151,
+"phrase": "superseded by",
+"commenter": "fortunecookiee",
+"comment_at": "2026-10-14T00:38:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39644,
+"kept": 40045,
+"phrase": "superseded by",
+"commenter": "YAMY1234",
+"comment_at": "2026-09-29T04:02:21Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39742,
+"kept": 41359,
+"phrase": "superseded by",
+"commenter": "xiaohong42",
+"comment_at": "2026-09-26T16:14:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39794,
+"kept": 36156,
+"phrase": "superseded by",
+"commenter": "git-jxj",
+"comment_at": "2026-09-22T02:11:52Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39845,
+"kept": 52682,
+"phrase": "in favor of",
+"commenter": "YAMY1234",
+"comment_at": "2026-11-24T04:29:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39868,
+"kept": 39872,
+"phrase": "superseded by",
+"commenter": "nguyenhoangthuan99",
+"comment_at": "2026-09-17T00:04:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39878,
+"kept": 43859,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-10-14T07:52:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 39992,
+"kept": 40376,
+"phrase": "in favor of",
+"commenter": "kpham-sgl",
+"comment_at": "2026-09-22T05:43:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40122,
+"kept": 40325,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-21T01:38:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40145,
+"kept": 40208,
+"phrase": "superseded by",
+"commenter": "Stelath",
+"comment_at": "2026-09-18T17:31:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40146,
+"kept": 40207,
+"phrase": "superseded by",
+"commenter": "Stelath",
+"comment_at": "2026-09-18T17:31:46Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40176,
+"kept": 41251,
+"phrase": "superseded by",
+"commenter": "Frank-whw",
+"comment_at": "2026-10-04T05:30:26Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40180,
+"kept": 40760,
+"phrase": "superseded by",
+"commenter": "alphabetc1",
+"comment_at": "2026-09-22T16:01:44Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40207,
+"kept": 40209,
+"phrase": "superseded by",
+"commenter": "Stelath",
+"comment_at": "2026-09-18T17:47:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40209,
+"kept": 40268,
+"phrase": "superseded by",
+"commenter": "Stelath",
+"comment_at": "2026-09-19T00:24:37Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40226,
+"kept": 40222,
+"phrase": "duplicate of",
+"commenter": "metamergebot",
+"comment_at": "2026-09-18T19:23:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40457,
+"kept": 40573,
+"phrase": "superseded by",
+"commenter": "mickqian",
+"comment_at": "2026-09-21T11:20:53Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40460,
+"kept": 41093,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-09-24T09:38:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40552,
+"kept": 50538,
+"phrase": "superseded by",
+"commenter": "StudyingShao",
+"comment_at": "2026-11-14T18:02:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40597,
+"kept": 39064,
+"phrase": "duplicate of",
+"commenter": "yichiche",
+"comment_at": "2026-09-22T15:07:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40753,
+"kept": 41053,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-09-24T06:15:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 40846,
+"kept": 41159,
+"phrase": "in favor of",
+"commenter": "tianxiaojiang4",
+"comment_at": "2026-09-25T17:56:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 41086,
+"kept": 41093,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-09-24T09:38:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 41225,
+"kept": 41075,
+"phrase": "duplicate of",
+"commenter": "arathi-hlab",
+"comment_at": "2026-09-25T14:28:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 41288,
+"kept": 41289,
+"phrase": "superseded by",
+"commenter": "jlqibm",
+"comment_at": "2026-10-29T17:18:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 41324,
+"kept": 49982,
+"phrase": "superseded by",
+"commenter": "divyvasal",
+"comment_at": "2026-11-26T06:05:47Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 42039,
+"kept": 42420,
+"phrase": "superseded by",
+"commenter": "nvpohanh",
+"comment_at": "2026-10-05T01:09:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 42061,
+"kept": 41980,
+"phrase": "duplicate of",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-10-02T13:17:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 42189,
+"kept": 44994,
+"phrase": "superseded by",
+"commenter": "Frank-whw",
+"comment_at": "2026-11-01T09:31:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 43122,
+"kept": 43135,
+"phrase": "replaced by",
+"commenter": "yuychang",
+"comment_at": "2026-10-08T16:59:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 43123,
+"kept": 43136,
+"phrase": "replaced by",
+"commenter": "yuychang",
+"comment_at": "2026-10-08T16:59:37Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 43163,
+"kept": 43492,
+"phrase": "superseded by",
+"commenter": "OnePunchMonk",
+"comment_at": "2026-10-10T04:13:20Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 43250,
+"kept": 51926,
+"phrase": "in favor of",
+"commenter": "xin-osaka-u",
+"comment_at": "2026-11-26T12:35:12Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 43306,
+"kept": 43334,
+"phrase": "superseded by",
+"commenter": "arathi-hlab",
+"comment_at": "2026-10-09T10:01:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 43737,
+"kept": 52415,
+"phrase": "in favor of",
+"commenter": "BBuf",
+"comment_at": "2026-11-27T12:28:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 44076,
+"kept": 53691,
+"phrase": "in favour of",
+"commenter": "aarnetalman",
+"comment_at": "2026-11-29T06:27:20Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 44199,
+"kept": 44200,
+"phrase": "superseded by",
+"commenter": "JustinTong0323",
+"comment_at": "2026-10-30T08:40:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 44263,
+"kept": 44210,
+"phrase": "superseded by",
+"commenter": "yuyu5333",
+"comment_at": "2026-10-14T09:56:47Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 44338,
+"kept": 44340,
+"phrase": "in favor of",
+"commenter": "metamergebot",
+"comment_at": "2026-10-15T01:30:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 44619,
+"kept": 44601,
+"phrase": "in favor of",
+"commenter": "kevin-mii",
+"comment_at": "2026-10-16T08:10:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 44631,
+"kept": 44595,
+"phrase": "superseded by",
+"commenter": "metamergebot",
+"comment_at": "2026-10-16T07:17:49Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 44686,
+"kept": 44900,
+"phrase": "in favour of",
+"commenter": "sahirema",
+"comment_at": "2026-10-17T13:29:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 45147,
+"kept": 45315,
+"phrase": "superseded by",
+"commenter": "Muqi1029",
+"comment_at": "2026-10-26T03:03:18Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 45314,
+"kept": 51240,
+"phrase": "in favour of",
+"commenter": "yuychang",
+"comment_at": "2026-11-19T06:48:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46034,
+"kept": 46041,
+"phrase": "superseded by",
+"commenter": "rahulvijayaraghavan",
+"comment_at": "2026-10-23T11:18:23Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46054,
+"kept": 46055,
+"phrase": "superseded by",
+"commenter": "shun8686",
+"comment_at": "2026-10-23T12:58:55Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46121,
+"kept": 46126,
+"phrase": "superseded by",
+"commenter": "ShangmingCai",
+"comment_at": "2026-10-23T17:07:12Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46195,
+"kept": 45449,
+"phrase": "in favor of",
+"commenter": "sherlockwu",
+"comment_at": "2026-10-24T03:52:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46198,
+"kept": 46267,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-10-28T23:25:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46531,
+"kept": 46561,
+"phrase": "superseded by",
+"commenter": "pllimax",
+"comment_at": "2026-10-26T11:36:03Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46587,
+"kept": 46800,
+"phrase": "superseded by",
+"commenter": "tnguyeng",
+"comment_at": "2026-11-24T13:23:54Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46687,
+"kept": 44148,
+"phrase": "superseded by",
+"commenter": "zianglih",
+"comment_at": "2026-11-08T07:06:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46712,
+"kept": 52952,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-11-25T00:50:16Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46741,
+"kept": 46785,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-10-27T08:31:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46864,
+"kept": 46840,
+"phrase": "superseded by",
+"commenter": "YAMY1234",
+"comment_at": "2026-11-01T00:18:13Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46865,
+"kept": 46722,
+"phrase": "in favor of",
+"commenter": "yichiche",
+"comment_at": "2026-10-27T16:25:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 46875,
+"kept": 46861,
+"phrase": "same as",
+"commenter": "1am9trash",
+"comment_at": "2026-10-28T08:24:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47059,
+"kept": 36728,
+"phrase": "duplicate of",
+"commenter": "andrewzyxing",
+"comment_at": "2026-10-28T11:09:59Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47202,
+"kept": 41633,
+"phrase": "duplicate of",
+"commenter": "AMD-yanfeiwang",
+"comment_at": "2026-10-29T06:45:16Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47238,
+"kept": 47244,
+"phrase": "superseded by",
+"commenter": "bingxche",
+"comment_at": "2026-10-29T09:48:12Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47369,
+"kept": 47371,
+"phrase": "superseded by",
+"commenter": "zijiecode",
+"comment_at": "2026-10-30T02:23:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47717,
+"kept": 47730,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-01T09:15:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47730,
+"kept": 47881,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-02T08:19:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47881,
+"kept": 48354,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-04T08:17:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 47987,
+"kept": 48012,
+"phrase": "superseded by",
+"commenter": "caihuali95",
+"comment_at": "2026-11-11T20:50:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48158,
+"kept": 48161,
+"phrase": "superseded by",
+"commenter": "yuanhengfang",
+"comment_at": "2026-11-03T13:06:26Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48358,
+"kept": 48372,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-11-04T08:50:31Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48359,
+"kept": 48372,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-11-04T08:50:34Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48360,
+"kept": 48372,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-11-04T08:50:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48361,
+"kept": 48372,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-11-04T08:50:39Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48362,
+"kept": 48372,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-11-04T08:50:41Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48363,
+"kept": 48372,
+"phrase": "superseded by",
+"commenter": "dayanandav",
+"comment_at": "2026-11-04T08:50:43Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48624,
+"kept": 50617,
+"phrase": "superseded by",
+"commenter": "YaoleWu",
+"comment_at": "2026-11-15T15:15:20Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48717,
+"kept": 48716,
+"phrase": "in favor of",
+"commenter": "HollowMan6",
+"comment_at": "2026-11-05T21:28:16Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48851,
+"kept": 49051,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-07T08:15:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48854,
+"kept": 51524,
+"phrase": "in favor of",
+"commenter": "bingxche",
+"comment_at": "2026-11-27T07:11:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48951,
+"kept": 48438,
+"phrase": "duplicate of",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-11-06T20:43:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 48958,
+"kept": 48438,
+"phrase": "duplicate of",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-11-06T20:43:25Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49051,
+"kept": 49269,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-09T08:19:52Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49178,
+"kept": 49151,
+"phrase": "superseded by",
+"commenter": "DarkSharpness",
+"comment_at": "2026-11-08T23:03:13Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49320,
+"kept": 47028,
+"phrase": "in favor of",
+"commenter": "alphabetc1",
+"comment_at": "2026-11-09T13:38:48Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49404,
+"kept": 52035,
+"phrase": "superseded by",
+"commenter": "KaroUniform",
+"comment_at": "2026-11-29T03:35:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49501,
+"kept": 49781,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-11T08:16:59Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49539,
+"kept": 45318,
+"phrase": "duplicate of",
+"commenter": "nankingjing",
+"comment_at": "2026-11-10T11:29:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49781,
+"kept": 50053,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-12T08:17:22Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49830,
+"kept": 49838,
+"phrase": "superseded by",
+"commenter": "AgainstEntropy",
+"comment_at": "2026-11-11T12:31:51Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49832,
+"kept": 49840,
+"phrase": "superseded by",
+"commenter": "AgainstEntropy",
+"comment_at": "2026-11-11T12:31:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49834,
+"kept": 49842,
+"phrase": "superseded by",
+"commenter": "AgainstEntropy",
+"comment_at": "2026-11-11T12:32:01Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 49836,
+"kept": 49844,
+"phrase": "superseded by",
+"commenter": "AgainstEntropy",
+"comment_at": "2026-11-11T12:32:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50053,
+"kept": 50746,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-16T08:30:26Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50158,
+"kept": 49927,
+"phrase": "duplicate of",
+"commenter": "zijiexia",
+"comment_at": "2026-11-12T21:17:13Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50173,
+"kept": 50174,
+"phrase": "superseded by",
+"commenter": "vbayanag",
+"comment_at": "2026-11-12T20:11:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50657,
+"kept": 50659,
+"phrase": "in favor of",
+"commenter": "hnyls2002",
+"comment_at": "2026-11-15T23:38:02Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50687,
+"kept": 50713,
+"phrase": "superseded by",
+"commenter": "yingzhou-bjtu",
+"comment_at": "2026-11-16T06:33:20Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50746,
+"kept": 50976,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-17T08:17:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50799,
+"kept": 51227,
+"phrase": "superseded by",
+"commenter": "ericligit05",
+"comment_at": "2026-11-24T05:37:29Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50800,
+"kept": 51227,
+"phrase": "superseded by",
+"commenter": "ericligit05",
+"comment_at": "2026-11-24T05:37:44Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50801,
+"kept": 51227,
+"phrase": "superseded by",
+"commenter": "ericligit05",
+"comment_at": "2026-11-24T05:37:56Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50880,
+"kept": 51126,
+"phrase": "superseded by",
+"commenter": "Jacob0226",
+"comment_at": "2026-11-18T01:43:21Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50936,
+"kept": 51127,
+"phrase": "superseded by",
+"commenter": "Jacob0226",
+"comment_at": "2026-11-18T01:43:23Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 50976,
+"kept": 51201,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-18T08:17:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51003,
+"kept": 51128,
+"phrase": "superseded by",
+"commenter": "Jacob0226",
+"comment_at": "2026-11-18T01:43:26Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51039,
+"kept": 51044,
+"phrase": "superseded by",
+"commenter": "michaelzhang-ai",
+"comment_at": "2026-11-20T02:02:28Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51117,
+"kept": 51416,
+"phrase": "superseded by",
+"commenter": "Kh4L",
+"comment_at": "2026-11-26T07:51:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51201,
+"kept": 51490,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-19T08:17:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51377,
+"kept": 51439,
+"phrase": "superseded by",
+"commenter": "nanjiangwill",
+"comment_at": "2026-11-19T07:58:37Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51490,
+"kept": 52048,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-21T08:14:58Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51540,
+"kept": 53100,
+"phrase": "superseded by",
+"commenter": "sahirema",
+"comment_at": "2026-11-25T10:05:36Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51565,
+"kept": 50744,
+"phrase": "duplicate of",
+"commenter": "SeaAsters",
+"comment_at": "2026-11-20T01:15:42Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51684,
+"kept": 53129,
+"phrase": "superseded by",
+"commenter": "kpham-sgl",
+"comment_at": "2026-11-27T07:12:17Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 51739,
+"kept": 51760,
+"phrase": "superseded by",
+"commenter": "dorado269",
+"comment_at": "2026-11-20T07:22:27Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 52048,
+"kept": 52780,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-24T08:17:05Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 52624,
+"kept": 52998,
+"phrase": "superseded by",
+"commenter": "anish-shanbhag",
+"comment_at": "2026-11-25T05:11:40Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 52701,
+"kept": 52706,
+"phrase": "superseded by",
+"commenter": "hnyls2002",
+"comment_at": "2026-11-24T02:04:08Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 52780,
+"kept": 53069,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-25T08:17:21Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 52882,
+"kept": 52928,
+"phrase": "superseded by",
+"commenter": "n33ll",
+"comment_at": "2026-11-24T23:07:32Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53033,
+"kept": 53097,
+"phrase": "superseded by",
+"commenter": "amd-pedghazi",
+"comment_at": "2026-11-25T12:03:08Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53034,
+"kept": 53098,
+"phrase": "superseded by",
+"commenter": "amd-pedghazi",
+"comment_at": "2026-11-25T12:03:15Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53036,
+"kept": 53095,
+"phrase": "superseded by",
+"commenter": "amd-pedghazi",
+"comment_at": "2026-11-25T12:03:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53069,
+"kept": 53297,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-26T08:17:07Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53297,
+"kept": 53525,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-27T08:17:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53298,
+"kept": 53368,
+"phrase": "replaced by",
+"commenter": "Jiminator",
+"comment_at": "2026-11-26T12:54:02Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53300,
+"kept": 53371,
+"phrase": "replaced by",
+"commenter": "Jiminator",
+"comment_at": "2026-11-26T12:54:09Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53342,
+"kept": 53372,
+"phrase": "replaced by",
+"commenter": "Jiminator",
+"comment_at": "2026-11-26T12:54:06Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53363,
+"kept": 53369,
+"phrase": "replaced by",
+"commenter": "Jiminator",
+"comment_at": "2026-11-26T12:54:00Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53364,
+"kept": 53370,
+"phrase": "replaced by",
+"commenter": "Jiminator",
+"comment_at": "2026-11-26T12:53:57Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53525,
+"kept": 53867,
+"phrase": "superseded by",
+"commenter": "sglang-bot",
+"comment_at": "2026-11-29T08:16:19Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53754,
+"kept": 53758,
+"phrase": "superseded by",
+"commenter": "LingZ315",
+"comment_at": "2026-11-28T14:04:10Z"
+},
+{
+"repo": "sgl-project/sglang",
+"closed": 53793,
+"kept": 53726,
+"phrase": "duplicate of",
+"commenter": "ankitgala007",
+"comment_at": "2026-11-28T23:17:41Z"
+}
+]

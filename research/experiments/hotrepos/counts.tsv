@@ -1,0 +1,17 @@
+repo	open	prs_since	claude_code	codex_branch	dup_of	superseded
+vllm-project/vllm	8267		3098	988	186	339
+sgl-project/sglang	6488		3253	2070	93	383
+pytorch/pytorch	4133		803	247	569	322
+huggingface/transformers	824		345	23	22	26
+langchain-ai/langchain	152		72	34	1	10
+run-llama/llama_index	1171		153	147	84	66
+ggml-org/llama.cpp	1993		50	42	32	74
+ollama/ollama	2131		116	69	7	12
+vercel/next.js	3010		124	977	8	64
+microsoft/vscode	3327		119	49	48	143
+kubernetes/kubernetes	1376		31	22	27	19
+home-assistant/core	1135		1968	146	142	71
+openai/codex	158		0	1355	9	128
+n8n-io/n8n	998		2775	67	57	70
+openclaw/openclaw	4083		1946	20099	13356	6649
+rust-lang/rust	1467		3	7	22	16

@@ -7,14 +7,31 @@ from your own PRs, and a documentation-based comparison with other tools. The sh
 ## As a GitHub Action
 
 ```yaml
-- uses: ReviewDebtZero/rd0-jinx@v0.1.1
+- uses: ReviewDebtZero/rd0-jinx@v0.1.2
   with:
     threshold: ""        # empty = bundled default (0.5); lower catches more, with more false alarms
-    max-open-prs: "200"
+    max-open-prs: "10000" # open PRs compared against (listed 100 per API call)
+    shortlist: "20"       # best text/link matches whose files are fetched and compared
     top: "3"
     embed: "false"       # "true" adds MiniLM (installs PyTorch on every run)
     repo: ""             # empty = this repository; "owner/name" compares against that repo's open PRs
+    skip-same-author: "false"  # "true" leaves out the PR author's own open PRs (stacked or backport series)
 ```
+
+The comment is posted once and edited in place on later runs; if a later run finds no match above the
+threshold, the comment is changed to say so. To re-check on every push, add `synchronize` to the workflow's
+`types` (one run, about 110 API calls on an 8,000-PR queue, per push). If the GitHub API fails or the
+token runs out of calls, Jinx prints a warning and the job still succeeds, so it never fails a contributor's PR.
+
+On large repositories the default threshold is cautious: on 341 maintainer-labelled duplicates from eight
+busy repositories Jinx ranked the right PR first for 72% but scored it above 0.5 for 29%. Most warnings on
+PRs with no duplicate pointed to the same author's follow-up or backport PRs; `skip-same-author: "true"`
+removes those, at the cost of missing an author who reopens the same change as a new PR.
+
+Jinx lists up to `max-open-prs` open PRs and scores every one on title, description and links. It then
+fetches the changed files of only the `shortlist` best of them and rescores those on code overlap, so a run
+costs about one API call per 100 open PRs plus `shortlist` + 1 file listings (about 110 calls for an
+8,000-PR queue). A repository's `GITHUB_TOKEN` allows 1,000 calls per hour.
 
 `repo` only changes where the open queue is read from. The new PR is read from, and the comment is posted
 on, the repository running the workflow, so the token never needs write access to `repo`. Reading a public
@@ -44,6 +61,37 @@ a JSON-lines file.
 | `--json` | Machine-readable output |
 | `--embed` | Also use the local MiniLM text model (needs `[embed]`) |
 | `--templates FILE` | Use templates learned from your own PRs |
+
+## Before you open a PR: `jinx precheck`
+
+Run it on your branch (or as an agent's last step before `gh pr create`). It reads the open PRs of the
+repository from the GitHub API (token from `GITHUB_TOKEN`, `GH_TOKEN` or `gh auth token`) and compares
+`git diff $(git merge-base origin/main HEAD)` and your first commit subject with all of them, with the
+same two-stage ranking as the Action.
+
+```bash
+jinx precheck                                  # after coding: branch diff + commit subject
+jinx precheck --issue 123 --exit-code          # also counts PRs that link issue 123; exit 1 on a match
+jinx precheck --no-diff --title "Add Granite 4 tool parser" --issue 123   # before coding: task text only
+```
+
+| Flag | What it does |
+|---|---|
+| `--repo owner/name` | Repository to read open PRs from (default: the `origin` remote) |
+| `--base REF` | Branch the change starts from (default `origin/main`) |
+| `--no-diff` | Before coding: compare only `--title`, `--body` and `--issue` |
+| `--issue N` | Issue the change addresses (repeatable) |
+| `--author LOGIN --skip-same-author` | Ignore your own open PRs |
+| `--open-queue FILE` | Read open PRs from a file instead of the API |
+| `--exit-code` | Exit 1 when a likely duplicate is found |
+
+Before coding there is no code to compare, so only titles, descriptions and links count; on the
+large-repository benchmark this mode is weaker (see `research/experiments/hotrepos/`). A line for `AGENTS.md`:
+
+```text
+Before opening a PR, run `jinx precheck --exit-code`. If it reports a likely duplicate, stop and
+comment on that PR instead of opening a new one.
+```
 
 ## Python API
 

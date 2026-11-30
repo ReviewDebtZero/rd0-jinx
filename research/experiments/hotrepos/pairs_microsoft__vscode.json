@@ -1,0 +1,1410 @@
+[
+{
+"repo": "microsoft/vscode",
+"closed": 307220,
+"kept": 307284,
+"phrase": "in favor of",
+"commenter": "mjbvz",
+"comment_at": "2026-04-02T17:01:53Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 307228,
+"kept": 307674,
+"phrase": "replaced by",
+"commenter": "jruales",
+"comment_at": "2026-04-03T17:38:10Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 307367,
+"kept": 307488,
+"phrase": "superseded by",
+"commenter": "saankim",
+"comment_at": "2026-04-06T01:00:11Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 307468,
+"kept": 307782,
+"phrase": "duplicate of",
+"commenter": "bpasero",
+"comment_at": "2026-04-23T18:19:54Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 307558,
+"kept": 307557,
+"phrase": "duplicate of",
+"commenter": "yogeshwaran-c",
+"comment_at": "2026-04-03T02:05:53Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 307810,
+"kept": 338611,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-29T05:04:43Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 307868,
+"kept": 338611,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-29T05:04:02Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 307888,
+"kept": 307782,
+"phrase": "duplicate of",
+"commenter": "bpasero",
+"comment_at": "2026-04-23T18:19:59Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 310331,
+"kept": 310821,
+"phrase": "in favor of",
+"commenter": "meganrogge",
+"comment_at": "2026-04-16T18:58:25Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 310602,
+"kept": 332935,
+"phrase": "in favor of",
+"commenter": "deepak1556",
+"comment_at": "2026-08-27T13:30:30Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 312207,
+"kept": 317428,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-05-20T01:26:55Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 312583,
+"kept": 337607,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-24T09:42:20Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 312677,
+"kept": 313804,
+"phrase": "in favor of",
+"commenter": "aeschli",
+"comment_at": "2026-06-01T15:13:02Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 313262,
+"kept": 313804,
+"phrase": "in favor of",
+"commenter": "aeschli",
+"comment_at": "2026-06-01T14:55:22Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 313558,
+"kept": 313568,
+"phrase": "superseded by",
+"commenter": "joshspicer",
+"comment_at": "2026-05-01T15:55:54Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 313626,
+"kept": 313720,
+"phrase": "in favor of",
+"commenter": "meganrogge",
+"comment_at": "2026-05-01T13:40:39Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 313748,
+"kept": 316277,
+"phrase": "in favour of",
+"commenter": "vikramnitin9",
+"comment_at": "2026-05-13T17:22:42Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 315067,
+"kept": 315063,
+"phrase": "in favor of",
+"commenter": "jiridanek",
+"comment_at": "2026-05-07T19:01:58Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 315148,
+"kept": 315206,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-05-08T08:23:16Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 315149,
+"kept": 315206,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-05-08T08:23:16Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 315153,
+"kept": 315206,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-05-08T08:23:16Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 315154,
+"kept": 315206,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-05-08T08:23:16Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 315384,
+"kept": 315385,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-05-08T23:25:09Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 316085,
+"kept": 316075,
+"phrase": "in favor of",
+"commenter": "deepak1556",
+"comment_at": "2026-05-12T18:24:31Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 316197,
+"kept": 317428,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-05-20T01:26:28Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 316719,
+"kept": 316732,
+"phrase": "superseded by",
+"commenter": "benvillalobos",
+"comment_at": "2026-05-16T00:05:36Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 316795,
+"kept": 316811,
+"phrase": "in favor of",
+"commenter": "rwoll",
+"comment_at": "2026-05-17T23:14:02Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 318169,
+"kept": 325017,
+"phrase": "superseded by",
+"commenter": "jimstrang",
+"comment_at": "2026-07-09T12:31:54Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 318263,
+"kept": 334894,
+"phrase": "in favor of",
+"commenter": "unrevised6419",
+"comment_at": "2026-09-07T10:46:51Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 318350,
+"kept": 334894,
+"phrase": "in favor of",
+"commenter": "unrevised6419",
+"comment_at": "2026-09-07T10:46:52Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 318354,
+"kept": 320010,
+"phrase": "superseded by",
+"commenter": "jonkoops",
+"comment_at": "2026-06-15T15:10:26Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 318457,
+"kept": 319467,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-06-01T23:16:37Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 318810,
+"kept": 318850,
+"phrase": "superseded by",
+"commenter": "bryanchen-d",
+"comment_at": "2026-05-28T20:50:09Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 319008,
+"kept": 320021,
+"phrase": "replaced by",
+"commenter": "kycutler",
+"comment_at": "2026-06-04T23:54:25Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 319534,
+"kept": 320192,
+"phrase": "duplicate of",
+"commenter": "sw23",
+"comment_at": "2026-06-09T01:27:55Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 320100,
+"kept": 320104,
+"phrase": "superseded by",
+"commenter": "ulugbekna",
+"comment_at": "2026-06-05T13:22:50Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 320190,
+"kept": 321291,
+"phrase": "in favor of",
+"commenter": "er91",
+"comment_at": "2026-06-14T03:55:22Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 320478,
+"kept": 320673,
+"phrase": "superseded by",
+"commenter": "meganrogge",
+"comment_at": "2026-06-09T21:05:32Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 320764,
+"kept": 321211,
+"phrase": "superseded by",
+"commenter": "lramos15",
+"comment_at": "2026-06-15T14:41:53Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 320826,
+"kept": 320901,
+"phrase": "in favor of",
+"commenter": "aeschli",
+"comment_at": "2026-06-11T06:39:09Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 321100,
+"kept": 321920,
+"phrase": "in favor of",
+"commenter": "ulugbekna",
+"comment_at": "2026-06-21T17:55:17Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 321258,
+"kept": 270395,
+"phrase": "duplicate of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-29T17:22:28Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 321371,
+"kept": 318296,
+"phrase": "duplicate of",
+"commenter": "FuZoe",
+"comment_at": "2026-06-16T01:53:38Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 321493,
+"kept": 321824,
+"phrase": "superseded by",
+"commenter": "joshspicer",
+"comment_at": "2026-06-17T19:31:27Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 322097,
+"kept": 322294,
+"phrase": "in favor of",
+"commenter": "aeschli",
+"comment_at": "2026-06-21T19:23:33Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 322593,
+"kept": 320712,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:38:05Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 322874,
+"kept": 330223,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-08-18T00:02:09Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 323033,
+"kept": 323978,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-07-02T02:42:14Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 323520,
+"kept": 323516,
+"phrase": "superseded by",
+"commenter": "benvillalobos",
+"comment_at": "2026-06-29T15:45:24Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 323836,
+"kept": 324960,
+"phrase": "superseded by",
+"commenter": "AntonioLujanoLuna",
+"comment_at": "2026-07-08T15:39:28Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 323955,
+"kept": 324858,
+"phrase": "in favor of",
+"commenter": "vijayupadya",
+"comment_at": "2026-07-09T00:40:18Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 323957,
+"kept": 323965,
+"phrase": "in favor of",
+"commenter": "justschen",
+"comment_at": "2026-07-01T23:14:09Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 325841,
+"kept": 325873,
+"phrase": "superseded by",
+"commenter": "meganrogge",
+"comment_at": "2026-07-14T23:01:13Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326061,
+"kept": 326403,
+"phrase": "superseded by",
+"commenter": "amunger",
+"comment_at": "2026-07-17T20:17:54Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326088,
+"kept": 326137,
+"phrase": "superseded by",
+"commenter": "matthewcorven",
+"comment_at": "2026-07-16T10:56:20Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326144,
+"kept": 329352,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:37:45Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326150,
+"kept": 337223,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-22T07:58:30Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326188,
+"kept": 328586,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:37:31Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326216,
+"kept": 327095,
+"phrase": "in favor of",
+"commenter": "lszomoru",
+"comment_at": "2026-07-23T07:38:06Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326278,
+"kept": 326334,
+"phrase": "in favor of",
+"commenter": "deepak1556",
+"comment_at": "2026-07-17T12:11:14Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326367,
+"kept": 326366,
+"phrase": "duplicate of",
+"commenter": "aeschli",
+"comment_at": "2026-07-17T15:42:56Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326497,
+"kept": 326750,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:37:10Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326557,
+"kept": 332863,
+"phrase": "in favor of",
+"commenter": "deepak1556",
+"comment_at": "2026-08-27T13:25:52Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326594,
+"kept": 326753,
+"phrase": "in favor of",
+"commenter": "deepak1556",
+"comment_at": "2026-07-21T01:32:56Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326620,
+"kept": 329633,
+"phrase": "superseded by",
+"commenter": "sandy081",
+"comment_at": "2026-08-09T20:19:33Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326638,
+"kept": 329697,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:36:56Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326722,
+"kept": 338049,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-26T19:13:49Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326785,
+"kept": 331308,
+"phrase": "in favor of",
+"commenter": "justschen",
+"comment_at": "2026-08-17T20:49:58Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326872,
+"kept": 326984,
+"phrase": "in favor of",
+"commenter": "aeschli",
+"comment_at": "2026-07-22T14:46:31Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 326954,
+"kept": 337942,
+"phrase": "in favor of",
+"commenter": "lszomoru",
+"comment_at": "2026-09-27T08:33:55Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 327116,
+"kept": 329355,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:36:36Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 327139,
+"kept": 327596,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:36:18Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 327683,
+"kept": 328111,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:36:01Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 327720,
+"kept": 332935,
+"phrase": "in favor of",
+"commenter": "deepak1556",
+"comment_at": "2026-08-27T13:29:28Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 327807,
+"kept": 327972,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:35:42Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 328206,
+"kept": 328245,
+"phrase": "superseded by",
+"commenter": "ulugbekna",
+"comment_at": "2026-07-30T17:55:17Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 328436,
+"kept": 328480,
+"phrase": "in favor of",
+"commenter": "justschen",
+"comment_at": "2026-07-31T19:44:16Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 328579,
+"kept": 332140,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-08-23T08:43:54Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 328805,
+"kept": 329303,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:35:24Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 328880,
+"kept": 333840,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-06T00:36:46Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329018,
+"kept": 329016,
+"phrase": "superseded by",
+"commenter": "meganrogge",
+"comment_at": "2026-08-04T19:22:31Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329136,
+"kept": 329327,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-08-06T06:35:58Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329395,
+"kept": 330529,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-08-23T20:10:42Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329397,
+"kept": 329570,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-08-23T21:12:16Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329673,
+"kept": 329674,
+"phrase": "superseded by",
+"commenter": "connor4312",
+"comment_at": "2026-08-07T19:49:33Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329678,
+"kept": 329697,
+"phrase": "replaced by",
+"commenter": "roblourens",
+"comment_at": "2026-08-07T21:09:01Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329809,
+"kept": 329802,
+"phrase": "duplicate of",
+"commenter": "Himan-D",
+"comment_at": "2026-08-09T06:39:53Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 329818,
+"kept": 329723,
+"phrase": "duplicate of",
+"commenter": "benibenj",
+"comment_at": "2026-08-09T12:22:14Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330113,
+"kept": 330256,
+"phrase": "in favor of",
+"commenter": "bstee615",
+"comment_at": "2026-08-11T14:44:00Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330348,
+"kept": 330323,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:24:03Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330527,
+"kept": 330758,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-08-16T20:08:04Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330659,
+"kept": 330761,
+"phrase": "superseded by",
+"commenter": "arronKler",
+"comment_at": "2026-08-14T04:06:07Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330682,
+"kept": 330859,
+"phrase": "superseded by",
+"commenter": "meganrogge",
+"comment_at": "2026-08-14T15:37:38Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330683,
+"kept": 330933,
+"phrase": "superseded by",
+"commenter": "RyanEwen",
+"comment_at": "2026-09-02T00:17:35Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330781,
+"kept": 330785,
+"phrase": "replaced by",
+"commenter": "RyanEwen",
+"comment_at": "2026-08-14T02:55:46Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330905,
+"kept": 330910,
+"phrase": "superseded by",
+"commenter": "connor4312",
+"comment_at": "2026-08-14T17:57:05Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 330933,
+"kept": 334146,
+"phrase": "superseded by",
+"commenter": "RyanEwen",
+"comment_at": "2026-09-02T23:09:33Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331133,
+"kept": 323776,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:35:05Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331145,
+"kept": 334278,
+"phrase": "superseded by",
+"commenter": "RyanEwen",
+"comment_at": "2026-09-03T16:03:56Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331515,
+"kept": 331394,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-08-19T22:08:18Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331527,
+"kept": 333683,
+"phrase": "superseded by",
+"commenter": "RyanEwen",
+"comment_at": "2026-09-02T00:17:32Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331685,
+"kept": 331897,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-18T02:50:33Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331821,
+"kept": 333115,
+"phrase": "replaced by",
+"commenter": "sbatten",
+"comment_at": "2026-08-31T22:32:21Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331831,
+"kept": 331983,
+"phrase": "superseded by",
+"commenter": "amunger",
+"comment_at": "2026-09-18T22:19:24Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331969,
+"kept": 331970,
+"phrase": "superseded by",
+"commenter": "benibenj",
+"comment_at": "2026-08-21T13:47:23Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 331986,
+"kept": 332095,
+"phrase": "superseded by",
+"commenter": "justschen",
+"comment_at": "2026-08-23T00:33:26Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 332766,
+"kept": 334063,
+"phrase": "in favor of",
+"commenter": "Giuspepe",
+"comment_at": "2026-09-04T12:25:58Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 332773,
+"kept": 332781,
+"phrase": "superseded by",
+"commenter": "chryw",
+"comment_at": "2026-08-26T16:13:15Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 332776,
+"kept": 334972,
+"phrase": "in favor of",
+"commenter": "justschen",
+"comment_at": "2026-09-08T06:50:43Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 333091,
+"kept": 333090,
+"phrase": "superseded by",
+"commenter": "jruales",
+"comment_at": "2026-08-28T05:07:36Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 333290,
+"kept": 337108,
+"phrase": "superseded by",
+"commenter": "rwoll",
+"comment_at": "2026-09-21T18:22:42Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 333418,
+"kept": 338611,
+"phrase": "in favor of",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-29T05:04:52Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 333573,
+"kept": 340070,
+"phrase": "superseded by",
+"commenter": "connor4312",
+"comment_at": "2026-10-06T15:26:46Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 333683,
+"kept": 333296,
+"phrase": "superseded by",
+"commenter": "RyanEwen",
+"comment_at": "2026-09-03T14:23:20Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 333707,
+"kept": 333697,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:29:39Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 333732,
+"kept": 333746,
+"phrase": "superseded by",
+"commenter": "hediet",
+"comment_at": "2026-09-01T10:07:36Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334302,
+"kept": 334299,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-22T10:27:40Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334317,
+"kept": 334327,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:34:43Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334377,
+"kept": 334312,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:33:42Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334641,
+"kept": 334657,
+"phrase": "superseded by",
+"commenter": "luotianyiismywife",
+"comment_at": "2026-09-04T23:12:57Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334664,
+"kept": 323980,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-14T20:18:50Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334686,
+"kept": 334689,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:23:38Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334793,
+"kept": 334534,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:30:08Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 334913,
+"kept": 323980,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-14T21:01:55Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335190,
+"kept": 336402,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-16T11:11:59Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335230,
+"kept": 335247,
+"phrase": "in favor of",
+"commenter": "Giuspepe",
+"comment_at": "2026-09-09T14:53:57Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335391,
+"kept": 335493,
+"phrase": "in favor of",
+"commenter": "digitarald",
+"comment_at": "2026-09-10T16:03:47Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335410,
+"kept": 335447,
+"phrase": "replaced by",
+"commenter": "aeschli",
+"comment_at": "2026-09-10T11:03:46Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335474,
+"kept": 335525,
+"phrase": "superseded by",
+"commenter": "Giuspepe",
+"comment_at": "2026-09-10T18:15:52Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335967,
+"kept": 350597,
+"phrase": "replaced by",
+"commenter": "anthonykim1",
+"comment_at": "2026-11-27T04:33:56Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335978,
+"kept": 350618,
+"phrase": "replaced by",
+"commenter": "anthonykim1",
+"comment_at": "2026-11-27T03:45:35Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 335987,
+"kept": 338048,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-26T20:10:53Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336156,
+"kept": 336701,
+"phrase": "superseded by",
+"commenter": "rwoll",
+"comment_at": "2026-09-18T07:58:39Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336238,
+"kept": 336239,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-15T08:24:15Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336297,
+"kept": 336306,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:33:10Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336463,
+"kept": 336467,
+"phrase": "superseded by",
+"commenter": "federicobrancasi",
+"comment_at": "2026-09-16T19:07:01Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336508,
+"kept": 336628,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:23:24Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336652,
+"kept": 336656,
+"phrase": "superseded by",
+"commenter": "amunger",
+"comment_at": "2026-09-17T23:00:13Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336683,
+"kept": 336690,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-18T04:40:29Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336693,
+"kept": 336700,
+"phrase": "superseded by",
+"commenter": "dmitrivMS",
+"comment_at": "2026-09-21T23:23:00Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336705,
+"kept": 337163,
+"phrase": "in favor of",
+"commenter": "alexdima",
+"comment_at": "2026-09-22T07:57:46Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336836,
+"kept": 336845,
+"phrase": "superseded by",
+"commenter": "vijayupadya",
+"comment_at": "2026-09-19T05:08:10Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 336863,
+"kept": 336865,
+"phrase": "superseded by",
+"commenter": "jruales",
+"comment_at": "2026-09-19T06:21:20Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 337645,
+"kept": 337649,
+"phrase": "superseded by",
+"commenter": "pwang347",
+"comment_at": "2026-09-24T08:02:02Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 338107,
+"kept": 343000,
+"phrase": "superseded by",
+"commenter": "benibenj",
+"comment_at": "2026-10-20T19:55:33Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 340029,
+"kept": 340031,
+"phrase": "superseded by",
+"commenter": "benibenj",
+"comment_at": "2026-10-06T11:30:38Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 340833,
+"kept": 345667,
+"phrase": "replaced by",
+"commenter": "aeschli",
+"comment_at": "2026-11-02T21:52:50Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 341101,
+"kept": 341125,
+"phrase": "superseded by",
+"commenter": "bhavyaus",
+"comment_at": "2026-10-12T18:32:42Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 341485,
+"kept": 341486,
+"phrase": "in favor of",
+"commenter": "LosaLosSantos",
+"comment_at": "2026-10-14T10:03:29Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 341639,
+"kept": 341640,
+"phrase": "superseded by",
+"commenter": "meganrogge",
+"comment_at": "2026-10-14T21:06:53Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 341664,
+"kept": 341674,
+"phrase": "superseded by",
+"commenter": "bhavyaus",
+"comment_at": "2026-10-15T03:05:19Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 341713,
+"kept": 342092,
+"phrase": "replaced by",
+"commenter": "aeschli",
+"comment_at": "2026-10-18T20:25:51Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 343032,
+"kept": 343049,
+"phrase": "in favor of",
+"commenter": "bryanchen-d",
+"comment_at": "2026-10-20T21:55:53Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 343094,
+"kept": 341529,
+"phrase": "same as",
+"commenter": "Yoyokrazy",
+"comment_at": "2026-10-21T05:23:50Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 343296,
+"kept": 347568,
+"phrase": "superseded by",
+"commenter": "bryanchen-d",
+"comment_at": "2026-11-11T18:34:56Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 343355,
+"kept": 343360,
+"phrase": "in favor of",
+"commenter": "Giuspepe",
+"comment_at": "2026-10-21T23:17:34Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 343367,
+"kept": 343219,
+"phrase": "duplicate of",
+"commenter": "alexdima",
+"comment_at": "2026-10-21T22:35:10Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 343430,
+"kept": 343514,
+"phrase": "replaced by",
+"commenter": "aeschli",
+"comment_at": "2026-10-22T16:57:51Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 343677,
+"kept": 343671,
+"phrase": "in favor of",
+"commenter": "meganrogge",
+"comment_at": "2026-10-23T03:40:42Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 344516,
+"kept": 344447,
+"phrase": "in favor of",
+"commenter": "benibenj",
+"comment_at": "2026-10-27T08:34:36Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 344538,
+"kept": 344575,
+"phrase": "superseded by",
+"commenter": "sandy081",
+"comment_at": "2026-10-27T14:58:32Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 345220,
+"kept": 345214,
+"phrase": "duplicate of",
+"commenter": "bryanchen-d",
+"comment_at": "2026-10-30T19:04:12Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 345500,
+"kept": 345564,
+"phrase": "superseded by",
+"commenter": "bryanchen-d",
+"comment_at": "2026-11-02T15:11:01Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 346208,
+"kept": 346395,
+"phrase": "superseded by",
+"commenter": "jruales",
+"comment_at": "2026-11-07T01:47:21Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 346684,
+"kept": 346702,
+"phrase": "superseded by",
+"commenter": "bryanchen-d",
+"comment_at": "2026-11-07T01:09:34Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 347218,
+"kept": 347226,
+"phrase": "superseded by",
+"commenter": "roblourens",
+"comment_at": "2026-11-10T00:23:22Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 347319,
+"kept": 347313,
+"phrase": "duplicate of",
+"commenter": "bryanchen-d",
+"comment_at": "2026-11-10T13:07:51Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 347544,
+"kept": 347731,
+"phrase": "in favor of",
+"commenter": "bryanchen-d",
+"comment_at": "2026-11-11T21:34:07Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 347870,
+"kept": 347875,
+"phrase": "in favor of",
+"commenter": "bryanchen-d",
+"comment_at": "2026-11-12T15:04:18Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 347968,
+"kept": 347192,
+"phrase": "in favor of",
+"commenter": "ulugbekna",
+"comment_at": "2026-11-12T18:56:19Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 349413,
+"kept": 348682,
+"phrase": "duplicate of",
+"commenter": "bryanchen-d",
+"comment_at": "2026-11-20T20:26:04Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 349731,
+"kept": 350149,
+"phrase": "in favor of",
+"commenter": "benibenj",
+"comment_at": "2026-11-24T14:23:55Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 349908,
+"kept": 350244,
+"phrase": "in favor of",
+"commenter": "ulugbekna",
+"comment_at": "2026-11-25T12:59:29Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 350095,
+"kept": 350060,
+"phrase": "superseded by",
+"commenter": "benibenj",
+"comment_at": "2026-11-24T10:28:13Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 350247,
+"kept": 350669,
+"phrase": "in favor of",
+"commenter": "bhavyaus",
+"comment_at": "2026-11-27T18:53:41Z"
+},
+{
+"repo": "microsoft/vscode",
+"closed": 350466,
+"kept": 350523,
+"phrase": "superseded by",
+"commenter": "sandy081",
+"comment_at": "2026-11-26T09:26:54Z"
+}
+]

@@ -1,0 +1,56 @@
+{
+ "home-assistant/core": {
+  "169286": "epenet",
+  "169287": "epenet",
+  "175101": "justanotherariel",
+  "175104": "justanotherariel",
+  "184164": "tr4nt0r",
+  "184169": "tr4nt0r",
+  "186651": "epenet",
+  "186662": "epenet",
+  "187726": "gjohansson-st",
+  "187729": "gjohansson-st",
+  "188046": "epenet",
+  "188049": "epenet"
+ },
+ "microsoft/vscode": {
+  "309175": "yogeshwaran-c",
+  "309176": "yogeshwaran-c"
+ },
+ "n8n-io/n8n": {
+  "38045": "elsmr",
+  "38046": "elsmr"
+ },
+ "openai/codex": {
+  "18094": "adrian-openai",
+  "18260": "adrian-openai",
+  "31451": "anp-oai",
+  "31452": "anp-oai"
+ },
+ "pytorch/pytorch": {
+  "176994": "boyuanfeng",
+  "181441": "azahed98",
+  "181818": "williamwen42",
+  "181940": "williamwen42",
+  "182139": "eellison",
+  "182178": "eellison",
+  "188078": "eellison",
+  "188117": "eellison",
+  "201078": "chuanqi129",
+  "201079": "chuanqi129",
+  "205887": "atalman",
+  "205888": "atalman"
+ },
+ "vercel/next.js": {
+  "93587": "eps1lon",
+  "93588": "eps1lon",
+  "99323": "eps1lon",
+  "99324": "eps1lon"
+ },
+ "vllm-project/vllm": {
+  "62077": "thangnguyenvn98",
+  "62537": "thangnguyenvn98",
+  "63326": "cpersson-amd",
+  "63367": "cpersson-amd"
+ }
+}

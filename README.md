@@ -67,6 +67,10 @@ PR #44134: checked 19 open PRs in 12 ms. 1 likely duplicate(s) (score >= 0.50).
                - similar title/description after removing agent template text (0.50)
 ```
 
+Before opening a PR, `jinx precheck` runs the same check on your local branch against the repository's
+open PRs (`--no-diff --title ... --issue N` before any code exists); see the
+[user guide](docs/USERS_GUIDE.md#before-you-open-a-pr-jinx-precheck).
+
 ## Add it to your repo
 
 `.github/workflows/jinx.yml`:
@@ -84,11 +88,11 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: ReviewDebtZero/rd0-jinx@v0.1.1
+      - uses: ReviewDebtZero/rd0-jinx@v0.1.2
 ```
 
-That's it. Jinx posts one comment when a PR is opened or reopened. `pull_request_target` is safe because
-Jinx never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `top`, `embed`) are in
+That's it. Jinx posts one comment when a PR is opened or reopened, and edits it on later runs. `pull_request_target` is safe because
+Jinx never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `shortlist`, `top`, `embed`, `repo`, `skip-same-author`) are in
 [`docs/USERS_GUIDE.md`](docs/USERS_GUIDE.md), which also covers the CLI, the Python API and learning
 templates from your own PRs.
 
@@ -170,7 +174,7 @@ Dev: `pip install -e "./packages/rd0-jinx[dev]"` then `python -m pytest -q`; `cd
   author   = {Jain, Harshul and Yergattikar, Saurabh and Sah, Tanya and Khatri, Parv},
   title    = {Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents},
   url      = {https://github.com/ReviewDebtZero/rd0-jinx},
-  version  = {0.1.1},
+  version  = {0.1.2},
   year     = {2026},
   license  = {MIT}
 }
