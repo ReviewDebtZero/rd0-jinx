@@ -15,7 +15,7 @@
 % arXiv ids come from howpublished (shared with the IEEE paper); hide the duplicate eprint line
 \renewcommand{\showeprint}[2][]{}
 \setlength{\emergencystretch}{3em}
-\newcommand{\jinxdoi}{10.5281/zenodo.24650026}
+\newcommand{\jinxdoi}{10.5281/zenodo.24667225}
 \begin{document}
 \title{Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents}
 \author{Harshul Jain}\affiliation{\institution{Independent Researcher}\city{}\country{}}
@@ -143,7 +143,7 @@ $ jinx check new.json --open-queue open.jsonl
 Jinx often misses duplicates that change different files to reach the same goal (\ROnejinxlexClassD{} Recall@1 on the \nClassD{} such cross-author pairs, against \ROnelinksClassD{} for the link rule). The large-repository benchmark samples at most 60 duplicates and 25 silver negatives per repository, so per-repository rates are rough. Labels come from PR comments; an LLM audit judged \auditOpenStrict\% of the cross-author labels to be true duplicates or replacements, and a human check is pending. Apart from the demonstration run and the post-cutoff replay, which used historical comments rather than maintainer feedback, Jinx has no users outside the authors yet, and a maintainer pilot on live repositories, including whether the reasons speed up dismissal, is future work. An LLM check of the top five candidates cut false alarms in the companion study~\cite{jinxstudy}; Jinx does not offer it yet. Stacked PRs (Fig.~\ref{fig:fa}) are not yet detected from the base branch. Precheck was evaluated by replay, not with agents; whether agents run it when \texttt{AGENTS.md} asks is untested.
 
 \section{Availability}\sloppy
-Jinx is open source under the MIT licence at \url{https://github.com/ReviewDebtZero/rd0-jinx} and installs from PyPI with \texttt{pip install rd0-jinx}; the Action is used as \texttt{ReviewDebtZero/rd0-jinx@v0.1.2} and archived as DOI \href{https://doi.org/\jinxdoi}{\jinxdoi}. Demo video: \url{https://rd0-jinx.netlify.app/jinx_demo.mp4}. \emph{Maturity:} unit tests and end-to-end fixtures; \emph{user base:} none outside the authors yet.
+Jinx is open source under the MIT licence at \url{https://github.com/ReviewDebtZero/rd0-jinx} and installs from PyPI with \texttt{pip install rd0-jinx}; the Action is used as \texttt{ReviewDebtZero/rd0-jinx@v0.1.2} and v0.1.2 is archived as DOI \href{https://doi.org/\jinxdoi}{\jinxdoi}. Demo video: \url{https://rd0-jinx.netlify.app/jinx_demo.mp4}. \emph{Maturity:} unit tests and end-to-end fixtures; \emph{user base:} none outside the authors yet.
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{../refs}
 \appendix
