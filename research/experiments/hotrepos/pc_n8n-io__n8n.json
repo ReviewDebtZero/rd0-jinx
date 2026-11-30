@@ -1,0 +1,707 @@
+{
+"repo": "n8n-io/n8n",
+"pos": [
+{
+"query": 33960,
+"dup": 33593,
+"after": {
+"top1": 33593,
+"top1_score": 0.0028387646752876966,
+"rank": 1,
+"link_rank": 2
+},
+"before": {
+"top1": 33593,
+"top1_score": 0.0006689541650559265,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 27947,
+"dup": 27796,
+"after": {
+"top1": 27796,
+"top1_score": 0.5104476473581253,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 27796,
+"top1_score": 0.49665724775004944,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 41355,
+"dup": 40643,
+"after": {
+"top1": 41243,
+"top1_score": 0.08400590941499103,
+"rank": 18,
+"link_rank": 42
+},
+"before": {
+"top1": 41243,
+"top1_score": 0.08650607738813013,
+"rank": 74,
+"link_rank": 113
+}
+},
+{
+"query": 40103,
+"dup": 37047,
+"after": {
+"top1": 37047,
+"top1_score": 0.37845671116578034,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 37047,
+"top1_score": 0.996958454371688,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 28853,
+"dup": 28797,
+"after": {
+"top1": 28797,
+"top1_score": 0.4188617931808137,
+"rank": 1,
+"link_rank": 3
+},
+"before": {
+"top1": 28797,
+"top1_score": 0.3204972780977619,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 28477,
+"dup": 28360,
+"after": {
+"top1": 28360,
+"top1_score": 0.018521171395989425,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 28360,
+"top1_score": 0.021227879044254983,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 33892,
+"dup": 28918,
+"after": {
+"top1": 28918,
+"top1_score": 0.004769022688012602,
+"rank": 1,
+"link_rank": 4
+},
+"before": {
+"top1": 28918,
+"top1_score": 0.00018397028976365235,
+"rank": 1,
+"link_rank": 4
+}
+},
+{
+"query": 30189,
+"dup": 30162,
+"after": {
+"top1": 30162,
+"top1_score": 0.013063791245150884,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 30162,
+"top1_score": 0.005454651878236605,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 44483,
+"dup": 38737,
+"after": {
+"top1": 38737,
+"top1_score": 0.0006589380347297161,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 38737,
+"top1_score": 0.02257635072640599,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 38515,
+"dup": 31515,
+"after": {
+"top1": 31515,
+"top1_score": 0.0028392102203560615,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 31515,
+"top1_score": 0.0028850053231302916,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 28771,
+"dup": 28360,
+"after": {
+"top1": 28360,
+"top1_score": 0.3233722820977708,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 28360,
+"top1_score": 0.37986860466578726,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 28193,
+"dup": 11287,
+"after": {
+"top1": 11287,
+"top1_score": 0.9773093534511842,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 27027,
+"top1_score": 0.9902209062916035,
+"rank": 2,
+"link_rank": 2
+}
+},
+{
+"query": 38679,
+"dup": 38614,
+"after": {
+"top1": 38614,
+"top1_score": 0.7103118817798554,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 38614,
+"top1_score": 0.006533430462192028,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 28319,
+"dup": 28217,
+"after": {
+"top1": 28217,
+"top1_score": 0.07816995052539727,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 28217,
+"top1_score": 0.00937797808344192,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 34735,
+"dup": 34687,
+"after": {
+"top1": 34687,
+"top1_score": 0.0015664436670568274,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 34641,
+"top1_score": 0.01944514222690879,
+"rank": 2,
+"link_rank": 2
+}
+},
+{
+"query": 36153,
+"dup": 30294,
+"after": {
+"top1": 36149,
+"top1_score": 0.008869521634250425,
+"rank": 2,
+"link_rank": 7
+},
+"before": {
+"top1": 30294,
+"top1_score": 0.18153872259046996,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 38554,
+"dup": 38383,
+"after": {
+"top1": 38383,
+"top1_score": 0.2574323501261966,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 38383,
+"top1_score": 0.8279803673792032,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 30291,
+"dup": 30140,
+"after": {
+"top1": 30140,
+"top1_score": 0.00031994847302769684,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 28331,
+"top1_score": 0.00043182435815892985,
+"rank": 2,
+"link_rank": 3
+}
+},
+{
+"query": 45320,
+"dup": 44146,
+"after": {
+"top1": 44146,
+"top1_score": 0.008344155134124962,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 44146,
+"top1_score": 0.08689142669838111,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 33673,
+"dup": 11481,
+"after": {
+"top1": 11481,
+"top1_score": 0.0018194002540842438,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 33654,
+"top1_score": 0.0005135526513478566,
+"rank": 28,
+"link_rank": 52
+}
+},
+{
+"query": 33787,
+"dup": 33716,
+"after": {
+"top1": 33716,
+"top1_score": 0.059258507543783485,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 33716,
+"top1_score": 0.836013933798114,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 30103,
+"dup": 29613,
+"after": {
+"top1": 29613,
+"top1_score": 0.46166990229785937,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 29613,
+"top1_score": 0.01264899769853217,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 27953,
+"dup": 27037,
+"after": {
+"top1": 27037,
+"top1_score": 0.00820603918812931,
+"rank": 1,
+"link_rank": 3
+},
+"before": {
+"top1": 27037,
+"top1_score": 0.04611105883296798,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 34140,
+"dup": 33578,
+"after": {
+"top1": 33578,
+"top1_score": 0.003942143992319976,
+"rank": 1,
+"link_rank": 4
+},
+"before": {
+"top1": 33578,
+"top1_score": 0.0003915044048216838,
+"rank": 1,
+"link_rank": 1
+}
+},
+{
+"query": 32822,
+"dup": 32464,
+"after": {
+"top1": 32464,
+"top1_score": 0.344293591175492,
+"rank": 1,
+"link_rank": 1
+},
+"before": {
+"top1": 32464,
+"top1_score": 0.2422628363196124,
+"rank": 1,
+"link_rank": 1
+}
+}
+],
+"neg": [
+{
+"query": 34316,
+"dup": null,
+"after": {
+"top1": 10711,
+"top1_score": 0.00048014323122349525
+},
+"before": {
+"top1": 34026,
+"top1_score": 0.0008470101573802526
+}
+},
+{
+"query": 40428,
+"dup": null,
+"after": {
+"top1": 40402,
+"top1_score": 0.001431718116026434
+},
+"before": {
+"top1": 40418,
+"top1_score": 0.03973540408896546
+}
+},
+{
+"query": 37044,
+"dup": null,
+"after": {
+"top1": 28599,
+"top1_score": 0.0019519498732024371
+},
+"before": {
+"top1": 28599,
+"top1_score": 0.042368607828880855
+}
+},
+{
+"query": 43612,
+"dup": null,
+"after": {
+"top1": 40393,
+"top1_score": 0.05022931062956403
+},
+"before": {
+"top1": 43488,
+"top1_score": 0.31774453728963653
+}
+},
+{
+"query": 31958,
+"dup": null,
+"after": {
+"top1": 31728,
+"top1_score": 0.00996052513330756
+},
+"before": {
+"top1": 31728,
+"top1_score": 0.0003077626138256323
+}
+},
+{
+"query": 39773,
+"dup": null,
+"after": {
+"top1": 39754,
+"top1_score": 0.00160049902626887
+},
+"before": {
+"top1": 39347,
+"top1_score": 0.0015490093459667941
+}
+},
+{
+"query": 42166,
+"dup": null,
+"after": {
+"top1": 42117,
+"top1_score": 0.0016368844367583974
+},
+"before": {
+"top1": 41864,
+"top1_score": 0.0008658738014896173
+}
+},
+{
+"query": 37878,
+"dup": null,
+"after": {
+"top1": 37559,
+"top1_score": 0.0004121352741743357
+},
+"before": {
+"top1": 37162,
+"top1_score": 0.001175505592511258
+}
+},
+{
+"query": 43485,
+"dup": null,
+"after": {
+"top1": 40203,
+"top1_score": 5.7678069074953025e-05
+},
+"before": {
+"top1": 42849,
+"top1_score": 0.004565231663618286
+}
+},
+{
+"query": 38368,
+"dup": null,
+"after": {
+"top1": 38367,
+"top1_score": 9.564542975329542e-05
+},
+"before": {
+"top1": 38367,
+"top1_score": 0.00021216474740639522
+}
+},
+{
+"query": 42786,
+"dup": null,
+"after": {
+"top1": 42672,
+"top1_score": 6.487829343564274e-05
+},
+"before": {
+"top1": 42762,
+"top1_score": 0.0012112329555069475
+}
+},
+{
+"query": 41918,
+"dup": null,
+"after": {
+"top1": 41843,
+"top1_score": 0.030214512587250955
+},
+"before": {
+"top1": 41843,
+"top1_score": 0.03244660072652326
+}
+},
+{
+"query": 35139,
+"dup": null,
+"after": {
+"top1": 33108,
+"top1_score": 5.8955536858283896e-05
+},
+"before": {
+"top1": 35117,
+"top1_score": 0.0012659869096899859
+}
+},
+{
+"query": 44964,
+"dup": null,
+"after": {
+"top1": 43084,
+"top1_score": 0.002260683759230205
+},
+"before": {
+"top1": 43084,
+"top1_score": 0.016739507190773363
+}
+},
+{
+"query": 43477,
+"dup": null,
+"after": {
+"top1": 40628,
+"top1_score": 0.00019277959753613504
+},
+"before": {
+"top1": 43463,
+"top1_score": 0.0075449746360872465
+}
+},
+{
+"query": 38387,
+"dup": null,
+"after": {
+"top1": 38353,
+"top1_score": 8.032866567288226e-05
+},
+"before": {
+"top1": 38382,
+"top1_score": 0.00011890163905457344
+}
+},
+{
+"query": 38046,
+"dup": null,
+"after": {
+"top1": 38044,
+"top1_score": 0.026986971588219822
+},
+"before": {
+"top1": 38045,
+"top1_score": 0.06319182214328393
+}
+},
+{
+"query": 39971,
+"dup": null,
+"after": {
+"top1": 39942,
+"top1_score": 0.0034003887387401214
+},
+"before": {
+"top1": 39942,
+"top1_score": 0.10862885316135659
+}
+},
+{
+"query": 30516,
+"dup": null,
+"after": {
+"top1": 30196,
+"top1_score": 8.659681093831477e-05
+},
+"before": {
+"top1": 30479,
+"top1_score": 6.707878594665561e-05
+}
+},
+{
+"query": 42616,
+"dup": null,
+"after": {
+"top1": 42216,
+"top1_score": 0.0002846041973104196
+},
+"before": {
+"top1": 42393,
+"top1_score": 0.0031729054087871983
+}
+},
+{
+"query": 35950,
+"dup": null,
+"after": {
+"top1": 35938,
+"top1_score": 0.00020787773499950495
+},
+"before": {
+"top1": 35938,
+"top1_score": 0.00020159210896095506
+}
+},
+{
+"query": 37753,
+"dup": null,
+"after": {
+"top1": 37728,
+"top1_score": 0.00028294235534532695
+},
+"before": {
+"top1": 37728,
+"top1_score": 0.0004243544397130872
+}
+},
+{
+"query": 28809,
+"dup": null,
+"after": {
+"top1": 28754,
+"top1_score": 0.0005252056299509433
+},
+"before": {
+"top1": 28138,
+"top1_score": 0.00033844538844835236
+}
+},
+{
+"query": 34880,
+"dup": null,
+"after": {
+"top1": 30438,
+"top1_score": 0.0003884893200516255
+},
+"before": {
+"top1": 34870,
+"top1_score": 0.0004684533763310432
+}
+},
+{
+"query": 42920,
+"dup": null,
+"after": {
+"top1": 13134,
+"top1_score": 0.00116983714423522
+},
+"before": {
+"top1": 13134,
+"top1_score": 0.00017768418618953837
+}
+}
+]
+}

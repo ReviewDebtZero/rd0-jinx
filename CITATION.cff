@@ -15,7 +15,7 @@ repository-code: "https://github.com/ReviewDebtZero/rd0-jinx"
 url: "https://rd0-jinx.netlify.app"
 version: "0.1.2"
 license: MIT
-doi: "10.5281/zenodo.24650027"
+doi: "10.5281/zenodo.24650026"
 date-released: "2026-11-29"
 identifiers:
   - type: doi
