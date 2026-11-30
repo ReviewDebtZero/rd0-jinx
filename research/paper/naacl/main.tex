@@ -1,0 +1,144 @@
+% NAACL 2027 System Demonstrations (6 pages + unlimited references/ethics + 2-page appendix; single-blind).
+% Build: make -C research/paper naacl (regenerates nothing; run `make tables` first).
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,inconsolata,graphicx,booktabs,tikz,pifont,amssymb}
+\usepackage{xcolor}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\definecolor{jinxrow}{RGB}{222,235,250}
+\definecolor{wingreen}{HTML}{009E73}
+\input{../generated/numbers}
+\input{../generated/numbers_extra}
+\newcommand{\jinxdoi}{10.5281/zenodo.24667225}
+\newcommand{\yes}{\ding{51}}\newcommand{\no}{--}
+\newcommand{\flag}[1]{\texttt{-{}-#1}}
+
+\title{Jinx: Explainable Duplicate Warnings for Pull Requests\\from Coding Agents}
+\author{Harshul Jain \and Saurabh Yergattikar \and Tanya Sah \and Parv Khatri \\
+  Independent Researchers \\
+  \texttt{hj1393@nyu.edu}}
+
+\begin{document}
+\sloppy
+\maketitle
+\begin{abstract}
+Coding agents open many pull requests (PRs), and some redo work that is already open, costing maintainers a needless review. Jinx is an open-source GitHub Action and command-line tool that compares a new PR with every open PR in the repository and posts one comment naming likely duplicates, each with short plain-language reasons (same issue, shared files, overlapping changed lines, similar description). It learns and strips the boilerplate that agents add to PR descriptions, combines lexical (optionally embedding) text similarity with code and link signals in a small logistic model, and lists only the reasons that raise a pair's score. It needs no API key, runs on the CI runner's CPU and never executes PR code; a \texttt{precheck} command lets an agent run the same check before opening a PR. On \hrPairs{} maintainer-labelled duplicates from \hrnrepos{} large repositories (median \hrMedQueue{} open PRs), Jinx ranks the true duplicate first for \hrROne{} and in its top five for \hrRFive, \hrDiff{} points (95\% CI \hrDiffLo{} to \hrDiffHi) above a rule that matches shared issues and links. On historical agent PRs it raises fewer false alarms than three open-source duplicate bots (\FARjinxlex\% vs \FARxsimili--\FARxcg\%), although the link rule ranks slightly better there. Jinx is deliberately cautious: at its default threshold it warns on only \hrFlag\% of the large-repository duplicates. We have not yet run a user study.
+\end{abstract}
+
+\section{Introduction}
+AI coding agents now open hundreds of thousands of PRs on GitHub~\cite{li2026aidev}, and duplicated work is a leading reason why their PRs are not merged~\cite{ehsani2026fail,alam2026unmerged}. Duplicates arise when several agents, or an agent and a person, pick up the same issue, or when an agent opens a new PR instead of updating its old one. Busy repositories have thousands of open PRs (vLLM had over 8{,}000), so a maintainer often reviews a PR before noticing that an earlier one already does the same thing.
+
+Detecting this is a language problem as much as a code problem. Two PRs that solve the same task are described in different words, while unrelated agent PRs look alike because agents fill descriptions with the same checklists and ``Generated with \ldots'' footers. Plain text similarity therefore both misses duplicates and raises false alarms, and a warning that a maintainer cannot check quickly is ignored.
+
+\textbf{Who it is for.} Jinx targets open-source maintainers who receive agent PRs, and agent developers who want their agent to check for open work before submitting. \textbf{What is new.} Existing bots compare titles and descriptions, some through a paid LLM API, and research detectors are not packaged as maintained tools (\S\ref{sec:related}). Jinx (i) removes agent boilerplate learned from each repository's own PRs, (ii) combines text similarity with code-overlap and link signals in one calibrated score, (iii) explains each warning with only the signals that raised its score, and (iv) scales to whole queues of thousands of open PRs within the API budget of a CI job. \textbf{Evaluation.} We compare Jinx with re-implementations of three open-source bots, a research detector and a strong link rule on agent PRs from AIDev, and replay it on \hrPairs{} duplicates that maintainers closed in \hrnrepos{} large repositories. \textbf{Availability.} Jinx is MIT-licensed at \url{https://github.com/ReviewDebtZero/rd0-jinx}, installs with \texttt{pip install rd0-jinx}, and v0.1.2 is archived as DOI \href{https://doi.org/\jinxdoi}{\jinxdoi}. A demo video is linked from the repository.
+
+\section{Existing Systems}\label{sec:related}
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lcccccc@{}}\toprule
+System & Text & Code & Links & Reasons & No key & Shipped \\\midrule
+contrib-guard & \yes & \no & \no & \no & \yes & \yes \\
+Simili-bot & emb. & \no & \no & \no & \no & \yes \\
+PRSense & emb. & files & \no & \no & \no & \yes \\
+INTRUDE / time & \yes & \yes & \yes & \no & \yes & \no \\
+DupLLM & LLM & \no & \no & \no & \no & \no \\
+\rowcolor{jinxrow}Jinx & \yes & \yes & \yes & \yes & \yes & \yes \\
+\bottomrule\end{tabular}}
+\caption{Duplicate-PR systems. Text: lexical similarity, an embedding API (emb.) or an LLM; Code: code-overlap features; Reasons: per-warning explanation; No key: runs without a paid API; Shipped: maintained installable tool. From each system's documentation or paper.}\label{tab:sys}\end{table}
+GitHub lets maintainers mark duplicates only by hand. Open-source bots (Table~\ref{tab:sys}; also PRism, vector-triage and doppelg\"anger) mostly compare titles and descriptions, and several call an embedding or LLM API, which sends PR content to a third party. Research detectors combine text and code features~\cite{li2017detecting,ren2019intrude,wang2019time,jiang2023duphunter} or prompt an LLM~\cite{liao2024dupllm}, and datasets of human duplicates exist~\cite{yu2018dataset,li2022redundancy}; none is packaged as a maintained tool, and none targets agent PRs. Work on duplicate bug reports, a closely related retrieval task, found that realistic evaluation lowers reported accuracy~\cite{rakha2018revisiting,zhang2023howfar}; we therefore score each PR only against the PRs that were open when it was created.
+
+\section{System Design}
+\begin{figure*}[t]\centering\resizebox{0.97\textwidth}{!}{\input{../figures/arch}}
+\caption{How Jinx works. It compares a new PR with each open PR using text, code and context signals, combines them into one score, and explains each likely match in plain words.}\label{fig:arch}\end{figure*}
+Figure~\ref{fig:arch} shows the pipeline.
+
+\textbf{Boilerplate removal.} Agent PR descriptions repeat templates: checklists, test-plan headings, ``Generated with Claude Code'' footers and links to agent sessions. Jinx learns these as lines that recur in at least 1\% of one agent's PR descriptions and in at least five repositories (\texttt{jinx learn-templates}); lines shared by a fifth of the current open queue are also treated as template. Both are removed before any text comparison.
+
+\textbf{Text similarity.} Titles and cleaned descriptions are compared with TF-IDF cosine similarity~\cite{salton1988tfidf}, fitted on the open queue so that words common in the repository count less. An optional local sentence embedding (all-MiniLM-L6-v2~\cite{reimers2019sbert,wang2020minilm}) adds a semantic similarity; it runs on the CPU, so no text leaves the runner.
+
+\textbf{Code and context signals.} From the unified diffs Jinx computes the Jaccard and containment of changed files, the overlap of changed line ranges and the share of identical added lines (ignoring lines under eight characters). Context signals record a shared closing issue (\texttt{Fixes \#N}), a mention of the other PR, the same author or agent, and the time between the PRs.
+
+\textbf{Scoring.} A logistic regression over these features gives a score in $[0,1]$. It was trained on AIDev pairs scored against open-only queues and ships with the package, so Jinx is deterministic and needs no training by the user. The default warning threshold is 0.5 and can be changed per repository.
+
+\textbf{Faithful explanations.} Each feature whose weighted contribution raises this pair's score above the model's baseline becomes one sentence with its value (``shares 5 of 10 changed files'', ``similar title/description after removing agent template text (0.92)''). Signals the model weighs against a duplicate are not shown, so the reasons never contradict the score (\S\ref{sec:faith}).
+
+\textbf{Whole-queue retrieval.} Fetching the diff of every open PR would cost one API call each. Jinx instead lists all open PRs (100 per call), scores every one on text and links, and fetches files only for the 20 best plus any that share a link, then rescores those with the code signals. On the large-repository benchmark the true duplicate is in this shortlist for \hrInShort\% of queries; a run on vLLM's \rtBigQueue{}-PR queue takes \rtBigCalls{} API calls and \rtBigSec{} seconds.
+
+\section{Using Jinx}
+\textbf{GitHub Action.} A repository adds a 15-line workflow that runs the Action (\texttt{uses:} \texttt{ReviewDebtZero/} \texttt{rd0-jinx@v0.1.2}) on the \texttt{pull\_request\_target} event with the workflow's own token. Jinx reads PR metadata and diffs through the API and never checks out or runs the PR's code, so the trigger's write permission cannot be abused by a fork. It posts one comment (Figure~\ref{fig:action}), edits it when the PR or queue changes, and clears it if no match remains. It never closes, labels or blocks a PR, and if the API fails the job still succeeds so a contributor is never blocked. An opt-in \texttt{skip-same-author} setting ignores the author's own open PRs, such as stacked or backport series.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=0.85\textwidth]{fig_action_comment.png}
+\caption{The Action's comment on a live demonstration PR (ReviewDebtZero/rd0-jinx \#15), which redoes open PR \#12 for the same issue (v0.1.0 output; since v0.1.1 only reasons that raise the score are listed).}\label{fig:action}\end{figure*}
+
+\textbf{Command line.} \texttt{jinx check} scores a PR against a queue read from JSON files and prints the ranked candidates with their reasons (Figure~\ref{fig:cli}), for scripting and offline triage.
+
+\textbf{Precheck for agents.} \texttt{jinx precheck} runs the same check from a local checkout before a PR exists. After coding, the branch's diff against its merge base and its first commit subject stand in for the PR. Before coding, \flag{no-diff} compares a task name and \flag{issue} numbers. With \flag{exit-code} it exits 1 on a likely duplicate and 2 if the open PRs cannot be read, so one line in a repository's \texttt{AGENTS.md} (``run \texttt{jinx precheck --exit-code} before \texttt{gh pr create}'') can stop an agent from opening a duplicate.
+
+\begin{figure}[t]
+\scriptsize
+\begin{verbatim}
+$ jinx check new.json --open-queue open.jsonl
+PR #44134: checked 19 open PRs in 12 ms.
+1 likely duplicate(s) (score >= 0.50).
+  DUPLICATE? #44110  score 1.00  refactor(tvp):
+     use capture_outputs for output tracing
+   - one PR links to the other (#44110)
+   - shares 1 of 1 changed files
+     (src/transformers/models/tvp/modeling_tvp.py)
+   - 100% of changed line ranges overlap
+   - similar title/description after removing
+     agent template text (0.92)
+  #44133  score 0.05  refactor(poolformer): ...
+   - similar title/description (0.50)
+   - same author (possible replacement PR)
+\end{verbatim}
+\caption{\texttt{jinx check} on a real agent PR from huggingface/transformers (AIDev; in the training data, so the score is in-sample). The second candidate is listed but not flagged.}\label{fig:cli}\end{figure}
+
+\section{Evaluation}
+We ask whether Jinx finds the right open PR, how often it raises false alarms, and whether it works at the scale of large repositories. Recall@$k$ is the share of duplicates whose labelled original is ranked in the top $k$; a warning is a top-ranked candidate scoring at or above the threshold. Negatives are \emph{silver}: merged PRs that no comment marks as duplicates, not checked by hand.
+
+\subsection{Agent PRs: comparison with existing systems}
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}\resizebox{\columnwidth}{!}{\input{../generated/tab_tool}}
+\caption{Cross-author agent duplicates from AIDev ($n=\nCross$), each scored against the PRs open when it was created; false alarms on \haikuNegTotal{} silver negatives, 95\% CIs. Five repository-grouped folds.}\label{tab:tool}\end{table}
+AIDev~\cite{li2026aidev} contains \nPairs{} pairs of agent PRs that a comment marks as duplicate or superseded, and \nNeg{} silver negatives. Table~\ref{tab:tool} reports five repository-grouped folds (the shipped weights were afterwards retrained on all of it). Jinx ranks as well as INTRUDE with a time feature~\cite{ren2019intrude,wang2019time} (difference \dROnelexIntrude{} points, CI \dROnelexIntrudeLo{} to \dROnelexIntrudeHi) and the best bot, contrib-guard (an exact port of its code), and raises fewer false alarms than contrib-guard and our re-implementations of PRSense (\FARxprsense\%) and Simili-bot (\FARxsimili\%). The link rule, which ranks shared issues and PR references first and otherwise falls back to text similarity, ranks higher (\ROnelinks) with fewer false alarms on these small queues; on the \nNoLink{} pairs with no shared link Jinx ranks \ROnejinxNoLink{} first, and only text and code can warn there. \textbf{Text processing.} Removing learned boilerplate lowers the false alarms of plain TF-IDF from \FARtfidfRaw\% to \FARtfidfStrip\% at equal Recall@1 (\ROnetfidfRawX{} vs \ROnetfidfStripX). MiniLM similarity alone ranks \ROneminilm{} first, below TF-IDF; inside Jinx it raises Recall@1 from \ROnejinxlex{} (lexical mode) to \ROnejinx, at the cost of a model download.
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../generated/fig_tool_threshold.pdf}
+\caption{Share of the \nCross{} AIDev duplicates each method flags at a given false-alarm rate (thresholds set on training folds). Star: Jinx's default. The link rule is better at strict budgets; above 5\% Jinx and the link rule meet.}\label{fig:threshold}\end{figure}
+
+\subsection{Large repositories}
+\begin{table}[t]\centering\resizebox{\columnwidth}{!}{\input{../generated/tab_hotrepos}}
+\caption{v0.1.2 on cross-author duplicates opened Apr--Nov 2026. Queue: median open PRs; In 200: duplicate among the newest 200 open PRs; v0.1.1: R@1 when only those are compared; R@1, R@5, Link: whole queue; FA: warnings on 25 silver negatives per repository.}\label{tab:hot}\end{table}
+AIDev queues are small, so we replayed the shipped Action code path on \hrnrepos{} busy repositories (Table~\ref{tab:hot}). Positives are PRs that a maintainer comment from April to November 2026 marks as a duplicate of, or superseded by, an earlier open PR by another author (five phrases; bots removed; up to 60 per repository); each is scored against every PR open when it was created, rebuilt from the API, with weights frozen. Only \hrAgentQ{} of the \hrPairs{} carry an agent signature, so this tests Jinx on mostly human PRs written outside its training distribution. Comparing the whole queue raises Recall@1 from \hrROneOld{} (newest 200 PRs, the previous release) to \hrROne{} (CI \hrROneLo--\hrROneHi), \hrDiff{} points above the link rule (paired bootstrap within repositories, CI \hrDiffLo{} to \hrDiffHi). Here links are noisy: a link-only warning fires on \hrLinkFARK{} of \hrNeg{} silver negatives, Jinx on \hrFARK, and only \hrFARcrossK{} of Jinx's point to another author's PR; the rest are the same author's follow-up or backport PRs. With \texttt{skip-same-author} Jinx warns on \hrxaFARK{} of \hrNeg{} (link rule \hrxaLinkFARK) at Recall@1 \hrxaROne. \textbf{Operating point.} Jinx ranks well but scores cautiously on this unfamiliar data: at 0.5 it warns on only \hrFlag\% of the duplicates, and at 0.3 on \hrFlagThirty\% with \hrFARThirtyK{} silver-negative warnings. Since duplicates are a small share of all PRs, we recommend the default for a first deployment and lowering it only after reading its comments. openclaw, the largest AIDev repository, is reported apart: Recall@1 \ocROne{} (link rule \ocLinkROne), \ocFARK{} of \ocNeg{} warnings.
+
+\textbf{Precheck.} Replaying the same queries with only what exists before the PR is opened, Jinx ranks the duplicate first for \hrpreAfterROne{} from the branch diff and commit subject (link rule \hrpreAfterLinkROne), and for \hrpreTaskROne{} from the title and closing issue alone, i.e.\ before any code (CI \hrpreTaskROneLo--\hrpreTaskROneHi; top five \hrpreTaskRFive; link rule \hrpreTaskLinkROne). Without code the scores are low: at 0.5 Jinx warns on only \hrpreTaskFlagHalf\% of these duplicates (\hrpreTaskFARHalfK{} of \hrNeg{} silver negatives), so before coding its output is best read as a short list of open PRs to look at, not a verdict.
+
+\subsection{Do the reasons match the score?}\label{sec:faith}
+We froze the weights (trained on AIDev data up to March 2026) and replayed them on \pcCross{} cross-author agent duplicates and \pcNeg{} silver negatives opened on GitHub from April to October 2026. Jinx ranked the duplicate first for \pcROne{} (link rule \pcLinkROne) and warned on \pcFAR\% of silver negatives. Listing only score-raising signals removed \pcreasonsdropped{} of the \pcreasonslisted{} reasons that v0.1.0 listed, and every one of the \pcnwarnings{} warnings still lists its largest contribution. Two flagged duplicates had no shared issue or reference (e.g.\ 4 of 5 shared files, 80\% of line ranges overlapping), which a link rule cannot warn on.
+
+\textbf{Cost.} Scoring takes about \latJinx{} ms per new PR on four CPU threads (lexical mode), and the Action needs only the workflow's own token.
+
+\section{Limitations}
+We have not run a user study: whether the reasons speed up a maintainer's decision, and whether agents follow an \texttt{AGENTS.md} instruction to run \texttt{precheck}, are untested; precheck was evaluated by replay. Jinx has no users outside the authors yet. Labels come from PR comments, and an LLM audit judged \auditOpenStrict\% of the AIDev cross-author labels to be true duplicates; silver negatives may contain unlabelled duplicates. Jinx misses duplicates that change different files for the same goal (\ROnejinxlexClassD{} Recall@1 on \nClassD{} such pairs, link rule \ROnelinksClassD). The large-repository benchmark samples at most 60 duplicates and 25 negatives per repository, and is mostly human PRs. Same-author follow-up PRs cause most false alarms; detecting stacked PRs from their base branch would be better than the opt-in filter.
+
+\section*{Ethics and Broader Impact}
+Jinx posts automated comments on contributors' PRs. A false warning may discourage a newcomer, so the Action only comments, never closes or blocks a PR, explains every warning, and ships with a cautious threshold. It does not send PR content to any third party. The benchmarks use public GitHub PR metadata and diffs, collected through the official API within its rate limits; we release PR numbers and derived scores, not new personal data.
+
+\section*{Acknowledgements}
+In line with the ACL policy on generative AI, we disclose that Jinx's code, the benchmark scripts, the figures and drafts of this paper's text were produced with the help of an AI coding agent (Devin, by Cognition) working under the authors' direction; the authors designed the system and the evaluation, checked the results and are responsible for the content. The LLM label audit used Claude.
+
+\bibliography{../refs,naacl}
+
+\appendix
+\section{Demonstration Walkthrough}
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item \textbf{Install and run (1 min).} \texttt{pip install rd0-jinx}, then \texttt{jinx check new\_pr.json} \texttt{-{}-open-queue open\_prs.jsonl} on the example files in \texttt{packages/rd0-jinx/examples} prints ranked open PRs with their reasons (Figure~\ref{fig:cli}).
+\item \textbf{Precheck (1 min).} On a branch, \texttt{jinx precheck -{}-exit-code} compares the branch diff with the repository's open PRs; \texttt{jinx precheck -{}-no-diff -{}-title "\ldots" -{}-issue 11} does the same before coding.
+\item \textbf{Remove boilerplate (30 s).} \texttt{jinx learn-templates} learns each agent's repeated lines from a corpus of PRs; \texttt{-{}-templates} strips them in \texttt{check} and \texttt{precheck}.
+\item \textbf{Install the Action (1 min).} Add the workflow from the README to a public repository and open a PR that redoes an open PR for the same issue: Jinx posts one comment naming it (Figure~\ref{fig:action}); an unrelated PR gets none.
+\item \textbf{Tune (30 s).} \texttt{threshold: 0.3} trades more caught duplicates for more false alarms (Figure~\ref{fig:threshold}).
+\end{enumerate}
+\end{document}

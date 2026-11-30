@@ -18,7 +18,7 @@
 \end{scope}
 \node[st=okpurple, text width=22mm, right=7mm of sig] (lr) {\textbf{\large\ding{175}\,Score + explain}\\score from 0 to 1;\\one reason per\\strong signal};
 \node[st=oksky, text width=27mm, right=of lr, align=left, font=\ttfamily\scriptsize] (c)
-  {\textsf{\textbf{\large\ding{176}\,\footnotesize Report}}\\DUPLICATE? \#44110\\score 1.00\\- links to the other PR\\- same changed file\\- 100\% identical lines};
+  {\textsf{\textbf{\large\ding{176}\,\footnotesize Report}}\\DUPLICATE? \#44110\\score 1.00\\- links to the other PR\\- same changed file\\- 100\% of lines overlap};
 \draw[arr] (in) -- (strip); \draw[arr] (strip) -- (sig.west); \draw[arr] (sig) -- (lr); \draw[arr] (lr) -- (c);
 \node[note, below=2mm of strip, text width=22mm] {boilerplate learned from this repository's PRs};
 \node[note, below=2mm of lr, text width=27mm] {weights trained offline on AIDev duplicate pairs, shipped in the package};

@@ -83,7 +83,7 @@ jinx precheck --no-diff --title "Add Granite 4 tool parser" --issue 123   # befo
 | `--issue N` | Issue the change addresses (repeatable) |
 | `--author LOGIN --skip-same-author` | Ignore your own open PRs |
 | `--open-queue FILE` | Read open PRs from a file instead of the API |
-| `--exit-code` | Exit 1 when a likely duplicate is found |
+| `--exit-code` | Exit 1 when a likely duplicate is found (2 if the open PRs cannot be read) |
 
 Before coding there is no code to compare, so only titles, descriptions and links count; on the
 large-repository benchmark this mode is weaker (see `research/experiments/hotrepos/`). A line for `AGENTS.md`:

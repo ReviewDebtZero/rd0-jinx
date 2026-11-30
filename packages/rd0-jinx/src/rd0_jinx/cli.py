@@ -140,19 +140,24 @@ def cmd_precheck(a) -> int:
     det = _detector(a)
     thr = det.threshold if a.threshold is None else a.threshold
     shortlist = a.shortlist if new.files else 0
-    if a.open_queue:
-        queue, load = [PR.from_dict(d) for d in _load(a.open_queue)], None
-    else:
-        from .action import GitHub, pr_from_api
+    try:
+        if a.open_queue:
+            queue, load = [PR.from_dict(d) for d in _load(a.open_queue)], None
+        else:
+            from .action import GitHub, pr_from_api
 
-        gh = GitHub(_token(), a.repo or _origin_repo())
-        raw = gh.pages("/pulls?state=open&sort=created&direction=desc", a.max_open_prs)
-        by = {d["number"]: d for d in raw}
-        queue = [PR.from_dict(d) for d in raw]
-        load = lambda c: pr_from_api(gh, by[c.number])  # noqa: E731
-    if a.skip_same_author and new.author:
-        queue = [c for c in queue if c.author.casefold() != new.author.casefold()]
-    ranked = det.rank(new, queue, top=len(queue), load=load, shortlist=shortlist)
+            gh = GitHub(_token(), a.repo or _origin_repo())
+            raw = gh.pages("/pulls?state=open&sort=created&direction=desc", a.max_open_prs)
+            by = {d["number"]: d for d in raw}
+            queue = [PR.from_dict(d) for d in raw]
+            load = lambda c: pr_from_api(gh, by[c.number])  # noqa: E731
+        if a.skip_same_author and new.author:
+            queue = [c for c in queue if c.author.casefold() != new.author.casefold()]
+        ranked = det.rank(new, queue, top=len(queue), load=load, shortlist=shortlist)
+    except (OSError, ValueError) as e:
+        # urllib errors are OSErrors; exit 2 so `--exit-code` callers never read an error as a duplicate (1)
+        print(f"jinx precheck: could not read the open PRs: {e}", file=sys.stderr)
+        return 2
     shown = ranked[: a.top] + [m for m in ranked[a.top :] if m.score >= thr]
     return _report(new, shown, thr, len(queue), t0, a)
 
