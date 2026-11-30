@@ -103,8 +103,17 @@ def pc_summary(R, thr):
     pos = [p for x in X for p in x["pos"]]
     neg = [n for x in X for n in x["neg"]]
     fr = lambda xs: wilson(sum(xs := [bool(x) for x in xs]), len(xs))
+    for x, r in zip(X, R):
+        f = H / f"pt_{r['repo'].replace('/', '__')}.json"
+        if f.exists():
+            t = json.loads(f.read_text())
+            for kind in ("pos", "neg"):
+                for row, tr in zip(x[kind], t[kind]):
+                    assert row["query"] == tr["query"]
+                    row["task"] = tr["task"]
     out = {}
-    for m in ("after", "before"):
+    modes = ("after", "before", "task") if all("task" in p for p in pos) else ("after", "before")
+    for m in modes:
         out[m] = {
             "jinx_r1": fr(p[m] and p[m].get("rank") == 1 for p in pos),
             "jinx_r5": fr(p[m] and (p[m].get("rank") or 99) <= 5 for p in pos),

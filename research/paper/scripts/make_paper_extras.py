@@ -249,7 +249,9 @@ if os.path.exists(os.path.join(HOT, "summary.json")):
                 if x["t"] == 0.3:
                     nm(pre + "xaFlagThirty", pct(x["flag_dup"])); nm(pre + "xaFARThirtyK", x["warn_clean"]["k"])
         if h.get("precheck"):
-            for mode, tag in (("after", "preAfter"), ("before", "preBefore")):
+            for mode, tag in (("after", "preAfter"), ("before", "preBefore"), ("task", "preTask")):
+                if mode not in h["precheck"]:
+                    continue
                 pc = h["precheck"][mode]
                 for t2, k in [("ROne", "jinx_r1"), ("RFive", "jinx_r5"), ("LinkROne", "link_r1")]:
                     nm(pre + tag + t2, dec(pc[k])); nm(pre + tag + t2 + "Lo", f"{pc[k]['lo']:.2f}"); nm(pre + tag + t2 + "Hi", f"{pc[k]['hi']:.2f}")

@@ -92,3 +92,18 @@ def test_precheck_exit_code_counts_matches_beyond_top(tmp_path, monkeypatch, cap
         == 1
     )
     assert [m["number"] for m in json.loads(capsys.readouterr().out)["matches"]] == [41]
+
+
+def test_precheck_api_error_exits_2_not_duplicate(tmp_path, monkeypatch, capsys):
+    import urllib.error
+
+    from rd0_jinx import action
+
+    def fail(self, path, limit):
+        raise urllib.error.HTTPError(path, 403, "rate limit exceeded", None, None)
+
+    monkeypatch.setattr(action.GitHub, "pages", fail)
+    monkeypatch.chdir(tmp_path)
+    args = ["precheck", "--no-diff", "--title", "token refresh race", "--repo", "o/r", "--exit-code"]
+    assert main(args) == 2
+    assert "could not read the open PRs" in capsys.readouterr().err
