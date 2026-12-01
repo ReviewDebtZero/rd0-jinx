@@ -176,6 +176,7 @@ def cmd_learn(a) -> int:
 
 
 def main(argv=None) -> int:
+    """Entry point for the jinx CLI (check, precheck, learn-templates)."""
     p = argparse.ArgumentParser(prog="jinx", description="Find likely duplicate PRs in an open-PR queue.")
     sub = p.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("check", help="rank open PRs that may duplicate a new PR")
