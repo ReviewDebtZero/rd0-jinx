@@ -79,7 +79,7 @@ open PRs (`--no-diff --title ... --issue N` before any code exists); see the
 name: jinx
 on:
   pull_request_target:
-    types: [opened, reopened]
+    types: [opened, reopened, synchronize]
 permissions:
   contents: read
   pull-requests: write
@@ -88,13 +88,14 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: ReviewDebtZero/rd0-jinx@v0.1.2
+      - uses: ReviewDebtZero/rd0-jinx@v0.1.3
 ```
 
-That's it. Jinx posts one comment when a PR is opened or reopened, and edits it on later runs. `pull_request_target` is safe because
+That's it. Jinx posts one comment when a PR is opened, reopened or updated, and edits it on later runs. `pull_request_target` is safe because
 Jinx never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `shortlist`, `top`, `embed`, `repo`, `skip-same-author`) are in
 [`docs/USERS_GUIDE.md`](docs/USERS_GUIDE.md), which also covers the CLI, the Python API and learning
-templates from your own PRs.
+templates from your own PRs. `skip-same-author` is on by default: the author's own open PRs (stacked or
+backport series) are left out; set it to `"false"` to flag them too.
 
 ## Measured against real detectors
 
