@@ -17,7 +17,7 @@ pip install rd0-jinx
 jinx check new_pr.json --open-queue open_prs.jsonl      # in packages/rd0-jinx/examples
 jinx precheck --exit-code                               # on a branch, after coding
 jinx precheck --no-diff --title "..." --issue 11        # before coding
-jinx learn-templates --repos vllm-project/vllm sgl-project/sglang
+jinx learn-templates corpus.jsonl -o templates.json
 ```
 
 | Time | Slide / screen | Narration |
