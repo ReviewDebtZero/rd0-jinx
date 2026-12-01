@@ -13,7 +13,7 @@
 \definecolor{wingreen}{HTML}{009E73}
 \input{../generated/numbers}
 \input{../generated/numbers_extra}
-\newcommand{\jinxdoi}{10.5281/zenodo.24667225}
+\newcommand{\jinxdoi}{10.5281/zenodo.24715749}
 \newcommand{\yes}{\ding{51}}\newcommand{\no}{--}
 \newcommand{\flag}[1]{\texttt{-{}-#1}}
 
@@ -41,7 +41,7 @@ Detecting this is a language problem as much as a code problem. Two PRs that sol
 
 \textbf{Evaluation.} We compare Jinx with re-implementations of three open-source bots, a research detector and a strong link rule on agent PRs from AIDev, and replay it on \hrPairs{} duplicates that maintainers closed in \hrnrepos{} large repositories.
 
-\textbf{Availability.} Jinx is MIT-licensed at \url{https://github.com/ReviewDebtZero/rd0-jinx}, installs with \texttt{pip install rd0-jinx}, and v0.1.2 is archived as DOI \href{https://doi.org/\jinxdoi}{\jinxdoi}. A demo video is linked from the repository.
+\textbf{Availability.} Jinx is MIT-licensed at \url{https://github.com/ReviewDebtZero/rd0-jinx}, installs with \texttt{pip install rd0-jinx}, and v0.1.3 is archived as DOI \href{https://doi.org/\jinxdoi}{\jinxdoi}. A demo video is linked from the repository.
 
 \section{Existing Systems}\label{sec:related}
 \begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2pt}
@@ -79,7 +79,7 @@ Figure~\ref{fig:arch} shows the pipeline.
 
 \begin{figure*}[t]\centering
 \includegraphics[width=0.85\textwidth]{fig_action_comment.png}
-\caption{The Action's comment on a live demonstration PR (ReviewDebtZero/rd0-jinx \#15), which redoes open PR \#12 for the same issue (v0.1.0 output; since v0.1.1 only reasons that raise the score are listed).}\label{fig:action}\end{figure*}
+\caption{The Action's comment on a live demonstration PR (ReviewDebtZero/rd0-jinx \#41), which redoes open PR \#40 (v0.1.3 output; only reasons that raise the score are listed).}\label{fig:action}\end{figure*}
 
 \textbf{Command line.} \texttt{jinx check} scores a PR against a queue read from JSON files and prints the ranked candidates with their reasons (Figure~\ref{fig:cli}), for scripting and offline triage.
 
@@ -111,7 +111,7 @@ We ask whether Jinx finds the right open PR, how often it raises false alarms, a
 \begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{2pt}\input{../generated/tab_tool}
 \caption{Cross-author agent duplicates from AIDev ($n=\nCross$), each scored against the PRs open when it was created; false alarms on \haikuNegTotal{} silver negatives, 95\% CIs. Five repository-grouped folds.}\label{tab:tool}\end{table}
 \begin{table*}[t]\centering\small\input{../generated/tab_hotrepos}
-\caption{v0.1.2 on cross-author duplicates opened Apr--Nov 2026. Queue: median open PRs; In 200: duplicate among the newest 200 open PRs; v0.1.1: R@1 when only those are compared; R@1, R@5, Link: whole queue; FA: warnings on 25 silver negatives per repository.}\label{tab:hot}\end{table*}
+\caption{v0.1.3 on cross-author duplicates opened Apr--Nov 2026. Queue: median open PRs; In 200: duplicate among the newest 200 open PRs; v0.1.1: R@1 when only those are compared; R@1, R@5, Link: whole queue; FA: warnings on 25 silver negatives per repository.}\label{tab:hot}\end{table*}
 \subsection{Agent PRs: comparison with existing systems}
 
 AIDev~\cite{li2026aidev} contains \nPairs{} pairs of agent PRs that a comment marks as duplicate or superseded, and \nNeg{} silver negatives. Table~\ref{tab:tool} reports five repository-grouped folds (the shipped weights were afterwards retrained on all of it). Jinx ranks as well as INTRUDE with a time feature~\cite{ren2019intrude,wang2019time} (difference \dROnelexIntrude{} points, CI \dROnelexIntrudeLo{} to \dROnelexIntrudeHi) and the best bot, contrib-guard (an exact port of its code), and raises fewer false alarms than contrib-guard and our re-implementations of PRSense (\FARxprsense\%) and Simili-bot (\FARxsimili\%). The link rule, which ranks shared issues and PR references first and otherwise falls back to text similarity, ranks higher (\ROnelinks) with fewer false alarms on these small queues; on the \nNoLink{} pairs with no shared link Jinx ranks \ROnejinxNoLink{} first, and only text and code can warn there.
