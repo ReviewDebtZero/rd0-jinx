@@ -95,12 +95,12 @@ for m in det.rank(new, queue, top=3):
 ## As a GitHub Action
 
 ```yaml
-- uses: ReviewDebtZero/rd0-jinx@v0.1.2
+- uses: ReviewDebtZero/rd0-jinx@v0.1.3
   with:
     threshold: ""        # empty = bundled default (0.5)
     max-open-prs: "10000"  # open PRs listed and scored on text and links
     shortlist: "20"        # best matches whose files are fetched and compared
-    skip-same-author: "false"  # "true" ignores the author's own open PRs
+    skip-same-author: "true"   # default: ignores the author's own open PRs
 ```
 
 ## License

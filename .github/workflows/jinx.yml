@@ -2,7 +2,7 @@
 name: jinx
 on:
   pull_request_target:
-    types: [opened, reopened]
+    types: [opened, reopened, synchronize]
 permissions:
   contents: read
   pull-requests: write
@@ -16,3 +16,6 @@ jobs:
       - uses: ./
         with:
           threshold: ""
+          # This repo's demo PR pairs are same-author, so keep same-author
+          # PRs in the comparison here (the Action default leaves them out).
+          skip-same-author: "false"

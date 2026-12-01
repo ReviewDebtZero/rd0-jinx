@@ -17,8 +17,8 @@ inputs:
     description: How many of the best-scoring open PRs get their files fetched and are rescored on code overlap
     default: "20"
   skip-same-author:
-    description: '"true" leaves the PR author''s own open PRs (stacked or backport series) out of the comparison'
-    default: "false"
+    description: '"true" (default) leaves the PR author''s own open PRs (stacked or backport series) out of the comparison; set "false" to also flag them'
+    default: "true"
   top:
     description: Max matches listed in the comment
     default: "3"
