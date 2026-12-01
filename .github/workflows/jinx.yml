@@ -16,3 +16,6 @@ jobs:
       - uses: ./
         with:
           threshold: ""
+          # This repo's demo PR pairs are same-author, so keep same-author
+          # PRs in the comparison here (the Action default leaves them out).
+          skip-same-author: "false"
