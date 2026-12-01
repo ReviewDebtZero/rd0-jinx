@@ -51,7 +51,7 @@ DupLLM & LLM & \no & \no & \no & \no & \no \\
 GitHub lets maintainers mark duplicates only by hand. Open-source bots (Table~\ref{tab:sys}; also PRism, vector-triage and doppelg\"anger) mostly compare titles and descriptions, and several call an embedding or LLM API, which sends PR content to a third party. Research detectors combine text and code features~\cite{li2017detecting,ren2019intrude,wang2019time,jiang2023duphunter} or prompt an LLM~\cite{liao2024dupllm}, and datasets of human duplicates exist~\cite{yu2018dataset,li2022redundancy}; none is packaged as a maintained tool, and none targets agent PRs. Work on duplicate bug reports, a closely related retrieval task, found that realistic evaluation lowers reported accuracy~\cite{rakha2018revisiting,zhang2023howfar}; we therefore score each PR only against the PRs that were open when it was created.
 
 \section{System Design}
-\begin{figure*}[t]\centering\resizebox{0.97\textwidth}{!}{\input{../figures/arch}}
+\begin{figure*}[t]\centering\renewcommand{\sfdefault}{ptm}\resizebox{0.97\textwidth}{!}{\input{../figures/arch}}
 \caption{How Jinx works. It compares a new PR with each open PR using text, code and context signals, combines them into one score, and explains each likely match in plain words.}\label{fig:arch}\end{figure*}
 Figure~\ref{fig:arch} shows the pipeline.
 
@@ -79,7 +79,7 @@ Figure~\ref{fig:arch} shows the pipeline.
 \textbf{Precheck for agents.} \texttt{jinx precheck} runs the same check from a local checkout before a PR exists. After coding, the branch's diff against its merge base and its first commit subject stand in for the PR. Before coding, \flag{no-diff} compares a task name and \flag{issue} numbers. With \flag{exit-code} it exits 1 on a likely duplicate and 2 if the open PRs cannot be read, so one line in a repository's \texttt{AGENTS.md} (``run \texttt{jinx precheck --exit-code} before \texttt{gh pr create}'') can stop an agent from opening a duplicate.
 
 \begin{figure}[t]
-\scriptsize
+\footnotesize
 \begin{verbatim}
 $ jinx check new.json --open-queue open.jsonl
 PR #44134: checked 19 open PRs in 12 ms.
@@ -101,11 +101,12 @@ PR #44134: checked 19 open PRs in 12 ms.
 \section{Evaluation}
 We ask whether Jinx finds the right open PR, how often it raises false alarms, and whether it works at the scale of large repositories. Recall@$k$ is the share of duplicates whose labelled original is ranked in the top $k$; a warning is a top-ranked candidate scoring at or above the threshold. Negatives are \emph{silver}: merged PRs that no comment marks as duplicates, not checked by hand.
 
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{2pt}\input{../generated/tab_tool}
+\caption{Cross-author agent duplicates from AIDev ($n=\nCross$), each scored against the PRs open when it was created; false alarms on \haikuNegTotal{} silver negatives, 95\% CIs. Five repository-grouped folds.}\label{tab:tool}\end{table}
 \begin{table*}[t]\centering\small\input{../generated/tab_hotrepos}
 \caption{v0.1.2 on cross-author duplicates opened Apr--Nov 2026. Queue: median open PRs; In 200: duplicate among the newest 200 open PRs; v0.1.1: R@1 when only those are compared; R@1, R@5, Link: whole queue; FA: warnings on 25 silver negatives per repository.}\label{tab:hot}\end{table*}
 \subsection{Agent PRs: comparison with existing systems}
-\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{2pt}\input{../generated/tab_tool}
-\caption{Cross-author agent duplicates from AIDev ($n=\nCross$), each scored against the PRs open when it was created; false alarms on \haikuNegTotal{} silver negatives, 95\% CIs. Five repository-grouped folds.}\label{tab:tool}\end{table}
+
 AIDev~\cite{li2026aidev} contains \nPairs{} pairs of agent PRs that a comment marks as duplicate or superseded, and \nNeg{} silver negatives. Table~\ref{tab:tool} reports five repository-grouped folds (the shipped weights were afterwards retrained on all of it). Jinx ranks as well as INTRUDE with a time feature~\cite{ren2019intrude,wang2019time} (difference \dROnelexIntrude{} points, CI \dROnelexIntrudeLo{} to \dROnelexIntrudeHi) and the best bot, contrib-guard (an exact port of its code), and raises fewer false alarms than contrib-guard and our re-implementations of PRSense (\FARxprsense\%) and Simili-bot (\FARxsimili\%). The link rule, which ranks shared issues and PR references first and otherwise falls back to text similarity, ranks higher (\ROnelinks) with fewer false alarms on these small queues; on the \nNoLink{} pairs with no shared link Jinx ranks \ROnejinxNoLink{} first, and only text and code can warn there. \textbf{Text processing.} Removing learned boilerplate lowers the false alarms of plain TF-IDF from \FARtfidfRaw\% to \FARtfidfStrip\% at equal Recall@1 (\ROnetfidfRawX{} vs \ROnetfidfStripX). MiniLM similarity alone ranks \ROneminilm{} first, below TF-IDF; inside Jinx it raises Recall@1 from \ROnejinxlex{} (lexical mode) to \ROnejinx, at the cost of a model download.
 
 \begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../generated/fig_tool_threshold.pdf}

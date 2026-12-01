@@ -11,8 +11,8 @@ H = os.path.dirname(os.path.abspath(__file__))
 EXP = os.path.join(H, "..", "..", "experiments")
 RES, PROS, OUT = os.path.join(EXP, "results"), os.path.join(EXP, "prospective"), os.path.join(H, "..", "generated")
 OK = {"blue": "#0072B2", "orange": "#E69F00", "green": "#009E73", "red": "#D55E00", "purple": "#CC79A7", "sky": "#56B4E9", "grey": "#7F7F7F"}
-plt.rcParams.update({"font.size": 8, "axes.labelsize": 8, "legend.fontsize": 6.5, "xtick.labelsize": 7, "ytick.labelsize": 7,
-                     "font.family": "serif", "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False,
+plt.rcParams.update({"font.size": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 7, "ytick.labelsize": 7,
+                     "font.family": "serif", "font.serif": ["Liberation Serif", "Times New Roman", "DejaVu Serif"], "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False,
                      "savefig.bbox": "tight", "savefig.pad_inches": 0.02})
 W = 3.3
 LEX, LINKS = "Jinx lexical, LR", "Links only (same issue / #ref)"
