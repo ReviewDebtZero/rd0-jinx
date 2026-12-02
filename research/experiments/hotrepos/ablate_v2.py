@@ -1,10 +1,13 @@
-import json, pathlib, sys
+import json
+import pathlib
+import sys
+
 H = pathlib.Path(__file__).parent
 sys.path.insert(0, str(H.parent / "prospective"))
 sys.path.insert(0, str(H.parent.parent.parent / "packages" / "rd0-jinx" / "src"))
-from score import index, full, slug, T
 from rd0_jinx.pr import PR
-from rd0_jinx.scorer import Detector, load_weights, code_features
+from rd0_jinx.scorer import Detector, code_features, load_weights
+from score import T, full, index, slug
 
 REPOS = [p.name[len("results_"):-5] for p in sorted(H.glob("results_*.json"))]
 GROUPS = {
@@ -65,11 +68,11 @@ def run(repo):
         rows0 = det0.featurize(new, queue)
         loaded_cache = {}
 
-        def load(i):
-            if i not in loaded_cache:
-                loaded_pr = full(repo, by[queue[i].number])
-                loaded_cache[i] = code_features(new, loaded_pr)
-            return loaded_cache[i]
+        def load(i, _by=by, _queue=queue, _new=new, _cache=loaded_cache):
+            if i not in _cache:
+                loaded_pr = full(repo, _by[_queue[i].number])
+                _cache[i] = code_features(_new, loaded_pr)
+            return _cache[i]
 
         dup = rec.get("dup")
         row = {"query": rec["query"], "pos": dup is not None, "dup": dup}
