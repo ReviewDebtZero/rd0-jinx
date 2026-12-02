@@ -41,7 +41,7 @@ Detecting this is a language problem as much as a code problem. Two PRs that sol
 
 \textbf{Evaluation.} We compare Jinx with re-implementations of three open-source bots, a research detector and a strong link rule on agent PRs from AIDev, and replay it on \hrPairs{} duplicates that maintainers closed in \hrnrepos{} large repositories.
 
-\textbf{Availability.} Jinx is MIT-licensed at \url{https://github.com/ReviewDebtZero/rd0-jinx}, installs with \texttt{pip install rd0-jinx}, and v0.1.3 is archived as DOI \href{https://doi.org/\jinxdoi}{\jinxdoi}. A demo video is linked from the repository.
+\textbf{Availability.} Jinx is MIT-licensed at \url{https://github.com/ReviewDebtZero/rd0-jinx}, installs with \texttt{pip install rd0-jinx}, and v0.1.3 is archived as DOI \href{https://doi.org/\jinxdoi}{\jinxdoi}. The evaluation scripts, the PR numbers and timestamps behind every query, and the per-query scores for all results reported here are released in the same repository under \texttt{research/}. A demo video is linked from the repository.
 
 \section{Existing Systems}\label{sec:related}
 \begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2pt}
@@ -124,6 +124,22 @@ AIDev~\cite{li2026aidev} contains \nPairs{} pairs of agent PRs that a comment ma
 \subsection{Large repositories}
 
 AIDev queues are small, so we replayed the shipped Action code path on \hrnrepos{} busy repositories (Table~\ref{tab:hot}). Positives are PRs that a maintainer comment from April to November 2026 marks as a duplicate of, or superseded by, an earlier open PR by another author (five phrases; bots removed; up to 60 per repository); each is scored against every PR open when it was created, rebuilt from the API, with weights frozen. Only \hrAgentQ{} of the \hrPairs{} carry an agent signature, so this tests Jinx on mostly human PRs written outside its training distribution. Comparing the whole queue raises Recall@1 from \hrROneOld{} (newest 200 PRs, the previous release) to \hrROne{} (CI \hrROneLo--\hrROneHi), \hrDiff{} points above the link rule (paired bootstrap within repositories, CI \hrDiffLo{} to \hrDiffHi). Here links are noisy: a link-only warning fires on \hrLinkFARK{} of \hrNeg{} silver negatives, Jinx on \hrFARK, and only \hrFARcrossK{} of Jinx's point to another author's PR; the rest are the same author's follow-up or backport PRs. With \texttt{skip-same-author} Jinx warns on \hrxaFARK{} of \hrNeg{} (link rule \hrxaLinkFARK) at Recall@1 \hrxaROne. With it on, \hrxaFlag\% of duplicates and \hrxaFARK{} silver negatives draw a comment, so if duplicates are 5\% of new PRs roughly three in four comments point to a true one; \texttt{skip-same-author} is therefore the default in the Action.
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lccc}\toprule
+Signals & R@1 & warn (dup.) & warn (neg.)\\\midrule
+All (Jinx) & .72 & .37 & .10\\
+text only & .61 & .08 & .06\\
+code only & .43 & .00 & .00\\
+links only & .39 & .00 & .00\\
+text $+$ code & .69 & .20 & .07\\
+text $+$ links & .66 & .14 & .08\\
+no text & .47 & .00 & .00\\
+no links & .68 & .22 & .08\\\bottomrule
+\end{tabular}
+\caption{Signal ablation on the \hrPairs{} large-repository duplicates and \hrNeg{} silver negatives: the logistic score re-run with each feature group zeroed (text: TF-IDF of title and body; code: file, hunk and line overlap; links: shared issue/reference; context: author, gap, open-time). warn: share whose top-1 score passes the default 0.5. Text ranks best alone, code and links raise it further, and no single group reaches the full model.}\label{tab:abl}\end{table}
+
+\textbf{Signal ablation.} Re-running the replay with each feature group zeroed (Table~\ref{tab:abl}) shows text does most of the ranking alone, while code and links raise it to the full score and also make the top answer confident enough to warn. No single group matches the full model, and removing either links or text costs more than any group adds alone.
 
 \textbf{Operating point.} Jinx ranks well but scores cautiously on this unfamiliar data: at 0.5 it warns on only \hrFlag\% of the duplicates, and at 0.3 on \hrFlagThirty\% with \hrFARThirtyK{} silver-negative warnings. Since duplicates are a small share of all PRs, we recommend the default for a first deployment and lowering it only after reading its comments. openclaw, the largest AIDev repository, is reported apart: Recall@1 \ocROne{} (link rule \ocLinkROne), \ocFARK{} of \ocNeg{} warnings.
 
