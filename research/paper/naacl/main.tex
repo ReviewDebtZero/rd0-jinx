@@ -18,15 +18,10 @@
 \newcommand{\flag}[1]{\texttt{-{}-#1}}
 
 \title{Jinx: Explainable Duplicate Warnings for Pull Requests\\from Coding Agents}
-\author{Harshul Jain \\
-  Independent Researchers \\
-  \texttt{harshuljain1393@gmail.com} \And
-  Saurabh Yergattikar \\
-  Independent Researchers \And
-  Tanya Sah \\
-  Independent Researchers \And
-  Parv Khatri \\
-  Independent Researchers}
+\author{Harshul Jain \\ Independent Researcher \\ \texttt{harshuljain1393@gmail.com} \And
+  Saurabh Yergattikar \\ Independent Researcher \\ \texttt{saurabh.ssy@gmail.com} \AND
+  Tanya Sah \\ Independent Researcher \\ \texttt{tanyasah20@gmail.com} \And
+  Parv Khatri \\ Independent Researcher \\ \texttt{khatriparv@gmail.com}}
 
 \raggedbottom
 \begin{document}
@@ -81,7 +76,7 @@ Figure~\ref{fig:arch} shows the pipeline.
 \textbf{Whole-queue retrieval.} Fetching the diff of every open PR would cost one API call each. Jinx instead lists all open PRs (100 per call), scores every one on text and links, and fetches files only for the 20 best plus any that share a link, then rescores those with the code signals. On the large-repository benchmark the true duplicate is in this shortlist for \hrInShort\% of queries; a run on vLLM's \rtBigQueue{}-PR queue takes \rtBigCalls{} API calls and \rtBigSec{} seconds.
 
 \section{Using Jinx}
-\textbf{GitHub Action.} A repository adds a 15-line workflow that runs the Action (\texttt{uses:} \texttt{ReviewDebtZero/} \texttt{rd0-jinx@v0.1.3}) on the \texttt{pull\_request\_target} event (opened, reopened and synchronize) with the workflow's own token. Jinx reads PR metadata and diffs through the API and never checks out or runs the PR's code, so the trigger's write permission cannot be abused by a fork. It posts one comment (Figure~\ref{fig:action}), edits it when the PR or queue changes, and clears it if no match remains. It never closes, labels or blocks a PR, and if the API fails the job still succeeds so a contributor is never blocked. \texttt{skip-same-author}, on by default, ignores the author's own open PRs, such as stacked or backport series.
+\textbf{GitHub Action.} A repository adds a 15-line workflow that runs the Action (\texttt{uses:} \texttt{ReviewDebtZero/\allowbreak rd0-jinx@v0.1.3}) on the \texttt{pull\_request\_target} event (opened, reopened and synchronize) with the workflow's own token. Jinx reads PR metadata and diffs through the API and never checks out or runs the PR's code, so the trigger's write permission cannot be abused by a fork. It posts one comment (Figure~\ref{fig:action}), edits it when the PR or queue changes, and clears it if no match remains. It never closes, labels or blocks a PR, and if the API fails the job still succeeds so a contributor is never blocked. \texttt{skip-same-author}, on by default, ignores the author's own open PRs, such as stacked or backport series.
 
 \begin{figure*}[t]\centering
 \includegraphics[width=0.85\textwidth]{fig_action_comment.png}
@@ -147,7 +142,7 @@ no links & .68 & .22 & .08\\\bottomrule
 
 \textbf{Signal ablation.} Re-running the replay with each feature group zeroed (Table~\ref{tab:abl}) shows text does most of the ranking alone, while code and links raise it to the full score and also make the top answer confident enough to warn. No single group matches the full model, and removing either links or text costs more than any group adds alone.
 
-\textbf{Operating point.} Jinx ranks well but scores cautiously on this unfamiliar data: at 0.5 it warns on only \hrFlag\% of the duplicates, and at 0.3 on \hrFlagThirty\% with \hrFARThirtyK{} silver-negative warnings. Since duplicates are a small share of all PRs, we recommend the default for a first deployment and lowering it only after reading its comments. openclaw, the largest AIDev repository, is reported apart: Recall@1 \ocROne{} (link rule \ocLinkROne), \ocFARK{} of \ocNeg{} warnings.
+\textbf{Operating point.} Jinx ranks well but scores cautiously on this unfamiliar data: at 0.5 it warns on only \hrFlag\% of the duplicates, and at 0.3 on \hrFlagThirty\% with \hrFARThirtyK{} silver-negative warnings. Since duplicates are a small share of all PRs, we recommend the default for a first deployment and lowering it only after reading its comments. The largest AIDev repository, openclaw, is reported apart: Recall@1 \ocROne{} (link rule \ocLinkROne), \ocFARK{} of \ocNeg{} warnings.
 
 \textbf{Precheck.} Replaying the same queries with only what exists before the PR is opened, Jinx ranks the duplicate first for \hrpreAfterROne{} from the branch diff and commit subject (link rule \hrpreAfterLinkROne), and for \hrpreTaskROne{} from the title and closing issue alone, i.e.\ before any code (CI \hrpreTaskROneLo--\hrpreTaskROneHi; top five \hrpreTaskRFive; link rule \hrpreTaskLinkROne). Without code the scores are low: at 0.5 Jinx warns on only \hrpreTaskFlagHalf\% of these duplicates (\hrpreTaskFARHalfK{} of \hrNeg{} silver negatives), so before coding its output is best read as a short list of open PRs to look at, not a verdict.
 
@@ -172,11 +167,12 @@ In line with the ACL policy on generative AI, we disclose that Jinx's code, the 
 
 \appendix
 \section{Demonstration Walkthrough}
+{\raggedright
 \begin{enumerate}\setlength{\itemsep}{2pt}
 \item \textbf{Install and run (1 min).} \texttt{pip install rd0-jinx}, then \texttt{jinx check new\_pr.json} \texttt{-{}-open-queue open\_prs.jsonl} on the example files in \texttt{packages/rd0-jinx/examples} prints ranked open PRs with their reasons (Figure~\ref{fig:cli}).
 \item \textbf{Precheck (1 min).} On a branch, \texttt{jinx precheck -{}-exit-code} compares the branch diff with the repository's open PRs; \texttt{jinx precheck -{}-no-diff -{}-title "\ldots" -{}-issue 11} does the same before coding.
 \item \textbf{Remove boilerplate (30 s).} \texttt{jinx learn-templates} learns each agent's repeated lines from a corpus of PRs; \texttt{-{}-templates} strips them in \texttt{check} and \texttt{precheck}.
 \item \textbf{Install the Action (1 min).} Add the workflow from the README to a public repository and open a PR that redoes an open PR for the same issue: Jinx posts one comment naming it (Figure~\ref{fig:action}); an unrelated PR gets none.
 \item \textbf{Tune (30 s).} \texttt{threshold: 0.3} trades more caught duplicates for more false alarms (Figure~\ref{fig:threshold}).
-\end{enumerate}
+\end{enumerate}\par}
 \end{document}
