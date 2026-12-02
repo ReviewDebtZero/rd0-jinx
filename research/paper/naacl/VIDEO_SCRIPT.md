@@ -1,3 +1,22 @@
+# NAACL 2027 demo video — final cut
+
+**Final video:** `jinx_demo_final.mp4` (2:28, 1920×1080, narrated, captions burned in). Built by
+`video/build_video.py`; every terminal frame is the real output of `rd0-jinx==0.1.3`
+(`video/terminal_output.json`). The `precheck --exit-code` demo runs on a local branch that redoes
+huggingface/transformers#44110 (`video/pr44110.diff`) against the example open-PR queue.
+
+The narration is a synthetic voice (edge-tts, en-US-ChristopherNeural). To use your own voice, read
+`video/narration_timing.md` — each line is shown as the on-screen caption at the listed time — and
+replace the audio track.
+
+Order: problem (story) → why existing tools miss it → how Jinx works → two checkpoints
+(before: `precheck`; after: GitHub Action / `check`) → setup in three steps → live demo of
+`check`, `precheck --exit-code`, `precheck --no-diff` → the real Action comment → results → try it.
+
+---
+
+# Earlier silent cut (superseded)
+
 # NAACL 2027 demo video — detailed script (2:23, under the 2:30 cap)
 
 Format: story-driven slides (`jinx_demo.pptx`, 8 slides, dark-indigo rd0 theme,
