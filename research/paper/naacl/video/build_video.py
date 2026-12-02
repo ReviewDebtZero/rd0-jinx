@@ -11,9 +11,11 @@ replace the audio with a human voice-over by recording over the same captions.
 import argparse
 import asyncio
 import json
+import os
 import re
 import shutil
 import subprocess
+import sys
 import textwrap
 from pathlib import Path
 
@@ -355,8 +357,12 @@ def make_demo_repo(work: Path) -> Path:
             continue
         pre[ln] = l[1:]
         ln += 1
-    repo = work / "demo-repo"
-    shutil.rmtree(repo, ignore_errors=True)
+    repo, marker = work / "demo-repo", work / "demo-repo.generated"
+    if repo.exists():
+        if not marker.exists():
+            sys.exit(f"{repo} exists and was not made by this script; remove it or pick another --work")
+        shutil.rmtree(repo)
+    marker.touch()
     f = repo / "src/transformers/models/tvp/modeling_tvp.py"
     f.parent.mkdir(parents=True)
     f.write_text("\n".join(pre.get(i, f"# line {i}") for i in range(1, max(pre) + 1)) + "\n")
@@ -536,9 +542,10 @@ def main():
     ap.add_argument("--work", default=str(Path.home() / "video_build/work"))
     ap.add_argument("--out", default=str(NAACL / "jinx_demo_final.mp4"))
     a = ap.parse_args()
-    work = Path(a.work)
+    work = Path(a.work).resolve()
     work.mkdir(parents=True, exist_ok=True)
-    segs = segments(terminal_runs(a.jinx, work))
+    jinx = str(Path(a.jinx).resolve()) if os.sep in a.jinx else a.jinx
+    segs = segments(terminal_runs(jinx, work))
     clips, script, t = [], [], 0.0
     k = 0
     for si, (ims, sents) in enumerate(segs):
