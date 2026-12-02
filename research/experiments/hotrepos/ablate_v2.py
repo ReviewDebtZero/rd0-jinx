@@ -92,9 +92,9 @@ def run(repo):
 if __name__ == "__main__":
     out_path = H / "ablate_signals_v2.json"
     allout = json.loads(out_path.read_text()) if out_path.exists() else {}
-    for repo in REPOS:
-        if repo in allout:
+    for s in REPOS:
+        if s in allout:
             continue
-        allout[repo] = run(repo)
+        allout[s] = run(s.replace("__", "/"))
         out_path.write_text(json.dumps(allout))
     print("DONE")
