@@ -7,9 +7,16 @@ replace the audio with a human voice-over by recording over the same captions.
     python -m venv venv && venv/bin/pip install rd0-jinx==0.1.3 edge-tts pillow
     venv/bin/python build_video.py --jinx venv/bin/jinx
 """
-import argparse, asyncio, json, os, re, shutil, subprocess, textwrap
+import argparse
+import asyncio
+import json
+import re
+import shutil
+import subprocess
+import textwrap
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 NAACL = HERE.parent
@@ -21,7 +28,7 @@ F = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 M = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf"
 MB = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf"
-font = lambda p, s: ImageFont.truetype(p, s)
+font = ImageFont.truetype
 VOICE, RATE = "en-US-ChristopherNeural", "+16%"
 
 
@@ -295,7 +302,7 @@ def caption(im, text):
 
 # ---------- real terminal output ----------
 def sh(cmd, cwd):
-    p = subprocess.run(cmd, cwd=cwd, shell=True, capture_output=True, text=True)
+    p = subprocess.run(cmd, check=False, cwd=cwd, shell=True, capture_output=True, text=True)
     return p.stdout + p.stderr, p.returncode
 
 
