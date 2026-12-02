@@ -542,9 +542,10 @@ def main():
     ap.add_argument("--work", default=str(Path.home() / "video_build/work"))
     ap.add_argument("--out", default=str(NAACL / "jinx_demo_final.mp4"))
     a = ap.parse_args()
-    work = Path(a.work).resolve()
+    work = Path(a.work).expanduser().resolve()
     work.mkdir(parents=True, exist_ok=True)
-    jinx = str(Path(a.jinx).resolve()) if os.sep in a.jinx else a.jinx
+    jinx = os.path.expanduser(a.jinx)
+    jinx = str(Path(jinx).resolve()) if os.sep in jinx else jinx
     segs = segments(terminal_runs(jinx, work))
     clips, script, t = [], [], 0.0
     k = 0
