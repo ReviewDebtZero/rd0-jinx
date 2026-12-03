@@ -416,8 +416,8 @@ def segments(t):
         (
             s_image("The collision", img / "duplicate_collision_dark.png", "the story"),
             [
-                "Bolt and Patch pick the same task, and open near-identical pull requests.",
-                "With eight thousand open pull requests, a maintainer reviews both before anyone notices.",
+                "Bolt and Patch pick the same task. Neither checks what is already open.",
+                "Nothing warns the maintainer, so they review the same change twice.",
             ],
         ),
         (
