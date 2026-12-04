@@ -622,10 +622,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tts-python", default=str(Path.home() / "video_build/kvenv/bin/python"))
     ap.add_argument("--work", default=str(Path.home() / "video_build/work"))
-    ap.add_argument("--out", default=str(NAACL / "jinx_demo_final.mp4"))
+    ap.add_argument("--out", help="default: jinx_demo_final.mp4 (--voice), _muted (--pace-wpm), _tts (TTS)")
     ap.add_argument("--voice", help="dir with voice.wav + voice_timing.json from human/human_voice.py")
     ap.add_argument("--pace-wpm", type=float, help="silent read-along cut at this speaking rate, no TTS")
     a = ap.parse_args()
+    suffix = "" if a.voice else "_muted" if a.pace_wpm else "_tts"
+    a.out = a.out or str(NAACL / f"jinx_demo_final{suffix}.mp4")
     work = Path(a.work).expanduser().resolve()
     work.mkdir(parents=True, exist_ok=True)
     segs = segments(live_demo())
