@@ -6,7 +6,7 @@
 | Paper PDF | `research/paper/naacl/main.pdf` (ACL format, 7 pages: 5 main + limitations/ethics + references) |
 | Abstract (paste into OpenReview) | `research/paper/naacl/abstract.txt` |
 | Demo video (≤2:30) | `research/paper/naacl/jinx_demo_final.mp4` (2:28, 1920×1080, H.264/AAC, presenter narration, captions burned in) |
-| Video link | https://drive.google.com/file/d/1tmFgqIymPChamtY_97sn7B7a9pKOZYUo/view (Google Drive, anyone with the link can view; also in the paper's Availability paragraph and the README) |
+| Video link | https://drive.google.com/file/d/1tmFgqIymPChamtY_97sn7B7a9pKOZYUo/view (Google Drive, anyone with the link can view; also in the README) |
 | Video, permanent copy | https://github.com/ReviewDebtZero/rd0-jinx/blob/main/research/paper/naacl/jinx_demo_final.mp4 |
 | Code | https://github.com/ReviewDebtZero/rd0-jinx (MIT) |
 | Package | `pip install rd0-jinx` — https://pypi.org/project/rd0-jinx/ (v0.1.4) |
