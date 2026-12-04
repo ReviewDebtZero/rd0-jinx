@@ -212,7 +212,7 @@ def s_moments():
 
 WORKFLOW = """name: jinx
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
 permissions:
   contents: read
@@ -445,47 +445,46 @@ def segments(t):
             s_title(),
             [
                 say(
-                    "Good morning everyone. I'm Harshul Jain, and with Saurabh Yergattikar, Tanya Sah and Parv Khatri, I'll show you Jinx:"
+                    "Good morning everyone. I'm Harshul Jain, and together with Saurabh Yergattikar, Tanya Sah and Parv Khatri, we would like to present Jinx,"
                 ),
                 "a tool that warns you when a new pull request duplicates one that's already open.",
             ],
         ),
         (
             s_image("The problem", img / "agents_pick_dark.png", "the story"),
-            ["Coding agents now open hundreds of thousands of pull requests. Meet Bolt, Patch and Nova."],
+            [
+                "Today, coding agents open hundreds of thousands of pull requests. Meet three of them: Bolt, Patch and Nova."
+            ],
         ),
         (
             s_image("The collision", collision_art(img / "duplicate_collision_dark.png"), "the story"),
             [
-                "Bolt and Patch pick two differently worded issues that need the same change.",
-                "Neither checks what's open, so both open near-identical pull requests.",
-                "Nothing warns the maintainer, who reviews the same change twice.",
+                "Bolt and Patch pick two issues that are worded differently, but need the same change.",
+                "Neither checks what's already open, so both open nearly identical pull requests.",
+                "And nothing warns the maintainer, who ends up reviewing the same change twice.",
             ],
         ),
         (
             s_existing(),
             [
-                "Why don't today's tools catch this?",
-                "Link rules need both pull requests to cite the same issue.",
+                "So why don't today's tools catch this?",
+                "Link rules only work when both pull requests cite the same issue.",
                 "Text bots raise false alarms on agent boilerplate.",
-                say(
-                    "LLM bots send pull requests to a paid API, and research detectors like INTRUDE aren't packaged."
-                ),
+                "And LLM bots send your pull requests to a paid API.",
             ],
         ),
         (
             s_how(),
             [
                 "That's where Jinx comes in.",
-                "It strips agent boilerplate, compares text, code, links and timing with every open pull request, and explains each warning.",
-                "Even LLM judges didn't significantly beat it.",
+                "It strips out agent boilerplate, compares the text, code, links and timing with every open pull request, and explains each warning.",
             ],
         ),
         (
             s_moments(),
             [
                 say(
-                    "It runs at two checkpoints. Before: an agent runs precheck before coding or opening its pull request."
+                    "Jinx runs at two checkpoints. Before: an agent runs precheck before coding, or before opening a pull request."
                 ),
                 "After: our GitHub Action comments on every new or updated pull request.",
             ],
@@ -493,9 +492,9 @@ def segments(t):
         (
             [s_setup(1), s_setup(2), s_setup(3)],
             [
-                say("Setup takes three steps: pip install rd0-jinx,"),
+                say("Setting it up takes three steps: pip install rd0-jinx,"),
                 "add one workflow file, with no API key,",
-                say("and one line in AGENTS.md."),
+                say("and add one line to AGENTS.md."),
             ],
         ),
         (
@@ -506,8 +505,8 @@ def segments(t):
                 note="example from the training data",
             ),
             [
-                "Here's real output, on a training example.",
-                "Among nineteen open pull requests, Jinx flags the duplicate and says why.",
+                "Let's look at some real output, on a training example.",
+                "Out of nineteen open pull requests, Jinx flags the duplicate and tells us why.",
             ],
         ),
         (
@@ -524,8 +523,10 @@ def segments(t):
                 note="no issue or PR link",
             ),
             [
-                "Back to our story: a branch with the same change, but no shared issue or link, so a link rule stays silent.",
-                say("precheck still flags it from the code, and exits with code one, so the agent can stop."),
+                "Now, back to our story. This branch makes the same change, but shares no issue or link, so a link rule stays silent.",
+                say(
+                    "But precheck still flags it from the code, and exits with code one, so the agent can stop."
+                ),
             ],
         ),
         (
@@ -542,28 +543,28 @@ def segments(t):
                 note="a reading list, not a verdict",
             ),
             [
-                say("Before any code, precheck has just a title."),
-                "Scores are low, so treat it as a reading list, with the right pull request on top.",
+                say("Even before any code exists, precheck can work from just a title."),
+                "The scores are low, so treat it as a reading list. Here, the right pull request is on top.",
             ],
         ),
         (
             s_comment(),
             [
-                "On GitHub, the Action posts one comment.",
-                "It never runs the code or closes anything. The maintainer decides.",
+                "On GitHub, the Action posts one comment, like this.",
+                "It never runs the code or closes anything; the maintainer decides.",
             ],
         ),
         (
             s_results(),
             [
-                "On 341 duplicates from eight large repositories, mostly human-written,",
+                "So, does it work? On 341 duplicates from eight large repositories, mostly human-written,",
                 "Jinx ranks the right one first 72 percent of the time, seven points above a link rule.",
-                say("From the branch alone, precheck gets it first two times in three."),
+                say("From the branch alone, precheck finds it first two times out of three."),
                 "On small agent queues, the link rule is slightly ahead, with fewer false alarms.",
-                "By default, Jinx warns on 3 in 10 duplicates, and 1 in 200 other pull requests. No user study yet.",
+                "By default, Jinx warns on 3 in 10 duplicates, and on 1 in 200 other pull requests. We haven't run a user study yet.",
             ],
         ),
-        (s_end(), ["Stop reviewing the same change twice. Thank you."]),
+        (s_end(), ["Jinx is free and open source. Let's stop reviewing the same change twice. Thank you."]),
     ]
 
 
