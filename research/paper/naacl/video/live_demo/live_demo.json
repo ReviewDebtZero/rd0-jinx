@@ -1,0 +1,34 @@
+{
+ "issue49": {
+  "number": 49,
+  "title": "README: does the Action upload our PR text or code anywhere?",
+  "url": "https://github.com/ReviewDebtZero/rd0-jinx/issues/49"
+ },
+ "issue50": {
+  "number": 50,
+  "title": "Document which data leaves the GitHub runner",
+  "url": "https://github.com/ReviewDebtZero/rd0-jinx/issues/50"
+ },
+ "pr51": {
+  "number": 51,
+  "title": "docs: add a Privacy section to the README",
+  "body": "## Summary\nAdds a short Privacy section to the README: Jinx runs in the user's own CI job, reads PR text and diffs with the workflow token, sends nothing to a third-party service, and never runs PR code.\n\nFixes #49\n\n(\"Bolt\" in the NAACL demo video; this PR will be closed after recording.)\n\nLink to Devin session: https://app.devin.ai/sessions/6e0e6df082b54d9182551585ebf6e296\nOpen in Devin Desktop: https://app.devin.ai/desktop/session/6e0e6df082b54d9182551585ebf6e296?variant=devin\nRequested by: @harshuljain13\n<!-- devin-review-badge-begin -->\n\n---\n\n\ud83d\udfe2 Devin Review found nothing to fix \u00b7 [View findings](https://app.devin.ai/review/reviewdebtzero/rd0-jinx/pull/51)\n\n<a href=\"https://app.devin.ai/review/reviewdebtzero/rd0-jinx/pull/51\" target=\"_blank\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://static.devin.ai/assets/gh-devin-review-dark.svg?v=4\"><img src=\"https://static.devin.ai/assets/gh-devin-review-light.svg?v=4\" alt=\"Devin Review\"></picture></a><!-- devin-review-badge-end -->",
+  "url": "https://github.com/ReviewDebtZero/rd0-jinx/pull/51",
+  "head": "demo/bolt-privacy-docs",
+  "sha": "96d9673"
+ },
+ "pr52": {
+  "number": 52,
+  "title": "docs: add Privacy section to the README",
+  "body": "## Summary\nAdds a Privacy section to the README: Jinx runs in your own CI job, reads PR text and diffs with the workflow token, sends nothing to a third-party service, and never runs PR code.\n\nFixes #50\n\n(\"Patch\" in the NAACL demo video; this PR will be closed after recording.)\n\nLink to Devin session: https://app.devin.ai/sessions/6e0e6df082b54d9182551585ebf6e296\nOpen in Devin Desktop: https://app.devin.ai/desktop/session/6e0e6df082b54d9182551585ebf6e296?variant=devin\nRequested by: @harshuljain13\n<!-- devin-review-badge-begin -->\n\n---\n\n\ud83d\udfe2 Devin Review found nothing to fix \u00b7 [View findings](https://app.devin.ai/review/reviewdebtzero/rd0-jinx/pull/52)\n\n<a href=\"https://app.devin.ai/review/reviewdebtzero/rd0-jinx/pull/52\" target=\"_blank\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://static.devin.ai/assets/gh-devin-review-dark.svg?v=4\"><img src=\"https://static.devin.ai/assets/gh-devin-review-light.svg?v=4\" alt=\"Devin Review\"></picture></a><!-- devin-review-badge-end -->",
+  "url": "https://github.com/ReviewDebtZero/rd0-jinx/pull/52",
+  "head": "demo/patch-data-docs",
+  "sha": "bcb1034"
+ },
+ "comment": {
+  "url": "https://github.com/ReviewDebtZero/rd0-jinx/pull/52#issuecomment-7408283478",
+  "body": "<!-- rd0_jinx:v1 -->\n**Jinx:** this PR may duplicate 1 open PR(s).\n\n- #51 (score 1.00): shares 1 of 1 changed files \\(README.md\\); 100% of changed line ranges overlap; similar title/description after removing agent template text \\(0.92\\); same author \\(possible re-opened or replacement PR\\)\n\n_Automated hint, not a decision. A maintainer should confirm before closing anything._",
+  "updated_at": "2026-12-04T10:08:00Z"
+ },
+ "precheck_rc": 1
+}
