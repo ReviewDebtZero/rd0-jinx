@@ -445,9 +445,9 @@ def segments(t):
             s_title(),
             [
                 say(
-                    "Good morning everyone. I'm Harshul Jain, with Saurabh Yergattikar, Tanya Sah and Parv Khatri."
+                    "Good morning everyone. I'm Harshul Jain, and with Saurabh Yergattikar, Tanya Sah and Parv Khatri, I'll show you Jinx:"
                 ),
-                "Jinx warns you when a new pull request repeats open work.",
+                "a tool that warns you when a new pull request duplicates one that's already open.",
             ],
         ),
         (
@@ -469,7 +469,7 @@ def segments(t):
                 "Link rules need both pull requests to cite the same issue.",
                 "Text bots raise false alarms on agent boilerplate.",
                 say(
-                    "LLM bots send your pull requests to a paid API, and research detectors like INTRUDE aren't packaged."
+                    "LLM bots send pull requests to a paid API, and research detectors like INTRUDE aren't packaged."
                 ),
             ],
         ),
@@ -507,7 +507,7 @@ def segments(t):
             ),
             [
                 "Here's real output, on a training example.",
-                "Out of nineteen open pull requests, Jinx flags the duplicate, and says why.",
+                "Among nineteen open pull requests, Jinx flags the duplicate and says why.",
             ],
         ),
         (
@@ -524,10 +524,8 @@ def segments(t):
                 note="no issue or PR link",
             ),
             [
-                "Now back to our story: a branch with the same change, but no shared issue or link, so a link rule stays silent.",
-                say(
-                    "precheck still flags it, mostly from the code, and exits with code one, so the agent can stop."
-                ),
+                "Back to our story: a branch with the same change, but no shared issue or link, so a link rule stays silent.",
+                say("precheck still flags it from the code, and exits with code one, so the agent can stop."),
             ],
         ),
         (
@@ -622,7 +620,7 @@ def main():
     frames, script, wavs, t, k = [], [], [], 0.0, 0
     for si, (ims, pairs, meta) in enumerate(slides):
         wav = work / f"{meta['id']}.wav"
-        total = dur(wav) + (0.9 if si == len(slides) - 1 else 0.35)
+        total = dur(wav) + (0.6 if si == len(slides) - 1 else 0.3)
         words = json.loads((work / f"{meta['id']}.json").read_text())
         starts = piece_starts([sp for _, sp in pairs], words) + [total]
         for j, (im, (cap, _)) in enumerate(zip(ims, pairs)):
