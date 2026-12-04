@@ -36,6 +36,25 @@ def test_action_posts_comment():
     assert body and "#1" in body and gh.posted[0][0] == "POST"
 
 
+def test_read_only_token_still_returns_body(capsys):
+    import urllib.error
+
+    def pr(n, t):
+        return {"number": n, "title": t, "body": "Fixes #9", "user": {"login": f"u{n}"}}
+
+    files = {
+        n: [{"filename": "auth.py", "patch": "@@ -1,3 +1,4 @@\n+TIMEOUT = 3600 # seconds"}] for n in (1, 2)
+    }
+    gh = FakeGH([pr(1, "Fix timeout")], files)
+
+    def denied(method, path, body=None):
+        raise urllib.error.HTTPError(path, 403, "Resource not accessible by integration", {}, None)
+
+    gh.call = denied
+    body = action.run({"pull_request": pr(2, "Fix session timeout")}, gh, None, 50, 3)
+    assert body and "#1" in body and "read-only token" in capsys.readouterr().out
+
+
 def test_pages_stops_after_short_page():
     gh = action.GitHub("t", "o/r")
     calls = []

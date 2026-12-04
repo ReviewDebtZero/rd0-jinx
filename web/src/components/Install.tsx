@@ -52,8 +52,9 @@ export function Install() {
             </pre>
           </Frame>
           <p className="mt-3 text-[13px] leading-relaxed text-fg-faint">
-            <code className="text-fg-dim">pull_request_target</code> is safe here: Jinx reads PR data
-            through the GitHub API and never checks out or runs the PR&rsquo;s code.
+            Jinx reads PR data through the GitHub API and never checks out or runs the PR&rsquo;s code.
+            On PRs from forks, <code className="text-fg-dim">pull_request</code> gets a read-only token, so
+            Jinx cannot comment there; the job still passes.
           </p>
         </div>
 

@@ -1,7 +1,7 @@
 # Example workflow for a repository that wants Jinx comments on new PRs.
 name: jinx
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
 permissions:
   contents: read

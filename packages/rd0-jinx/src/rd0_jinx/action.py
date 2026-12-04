@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 
 from .pr import PR
@@ -49,6 +50,18 @@ class GitHub:
                 break
             page += 1
         return out[:limit]
+
+
+def _write(gh: GitHub, method: str, path: str, body: dict) -> None:
+    """Post or edit the comment; a read-only token (fork PRs under `pull_request`) only gets a warning."""
+    try:
+        gh.call(method, path, body)
+    except urllib.error.HTTPError as e:
+        if e.code != 403:
+            raise
+        print(
+            "::warning::rd0_jinx: this token cannot comment here (fork PRs get a read-only token); see the job summary"
+        )
 
 
 def pr_from_api(gh: GitHub, d: dict) -> PR:
@@ -145,13 +158,13 @@ def run(
     old = [c for c in gh.pages(f"/issues/{num}/comments", 300) if MARKER in (c.get("body") or "")]
     if not hit:
         if old and CLEARED not in old[0]["body"]:
-            gh.call("PATCH", f"/issues/comments/{old[0]['id']}", {"body": f"{MARKER}\n{CLEARED}"})
+            _write(gh, "PATCH", f"/issues/comments/{old[0]['id']}", {"body": f"{MARKER}\n{CLEARED}"})
         return None
     body = render(new, matches, thr, "" if same_repo else queue_gh.repo)
     if old:
-        gh.call("PATCH", f"/issues/comments/{old[0]['id']}", {"body": body})
+        _write(gh, "PATCH", f"/issues/comments/{old[0]['id']}", {"body": body})
     else:
-        gh.call("POST", f"/issues/{num}/comments", {"body": body})
+        _write(gh, "POST", f"/issues/{num}/comments", {"body": body})
     return body
 
 
@@ -181,6 +194,9 @@ def main() -> int:
         print(f"::warning::rd0_jinx: skipped, {type(e).__name__}: {str(e)[:200]}")
         return 0
     print(body or "rd0_jinx: no likely duplicates")
+    if body and os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
+            fh.write(body + "\n")
     return 0
 
 
