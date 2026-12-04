@@ -95,7 +95,7 @@ for m in det.rank(new, queue, top=3):
 ## As a GitHub Action
 
 ```yaml
-- uses: ReviewDebtZero/rd0-jinx@v0.1.3
+- uses: ReviewDebtZero/rd0-jinx@v0.1.4
   with:
     threshold: ""        # empty = bundled default (0.5)
     max-open-prs: "10000"  # open PRs listed and scored on text and links

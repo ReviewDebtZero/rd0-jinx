@@ -89,7 +89,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: ReviewDebtZero/rd0-jinx@v0.1.3
+      - uses: ReviewDebtZero/rd0-jinx@v0.1.4
 ```
 
 That's it. Jinx posts one comment when a PR is opened, reopened or updated, and edits it on later runs. It uses the `pull_request` trigger

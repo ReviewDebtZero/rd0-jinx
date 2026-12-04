@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.4 (2026-12-04)
+
+- Workflow and docs: the Action runs on `pull_request` (opened, reopened, synchronize), because GitHub now
+  blocks `pull_request_target` on public repositories by default.
+- Action: on fork PRs, where the token is read-only, a 403 on the comment prints a clear warning and the job
+  still passes. Scoring is unchanged from v0.1.3.
+- `rd0_jinx.__version__` is read from the installed package, so it matches the release (it said 0.1.2 in v0.1.3).
+
 ## v0.1.2 (2026-11-29)
 
 - Action: the whole open queue is compared, not just the 200 most recent PRs. Every open PR (up to
