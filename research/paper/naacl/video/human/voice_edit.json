@@ -27,7 +27,7 @@
   [[[[381, 392]], "On 341 duplicates from eight large repositories, mostly human-written,"],
    [[[393, 408]], "Jinx ranks the right one first 72% of the time, seven points above the link rule."],
    [[[409, 418]], "On small agent queues, the link rule is slightly ahead."],
-   [[[419, 438]], "By default, Jinx warns on 3 in 10 duplicates and 1 in 200 other pull requests. No user study yet."]],
+   [[[419, 434]], "By default, Jinx warns on 3 in 10 duplicates and 1 in 200 other pull requests."]],
   [[[[439, 453]], "Jinx is free and open source. Let's stop reviewing the same change twice. Thank you."]]
  ]
 }
