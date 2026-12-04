@@ -13,6 +13,7 @@
   <a href="https://pypi.org/project/rd0-jinx/"><img alt="PyPI" src="https://img.shields.io/pypi/v/rd0-jinx?color=3775a9&logo=pypi&logoColor=white"></a>
   <img alt="CPU only" src="https://img.shields.io/badge/runs%20on-CPU%20only-0d9488">
   <img alt="No API key" src="https://img.shields.io/badge/API%20key-not%20needed-4f46e5">
+  <a href="https://drive.google.com/file/d/1tmFgqIymPChamtY_97sn7B7a9pKOZYUo/view"><img alt="Demo video (2:28)" src="https://img.shields.io/badge/demo%20video-2%3A28-dc2626?logo=googledrive&logoColor=white"></a>
   <a href="action.yml"><img alt="GitHub Action" src="https://img.shields.io/badge/GitHub%20Action-ready-2088ff?logo=githubactions&logoColor=white"></a>
   <a href="https://huggingface.co/datasets/hao-li/AIDev"><img alt="Benchmark: AIDev" src="https://img.shields.io/badge/benchmark-AIDev%20(CC%20BY%204.0)-ffb000?logo=huggingface&logoColor=black"></a>
 </p>

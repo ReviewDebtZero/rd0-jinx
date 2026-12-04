@@ -6,7 +6,7 @@
 | Paper PDF | `research/paper/naacl/main.pdf` (ACL format, 7 pages: 5 main + limitations/ethics + references) |
 | Abstract (paste into OpenReview) | `research/paper/naacl/abstract.txt` |
 | Demo video (≤2:30) | `research/paper/naacl/jinx_demo_final.mp4` (2:28, 1920×1080, H.264/AAC, presenter narration, captions burned in) |
-| Video link | upload the MP4 to YouTube as *Unlisted*, then paste the link here and in the paper's Availability paragraph |
+| Video link | https://drive.google.com/file/d/1tmFgqIymPChamtY_97sn7B7a9pKOZYUo/view (Google Drive, anyone with the link can view; also in the paper's Availability paragraph and the README) |
 | Code | https://github.com/ReviewDebtZero/rd0-jinx (MIT) |
 | Package | `pip install rd0-jinx` — https://pypi.org/project/rd0-jinx/ (v0.1.3) |
 | Archive | DOI 10.5281/zenodo.24715749 (v0.1.3) |
@@ -25,10 +25,9 @@ Confirm each ID resolves at `https://openreview.net/profile?id=<ID>` while signe
 
 ## Steps
 
-1. Upload `jinx_demo_final.mp4` to YouTube (Unlisted) and copy the link.
-2. Add the link to the paper's Availability paragraph (`main.tex`, §Availability) and to the README, then rebuild: `latexmk -pdf -interaction=nonstopmode main.tex`.
-3. On OpenReview, create the submission: title, `abstract.txt`, authors above, `main.pdf`, video link, code link.
-4. Check the venue's anonymity policy before submitting; the PDF is currently camera-ready style with author names and emails. If the track is anonymous, rebuild with the anonymous option first.
+1. If the video changes, re-upload it to the same Drive file so the link stays valid.
+2. On OpenReview, create the submission: title, `abstract.txt`, authors above, `main.pdf`, video link, code link.
+3. Check the venue's anonymity policy before submitting; the PDF is currently camera-ready style with author names and emails. If the track is anonymous, rebuild with the anonymous option first.
 
 ## Reproducing the artifacts
 
