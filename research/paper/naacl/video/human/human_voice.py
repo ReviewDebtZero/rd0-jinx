@@ -28,7 +28,9 @@ def main():
     edit = json.loads((HERE / "voice_edit.json").read_text())["slides"]
     with wave.open(a.recording) as w:
         sr = w.getframerate()
+        assert w.getsampwidth() == 2, "expects 16-bit PCM"
         x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32)
+        x = x.reshape(-1, w.getnchannels()).mean(axis=1)
     chunks, timing, t = [], [], 0.25
     chunks.append(np.zeros(int(0.25 * sr), np.float32))
     for slide in edit:
