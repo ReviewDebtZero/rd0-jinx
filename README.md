@@ -129,6 +129,12 @@ replayed against only the PRs open at that moment. False alarms per 100 PRs with
 - Tested on historical data plus a live run on this repo; no outside maintainer has deployed it.
 - An optional LLM check on Jinx's top five cuts false alarms from 1.7 to 0.8; Jinx doesn't include one.
 
+## Privacy
+
+Jinx runs inside your own CI job. It reads PR titles, descriptions and diffs through the GitHub API with
+the workflow token and sends nothing to a third-party service. The optional MiniLM embedding model runs
+locally on the runner, and Jinx never checks out or runs PR code.
+
 ## How it works
 
 ```mermaid
