@@ -16,7 +16,7 @@ export const AGENTS = ["Copilot", "Codex", "Devin", "Claude Code", "Cursor", "Ju
 export const ACTION_YAML = `name: jinx
 on:
   pull_request:
-    types: [opened, reopened, synchronize]
+    types: [opened, reopened, synchronize, edited]
 permissions:
   contents: read
   pull-requests: write
