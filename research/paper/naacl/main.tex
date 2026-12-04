@@ -32,7 +32,7 @@ Coding agents open many pull requests (PRs), and some redo work that is already 
 \end{abstract}
 
 \section{Introduction}
-AI coding agents now open hundreds of thousands of PRs on GitHub~\cite{li2026aidev}, and duplicated work is a leading reason why their PRs are not merged~\cite{ehsani2026fail,alam2026unmerged}. Duplicates arise when several agents, or an agent and a person, pick up the same issue, or when an agent opens a new PR instead of updating its old one. Busy repositories have thousands of open PRs (vLLM had over 8{,}000), so a maintainer often reviews a PR before noticing that an earlier one already does the same thing.
+AI coding agents now open hundreds of thousands of PRs on GitHub~\cite{li2026aidev}, and work already done by another PR is a common reason their PRs are not merged~\cite{ehsani2026fail,alam2026unmerged}. Duplicates arise when several agents, or an agent and a person, pick up the same issue, or when an agent opens a new PR instead of updating its old one. Busy repositories have thousands of open PRs (vLLM had over 8{,}000), so a maintainer often reviews a PR before noticing that an earlier one already does the same thing.
 
 Detecting this is a language problem as much as a code problem. Two PRs that solve the same task are described in different words, while unrelated agent PRs look alike because agents fill descriptions with the same checklists and ``Generated with \ldots'' footers. Plain text similarity therefore both misses duplicates and raises false alarms, and a warning that a maintainer cannot check quickly is ignored.
 
