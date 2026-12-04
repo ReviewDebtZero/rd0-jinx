@@ -12,7 +12,7 @@ import numpy as np
 import soundfile as sf
 from kokoro import KPipeline
 
-VOICE, SPEED, SR = "am_michael", 1.3, 24000
+VOICE, SPEED, SR = "am_michael", 1.38, 24000
 
 
 def main():

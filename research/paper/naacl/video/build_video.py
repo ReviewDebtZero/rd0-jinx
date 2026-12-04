@@ -6,17 +6,14 @@ its word timestamps place the captions. Record a human voice-over over the same 
 
     python -m venv venv && venv/bin/pip install rd0-jinx==0.1.3 pillow
     python -m venv kvenv && kvenv/bin/pip install "kokoro>=0.9.4" soundfile
-    venv/bin/python build_video.py --jinx venv/bin/jinx --tts-python kvenv/bin/python
+    venv/bin/python build_video.py --tts-python kvenv/bin/python
 """
 
 import argparse
 import hashlib
 import json
-import os
 import re
-import shutil
 import subprocess
-import sys
 import tempfile
 import textwrap
 from pathlib import Path
@@ -25,7 +22,6 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 NAACL = HERE.parent
-EXAMPLES = NAACL.parents[2] / "packages/rd0-jinx/examples"
 W, H = 1920, 1080
 BG0, BG1, DOT = (11, 16, 35), (21, 26, 61), (42, 49, 104)
 TITLE, TEAL, INDIGO, TXT, MUTED, RED = (
@@ -178,9 +174,6 @@ def s_how():
     for x0, x1, y in [(400, 460, 460), (720, 790, 460), (1240, 1310, 460), (1530, 1590, 460)]:
         d.line([(x0 + 4, y), (x1 - 8, y)], fill=TEAL, width=5)
         d.polygon([(x1 - 4, y), (x1 - 18, y - 10), (x1 - 18, y + 10)], fill=TEAL)
-    centered(
-        d, W / 2, 845, "GPU re-rankers and LLM judges: no significant gain (paper, §5.1)", font(F, 32), TEAL
-    )
     return im
 
 
@@ -299,12 +292,51 @@ def s_terminal(title, step, blocks, note=None):
     return im
 
 
-def s_comment():
-    im = frame("After: the comment on GitHub", "GitHub Action")
-    paste_fit(im, NAACL / "fig_action_comment.png", (90, 230), W - 180, 520)
+def s_stats():
+    im = frame("How often does this happen?", "8 large open-source repos")
     d = ImageDraw.Draw(im)
-    note = "Jinx's own repo, with skip-same-author off so a demo PR by the same author is compared"
-    centered(d, W / 2, 785, note, font(F, 34), TXT)
+    cards = [
+        ("1,862", "PRs closed as duplicate", "or superseded", "Apr\u2013Nov 2026"),
+        ("49%", "flagged more than", "a day later", "(341-pair sample)"),
+        ("1 in 5", "flagged more than", "a week later", "(341-pair sample)"),
+    ]
+    for i, (big, a, b, c) in enumerate(cards):
+        x = 90 + i * 590
+        box(d, [x, 200, x + 550, 640])
+        centered(d, x + 275, 235, big, font(FB, 110), TEAL)
+        for k, s in enumerate([a, b, c]):
+            centered(d, x + 275, 420 + k * 56, s, font(F if k < 2 else F, 36), TXT if k < 2 else MUTED)
+    note = (
+        "vLLM, SGLang, PyTorch, Next.js, VS Code, Home Assistant, Codex, n8n \u00b7 mostly human-written PRs"
+    )
+    centered(d, W / 2, 700, note, font(F, 32), MUTED)
+    return im
+
+
+def s_issues(L):
+    im = frame("Live demo: two issues, one fix", "ReviewDebtZero/rd0-jinx")
+    d = ImageDraw.Draw(im)
+    for i, (who, key) in enumerate([("Bolt picks", "issue49"), ("Patch picks", "issue50")]):
+        x = 90 + i * 885
+        box(d, [x, 190, x + 855, 520])
+        d.text((x + 40, 215), who, font=font(FB, 34), fill=MUTED)
+        d.text((x + 40, 270), f"#{L[key]['number']}", font=font(FB, 60), fill=TEAL)
+        for k, ln in enumerate(textwrap.wrap(L[key]["title"], 34)):
+            d.text((x + 40, 360 + k * 56), ln, font=font(F, 42), fill=TITLE)
+    box(d, [90, 560, W - 90, 840], outline=(55, 60, 110))
+    centered(d, W / 2, 590, "Same fix: a Privacy section in README.md", font(FB, 44), TITLE)
+    pr = L["pr51"]
+    centered(d, W / 2, 680, f"Bolt has opened PR #{pr['number']}: {pr['title']}", font(F, 38), TXT)
+    centered(d, W / 2, 750, "it says \u201cFixes #49\u201d; Patch's change will cite #50", font(F, 36), MUTED)
+    return im
+
+
+def s_comment():
+    im = frame("After: the Jinx GitHub Action comments", "PR #52, opened by Patch")
+    paste_fit(im, HERE / "live_demo/comment_pr52.png", (90, 220), W - 180, 540)
+    d = ImageDraw.Draw(im)
+    note = "Both demo PRs come from one account, so Jinx also notes \u201csame author\u201d"
+    centered(d, W / 2, 790, note, font(F, 34), MUTED)
     return im
 
 
@@ -368,66 +400,17 @@ def caption(im, text):
 
 
 # ---------- real terminal output ----------
-def sh(cmd, cwd):
-    p = subprocess.run(cmd, check=False, cwd=cwd, shell=True, capture_output=True, text=True)
-    return p.stdout + p.stderr, p.returncode
-
-
-def make_demo_repo(work: Path) -> Path:
-    """A branch that redoes huggingface/transformers#44110 (an open PR in the example queue)."""
-    diff = (HERE / "pr44110.diff").read_text().splitlines()
-    pre, ln = {}, None
-    for l in diff:
-        m = re.match(r"@@ -(\d+)", l)
-        if m:
-            ln = int(m.group(1))
-            continue
-        if ln is None or l.startswith(("diff ", "index ", "--- ", "+++ ", "+", "\\")):
-            continue
-        pre[ln] = l[1:]
-        ln += 1
-    repo, marker = work / "demo-repo", work / "demo-repo.generated"
-    if repo.exists():
-        if not marker.exists():
-            sys.exit(f"{repo} exists and was not made by this script; remove it or pick another --work")
-        shutil.rmtree(repo)
-    marker.touch()
-    f = repo / "src/transformers/models/tvp/modeling_tvp.py"
-    f.parent.mkdir(parents=True)
-    f.write_text("\n".join(pre.get(i, f"# line {i}") for i in range(1, max(pre) + 1)) + "\n")
-    g = "git -c user.name=demo -c user.email=demo@example.com"
-    for c in [
-        "git init -q -b main",
-        "git add -A",
-        f"{g} commit -qm base",
-        "git checkout -qb tvp-output-tracing",
-        f"git apply {HERE / 'pr44110.diff'}",
-        "git add -A",
-        f"{g} commit -qm 'refactor(tvp): use capture_outputs for output tracing'",
-    ]:
-        subprocess.run(c, cwd=repo, shell=True, check=True)
-    shutil.copy(EXAMPLES / "open_prs.jsonl", repo.parent / "open_prs.jsonl")
-    return repo
-
-
-def terminal_runs(jinx: str, work: Path):
-    ex = str(EXAMPLES)
-    out_check, _ = sh(f"{jinx} check new_pr.json --open-queue open_prs.jsonl --top 3", ex)
-    repo = make_demo_repo(work)
-    out_pre, rc = sh(f"{jinx} precheck --base main --open-queue ../open_prs.jsonl --exit-code --top 2", repo)
-    out_task, rc2 = sh(
-        f"{jinx} precheck --no-diff --title 'Refactor tvp to use capture_outputs' "
-        f"--open-queue ../open_prs.jsonl --top 3",
-        repo,
-    )
-    log = {"check": out_check, "precheck": out_pre, "precheck_rc": rc, "task": out_task, "task_rc": rc2}
-    (HERE / "terminal_output.json").write_text(json.dumps(log, indent=1))
-    return log
+def live_demo():
+    """Output recorded live on ReviewDebtZero/rd0-jinx; see live_demo/capture_live.sh."""
+    d = json.loads((HERE / "live_demo/live_demo.json").read_text())
+    d["precheck"] = (HERE / "live_demo/precheck.txt").read_text()
+    return d
 
 
 # ---------- narration ----------
 def segments(t):
     img = NAACL / "assets"
+    pre = t["pr52"]
 
     def say(x):
         return (
@@ -435,7 +418,8 @@ def segments(t):
             x.replace("precheck", "pre-check")
             .replace("rd0-jinx", "R D zero jinx")
             .replace("AGENTS.md", "agents dot M-D")
-            .replace("INTRUDE", "Intrude")
+            .replace("1,800", "eighteen hundred")
+            .replace("0.88", "zero point eight eight")
             .replace("Yergattikar", "Yer-gut-ee-kar")
             .replace("Khatri", "Khut-ree"),
         )
@@ -453,104 +437,89 @@ def segments(t):
         (
             s_image("The problem", img / "agents_pick_dark.png", "the story"),
             [
-                "Today, coding agents open hundreds of thousands of pull requests. Meet three of them: Bolt, Patch and Nova."
+                "Why does this matter now? Coding agents open hundreds of thousands of pull requests, often doing the same work.",
+                "Let's follow three: Bolt, Patch and Nova.",
             ],
         ),
         (
             s_image("The collision", collision_art(img / "duplicate_collision_dark.png"), "the story"),
             [
-                "Bolt and Patch pick two issues that are worded differently, but need the same change.",
-                "Neither checks what's already open, so both open nearly identical pull requests.",
-                "And nothing warns the maintainer, who ends up reviewing the same change twice.",
+                "Bolt and Patch pick two differently worded issues that need the same change.",
+                "Neither checks what's already open, so both open nearly identical pull requests, and the maintainer reviews the same change twice.",
+            ],
+        ),
+        (
+            s_stats(),
+            [
+                say(
+                    "And this happens a lot. In eight large open-source projects, like vLLM and PyTorch, maintainers closed over 1,800 pull requests as duplicates or superseded in eight months."
+                ),
+                "In our sample of 341, half took more than a day to be flagged.",
             ],
         ),
         (
             s_existing(),
             [
-                "So why don't today's tools catch this?",
-                "Link rules only work when both pull requests cite the same issue.",
-                "Text bots raise false alarms on agent boilerplate.",
-                "And LLM bots send your pull requests to a paid API.",
+                "So why don't today's tools catch this? Link rules need both pull requests to cite the same issue,",
+                "text bots trip on agent boilerplate, and LLM bots send your code to a paid API.",
             ],
         ),
         (
             s_how(),
             [
                 "That's where Jinx comes in.",
-                "It strips out agent boilerplate, compares the text, code, links and timing with every open pull request, and explains each warning.",
+                "It strips agent boilerplate, compares text, code, links and timing with every open pull request, and explains each warning.",
             ],
         ),
         (
             s_moments(),
             [
                 say(
-                    "Jinx runs at two checkpoints. Before: an agent runs precheck before coding, or before opening a pull request."
+                    "And it checks at two moments: an agent runs jinx precheck before it opens a pull request,"
                 ),
-                "After: our GitHub Action comments on every new or updated pull request.",
+                "and the Jinx GitHub Action checks every pull request after it's opened or updated.",
             ],
         ),
         (
             [s_setup(1), s_setup(2), s_setup(3)],
             [
-                say("Setting it up takes three steps: pip install rd0-jinx,"),
-                "add one workflow file, with no API key,",
-                say("and add one line to AGENTS.md."),
+                say("Setup takes three steps: pip install rd0-jinx,"),
+                "one workflow file with no API key,",
+                say("and one line in AGENTS.md."),
             ],
         ),
         (
-            s_terminal(
-                "Demo: jinx check",
-                "after: a new PR",
-                [("jinx check new_pr.json --open-queue open_prs.jsonl --top 3", t["check"])],
-                note="example from the training data",
-            ),
+            s_issues(t),
             [
-                "Let's look at some real output, on a training example.",
-                "Out of nineteen open pull requests, Jinx flags the duplicate and tells us why.",
+                "Now let's see it live on our repository. These two real issues are worded differently, but need the same README fix.",
+                "Bolt has already opened a pull request for the first.",
             ],
         ),
         (
             s_terminal(
-                "Demo: jinx precheck --exit-code",
-                "before: on a branch",
+                "Live demo: jinx precheck on Patch's branch",
+                "before: no PR yet",
                 [
-                    ("git log --oneline -1\n# refactor(tvp): use capture_outputs for output tracing", ""),
+                    ("git log --oneline -1", f"{pre['sha']} {pre['title']}"),
                     (
-                        "jinx precheck --base main --open-queue ../open_prs.jsonl --exit-code --top 2",
-                        t["precheck"] + f"exit code: {t['precheck_rc']}",
+                        'jinx precheck --base origin/main --issue 50 --body "$DESC"\n  --exit-code --top 2',
+                        re.split(r"\n\s+#\d+\s+score", t["precheck"])[0].rstrip()
+                        + f"\nexit code: {t['precheck_rc']}",
                     ),
                 ],
-                note="no issue or PR link",
+                note="cites #50, not #49",
             ),
             [
-                "Now, back to our story. This branch makes the same change, but shares no issue or link, so a link rule stays silent.",
+                "Patch takes the second issue. Its change cites a different issue, so a link rule stays silent.",
                 say(
-                    "But precheck still flags it from the code, and exits with code one, so the agent can stop."
+                    "But precheck flags Bolt's pull request at 0.88: same file, same lines, similar description. It exits with code one, so the agent can stop."
                 ),
-            ],
-        ),
-        (
-            s_terminal(
-                "Demo: precheck before coding",
-                "before: just the task",
-                [
-                    (
-                        "jinx precheck --no-diff --title 'Refactor tvp to use capture_outputs'\n"
-                        "  --open-queue ../open_prs.jsonl --top 3",
-                        t["task"],
-                    )
-                ],
-                note="a reading list, not a verdict",
-            ),
-            [
-                say("Even before any code exists, precheck can work from just a title."),
-                "The scores are low, so treat it as a reading list. Here, the right pull request is on top.",
             ],
         ),
         (
             s_comment(),
             [
-                "On GitHub, the Action posts one comment, like this.",
+                "If Patch opens the pull request anyway, the Jinx GitHub Action posts one comment pointing to Bolt's.",
                 "It never runs the code or closes anything; the maintainer decides.",
             ],
         ),
@@ -559,12 +528,14 @@ def segments(t):
             [
                 "So, does it work? On 341 duplicates from eight large repositories, mostly human-written,",
                 "Jinx ranks the right one first 72 percent of the time, seven points above a link rule.",
-                say("From the branch alone, precheck finds it first two times out of three."),
-                "On small agent queues, the link rule is slightly ahead, with fewer false alarms.",
-                "By default, Jinx warns on 3 in 10 duplicates, and on 1 in 200 other pull requests. We haven't run a user study yet.",
+                "On small agent queues, the link rule is slightly ahead.",
+                "By default, Jinx warns on 3 in 10 duplicates and 1 in 200 other pull requests. No user study yet.",
             ],
         ),
-        (s_end(), ["Jinx is free and open source. Let's stop reviewing the same change twice. Thank you."]),
+        (
+            s_end(),
+            ["Jinx is free and open source. Let's stop reviewing the same change twice. Thank you."],
+        ),
     ]
 
 
@@ -594,16 +565,13 @@ def dur(p):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--jinx", default="jinx")
     ap.add_argument("--tts-python", default=str(Path.home() / "video_build/kvenv/bin/python"))
     ap.add_argument("--work", default=str(Path.home() / "video_build/work"))
     ap.add_argument("--out", default=str(NAACL / "jinx_demo_final.mp4"))
     a = ap.parse_args()
     work = Path(a.work).expanduser().resolve()
     work.mkdir(parents=True, exist_ok=True)
-    jinx = os.path.expanduser(a.jinx)
-    jinx = str(Path(jinx).resolve()) if os.sep in jinx else jinx
-    segs = segments(terminal_runs(jinx, work))
+    segs = segments(live_demo())
     slides = []
     for si, (ims, sents) in enumerate(segs):
         ims = ims if isinstance(ims, list) else [ims] * len(sents)
@@ -621,7 +589,7 @@ def main():
     frames, script, wavs, t, k = [], [], [], 0.0, 0
     for si, (ims, pairs, meta) in enumerate(slides):
         wav = work / f"{meta['id']}.wav"
-        total = dur(wav) + (0.6 if si == len(slides) - 1 else 0.3)
+        total = dur(wav) + (0.6 if si == len(slides) - 1 else 0.15)
         words = json.loads((work / f"{meta['id']}.json").read_text())
         starts = piece_starts([sp for _, sp in pairs], words) + [total]
         for j, (im, (cap, _)) in enumerate(zip(ims, pairs)):
