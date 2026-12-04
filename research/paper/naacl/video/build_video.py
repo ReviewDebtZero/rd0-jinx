@@ -429,38 +429,38 @@ def segments(t):
             s_title(),
             [
                 say(
-                    "Good morning everyone. I'm Harshul Jain, and together with Saurabh Yergattikar, Tanya Sah and Parv Khatri, we would like to present Jinx,"
+                    "Good morning everyone. I'm Harshul Jain, and with Saurabh Yergattikar, Tanya Sah and Parv Khatri, we would like to present Jinx,"
                 ),
-                "a tool that warns you when a new pull request duplicates one that's already open.",
+                "a tool that warns you when a new pull request duplicates an open one.",
             ],
         ),
         (
             s_image("The problem", img / "agents_pick_dark.png", "the story"),
             [
-                "Why does this matter now? Coding agents open hundreds of thousands of pull requests, often doing the same work.",
-                "Let's follow three: Bolt, Patch and Nova.",
+                "Coding agents now open hundreds of thousands of pull requests, often doing the same work.",
+                "Take Bolt, Patch and Nova.",
             ],
         ),
         (
             s_image("The collision", collision_art(img / "duplicate_collision_dark.png"), "the story"),
             [
-                "Bolt and Patch pick two differently worded issues that need the same change.",
-                "Neither checks what's already open, so both open nearly identical pull requests, and the maintainer reviews the same change twice.",
+                "Bolt and Patch pick differently worded issues that need the same change.",
+                "Neither checks what's open, so the maintainer reviews the same change twice.",
             ],
         ),
         (
             s_stats(),
             [
                 say(
-                    "And this happens a lot. In eight large open-source projects, like vLLM and PyTorch, maintainers closed over 1,800 pull requests as duplicates or superseded in eight months."
+                    "And this happens a lot. In eight large projects like vLLM and PyTorch, over 1,800 pull requests were closed as duplicates in eight months,"
                 ),
-                "In our sample of 341, half took more than a day to be flagged.",
+                "and half took over a day to be flagged.",
             ],
         ),
         (
             s_existing(),
             [
-                "So why don't today's tools catch this? Link rules need both pull requests to cite the same issue,",
+                "So why don't today's tools catch this? Link rules need a shared issue,",
                 "text bots trip on agent boilerplate, and LLM bots send your code to a paid API.",
             ],
         ),
@@ -468,31 +468,29 @@ def segments(t):
             s_how(),
             [
                 "That's where Jinx comes in.",
-                "It strips agent boilerplate, compares text, code, links and timing with every open pull request, and explains each warning.",
+                "It strips agent boilerplate, compares text, code and links with every open pull request, and explains each warning.",
             ],
         ),
         (
             s_moments(),
             [
-                say(
-                    "And it checks at two moments: an agent runs jinx precheck before it opens a pull request,"
-                ),
-                "and the Jinx GitHub Action checks every pull request after it's opened or updated.",
+                say("It checks twice: jinx precheck runs before an agent opens a pull request,"),
+                "and the Jinx GitHub Action runs once it's opened or updated.",
             ],
         ),
         (
             [s_setup(1), s_setup(2), s_setup(3)],
             [
                 say("Setup takes three steps: pip install rd0-jinx,"),
-                "one workflow file with no API key,",
+                "add one workflow file,",
                 say("and one line in AGENTS.md."),
             ],
         ),
         (
             s_issues(t),
             [
-                "Now let's see it live on our repository. These two real issues are worded differently, but need the same README fix.",
-                "Bolt has already opened a pull request for the first.",
+                "Let's see it live: two issues, worded differently, needing the same fix,",
+                "and Bolt has already opened a pull request for the first.",
             ],
         ),
         (
@@ -510,24 +508,24 @@ def segments(t):
                 note="cites #50, not #49",
             ),
             [
-                "Patch takes the second issue. Its change cites a different issue, so a link rule stays silent.",
+                "Patch takes the second, so a link rule stays silent.",
                 say(
-                    "But precheck flags Bolt's pull request at 0.88: same file, same lines, similar description. It exits with code one, so the agent can stop."
+                    "But precheck flags Bolt's pull request at 0.88, same file, same lines, similar description, and exits with code one."
                 ),
             ],
         ),
         (
             s_comment(),
             [
-                "If Patch opens the pull request anyway, the Jinx GitHub Action posts one comment pointing to Bolt's.",
-                "It never runs the code or closes anything; the maintainer decides.",
+                "If Patch opens it anyway, the Jinx GitHub Action comments, pointing to Bolt's.",
+                "It never runs code or closes anything; the maintainer decides.",
             ],
         ),
         (
             s_results(),
             [
-                "So, does it work? On 341 duplicates from eight large repositories, mostly human-written,",
-                "Jinx ranks the right one first 72 percent of the time, seven points above a link rule.",
+                "Does it work? On 341 mostly human-written duplicates from eight large repositories,",
+                "Jinx ranks the right one first 72 percent of the time, ahead of a link rule.",
                 "On small agent queues, the link rule is slightly ahead.",
                 "By default, Jinx warns on 3 in 10 duplicates and 1 in 200 other pull requests. No user study yet.",
             ],
@@ -563,15 +561,76 @@ def dur(p):
     )
 
 
+def build_with_voice(segs, vdir, work, out):
+    v = json.loads((vdir / "voice_timing.json").read_text())
+    assert len(v["slides"]) == len(segs), "voice_edit.json needs one entry per slide"
+    starts = [p["start"] for pieces in v["slides"] for p in pieces] + [v["total"]]
+    frames, script, k = [], [], 0
+    for si, ((ims, _), pieces) in enumerate(zip(segs, v["slides"])):
+        ims = ims if isinstance(ims, list) else [ims]
+        for j, p in enumerate(pieces):
+            png = work / f"v{k:02d}.png"
+            caption(ims[min(j, len(ims) - 1)], p["text"]).save(png)
+            d = starts[k + 1] - (0 if k == 0 else p["start"])
+            frames.append((png, d))
+            st = p["start"]
+            script.append(f"| {int(st // 60)}:{st % 60:04.1f} | {si + 1} | {p['text']} |")
+            k += 1
+    (work / "vframes.txt").write_text(
+        "ffconcat version 1.0\n"
+        + "".join(f"file '{p}'\nduration {d:.3f}\n" for p, d in frames)
+        + f"file '{frames[-1][0]}'\n"
+    )
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(work / "vframes.txt")]
+    cmd += [
+        "-i",
+        str(next(f for f in (vdir / "voice.wav", vdir / "voice.m4a") if f.exists())),
+        "-r",
+        "30",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-tune",
+        "stillimage",
+    ]
+    cmd += [
+        "-c:a",
+        "aac",
+        "-b:a",
+        "192k",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "-t",
+        f"{v['total']:.3f}",
+        "-movflags",
+        "+faststart",
+        out,
+    ]
+    subprocess.run(cmd, check=True)
+    (HERE / "narration_timing.md").write_text(
+        "| Start | Slide | Narration (also the on-screen caption) |\n|---|---|---|\n"
+        + "\n".join(script)
+        + "\n"
+    )
+    print(f"{out}: {dur(out):.1f} s, {k} captions (presenter voice, tempo {v['tempo']:.3f})")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tts-python", default=str(Path.home() / "video_build/kvenv/bin/python"))
     ap.add_argument("--work", default=str(Path.home() / "video_build/work"))
     ap.add_argument("--out", default=str(NAACL / "jinx_demo_final.mp4"))
+    ap.add_argument("--voice", help="dir with voice.wav + voice_timing.json from human/human_voice.py")
+    ap.add_argument("--pace-wpm", type=float, help="silent read-along cut at this speaking rate, no TTS")
     a = ap.parse_args()
     work = Path(a.work).expanduser().resolve()
     work.mkdir(parents=True, exist_ok=True)
     segs = segments(live_demo())
+    if a.voice:
+        return build_with_voice(segs, Path(a.voice).expanduser(), work, a.out)
     slides = []
     for si, (ims, sents) in enumerate(segs):
         ims = ims if isinstance(ims, list) else [ims] * len(sents)
@@ -581,17 +640,39 @@ def main():
     tts = HERE / "tts_kokoro.py"
     key = hashlib.sha256((req + tts.read_text() + a.tts_python).encode()).hexdigest()
     stamp = work / "tts.done"
-    if not stamp.exists() or stamp.read_text() != key:
+    if not a.pace_wpm and (not stamp.exists() or stamp.read_text() != key):
         stamp.unlink(missing_ok=True)
         (work / "slides.json").write_text(req)
         subprocess.run([a.tts_python, str(tts), str(work / "slides.json"), str(work)], check=True)
         stamp.write_text(key)
     frames, script, wavs, t, k = [], [], [], 0.0, 0
     for si, (ims, pairs, meta) in enumerate(slides):
-        wav = work / f"{meta['id']}.wav"
-        total = dur(wav) + (0.6 if si == len(slides) - 1 else 0.15)
-        words = json.loads((work / f"{meta['id']}.json").read_text())
-        starts = piece_starts([sp for _, sp in pairs], words) + [total]
+        if a.pace_wpm:
+            n = [len(c.split()) * 60 / a.pace_wpm for c, _ in pairs]
+            total = sum(n) + 0.8
+            starts = [sum(n[:j]) for j in range(len(n))] + [total]
+            wav = work / f"{meta['id']}_silent.wav"
+            subprocess.run(
+                [
+                    "ffmpeg",
+                    "-y",
+                    "-v",
+                    "error",
+                    "-f",
+                    "lavfi",
+                    "-i",
+                    "anullsrc=r=24000:cl=mono",
+                    "-t",
+                    f"{total:.3f}",
+                    str(wav),
+                ],
+                check=True,
+            )
+        else:
+            wav = work / f"{meta['id']}.wav"
+            total = dur(wav) + (0.6 if si == len(slides) - 1 else 0.15)
+            words = json.loads((work / f"{meta['id']}.json").read_text())
+            starts = piece_starts([sp for _, sp in pairs], words) + [total]
         for j, (im, (cap, _)) in enumerate(zip(ims, pairs)):
             png = work / f"f{k:02d}.png"
             caption(im, cap).save(png)
@@ -669,6 +750,9 @@ def main():
         ],
         check=True,
     )
+    if a.pace_wpm:
+        print(f"{a.out}: {dur(a.out):.1f} s, {k} captions (silent, {a.pace_wpm:g} wpm)")
+        return
     (HERE / "narration_timing.md").write_text(
         "| Start | Slide | Narration (also the on-screen caption) |\n|---|---|---|\n"
         + "\n".join(script)
