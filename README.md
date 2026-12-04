@@ -78,7 +78,7 @@ open PRs (`--no-diff --title ... --issue N` before any code exists); see the
 ```yaml
 name: jinx
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
 permissions:
   contents: read
@@ -91,8 +91,10 @@ jobs:
       - uses: ReviewDebtZero/rd0-jinx@v0.1.3
 ```
 
-That's it. Jinx posts one comment when a PR is opened, reopened or updated, and edits it on later runs. `pull_request_target` is safe because
-Jinx never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `shortlist`, `top`, `embed`, `repo`, `skip-same-author`) are in
+That's it. Jinx posts one comment when a PR is opened, reopened or updated, and edits it on later runs. It uses the `pull_request` trigger
+because GitHub blocks `pull_request_target` on public repositories by default. On PRs from forks GitHub gives
+`pull_request` a read-only token, so Jinx cannot comment there; the job still passes. Jinx
+never checks out or runs the PR's code. Options (`threshold`, `max-open-prs`, `shortlist`, `top`, `embed`, `repo`, `skip-same-author`) are in
 [`docs/USERS_GUIDE.md`](docs/USERS_GUIDE.md), which also covers the CLI, the Python API and learning
 templates from your own PRs. `skip-same-author` is on by default: the author's own open PRs (stacked or
 backport series) are left out; set it to `"false"` to flag them too.
