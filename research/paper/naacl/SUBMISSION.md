@@ -9,9 +9,9 @@
 | Video link | https://drive.google.com/file/d/1tmFgqIymPChamtY_97sn7B7a9pKOZYUo/view (Google Drive, anyone with the link can view; also in the paper's Availability paragraph and the README) |
 | Video, permanent copy | https://github.com/ReviewDebtZero/rd0-jinx/blob/main/research/paper/naacl/jinx_demo_final.mp4 |
 | Code | https://github.com/ReviewDebtZero/rd0-jinx (MIT) |
-| Package | `pip install rd0-jinx` — https://pypi.org/project/rd0-jinx/ (v0.1.3) |
-| Archive | DOI 10.5281/zenodo.24715749 (v0.1.3) |
-| Action reference | `ReviewDebtZero/rd0-jinx@v0.1.3` |
+| Package | `pip install rd0-jinx` — https://pypi.org/project/rd0-jinx/ (v0.1.4) |
+| Archive | DOI 10.5281/zenodo.24827632 (v0.1.4) |
+| Action reference | `ReviewDebtZero/rd0-jinx@v0.1.4` |
 
 ## Authors (submission order)
 
@@ -28,7 +28,7 @@ Confirm each ID resolves at `https://openreview.net/profile?id=<ID>` while signe
 
 1. If the video changes, re-upload it to the same Drive file so the link stays valid.
 2. On OpenReview, create the submission: title, `abstract.txt`, authors above, `main.pdf`, video link, code link.
-3. Check the venue's anonymity policy before submitting; the PDF is currently camera-ready style with author names and emails. If the track is anonymous, rebuild with the anonymous option first.
+3. NAACL 2027 Demos are single-blind, so the PDF keeps the author names and emails.
 
 ## Reproducing the artifacts
 
