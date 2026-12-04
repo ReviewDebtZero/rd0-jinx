@@ -16,6 +16,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import textwrap
 from pathlib import Path
 
@@ -39,7 +40,7 @@ FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 M = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf"
 MB = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf"
 font = ImageFont.truetype
-VOICE, RATE = "en-US-ChristopherNeural", "+16%"
+VOICE, RATE = "en-US-ChristopherNeural", "+20%"
 
 
 def bg():
@@ -95,16 +96,29 @@ def s_title():
     im = frame()
     d = ImageDraw.Draw(im)
     centered(d, W / 2, 250, "Jinx", font(FB, 170), TITLE)
-    centered(d, W / 2, 470, "Duplicate-PR warnings for pull requests from coding agents", font(F, 48), TXT)
+    centered(d, W / 2, 450, "Duplicate-PR warnings for pull requests from coding agents", font(F, 48), TXT)
+    authors = "Harshul Jain · Saurabh Yergattikar · Tanya Sah · Parv Khatri"
+    centered(d, W / 2, 530, authors, font(F, 36), MUTED)
     chips = ["GitHub Action", "CLI", "pip install rd0-jinx", "MIT, no API key"]
     f = font(M, 34)
     ws = [d.textlength(c, font=f) + 60 for c in chips]
     x = W / 2 - (sum(ws) + 30 * (len(ws) - 1)) / 2
     for c, w in zip(chips, ws):
-        box(d, [x, 600, x + w, 670], fill=(16, 40, 56), outline=TEAL, r=34)
-        d.text((x + 30, 612), c, font=f, fill=TEAL)
+        box(d, [x, 640, x + w, 710], fill=(16, 40, 56), outline=TEAL, r=34)
+        d.text((x + 30, 652), c, font=f, fill=TEAL)
         x += w + 30
     return im
+
+
+def collision_art(path):
+    """The cartoon's counter reads 8,241; the paper's largest queue is vLLM's 8,286, so say 8,000+."""
+    im = Image.open(path).convert("RGB")
+    d = ImageDraw.Draw(im)
+    d.rectangle([505, 775, 1040, 860], fill=(13, 19, 46))
+    d.text((520, 782), "8,000+ open PRs", font=font(M, 62), fill=(226, 232, 240))
+    out = Path(tempfile.gettempdir()) / "jinx_collision_8000.png"
+    im.save(out)
+    return out
 
 
 def s_image(title, path, step):
@@ -117,17 +131,17 @@ def s_existing():
     im = frame("Why existing tools miss it", "the gap")
     d = ImageDraw.Draw(im)
     rows = [
-        ("Link rules", "fire only when both PRs cite the same issue"),
-        ("Text-similarity bots", "fooled by boilerplate agents paste into every PR"),
-        ("LLM reviewers", "need an API key; read one PR, not the whole queue"),
-        ("Research detectors", "published in papers, not installable tools"),
+        ("Link rules", "work only when both PRs cite the same issue", "~"),
+        ("Text-similarity bots", "more false alarms: agent boilerplate looks alike", "✗"),
+        ("LLM bots", "send PR content to a paid API", "✗"),
+        ("Research detectors", "INTRUDE, DupHunter: papers, not packaged tools", "✗"),
     ]
     y = 200
-    for a, b in rows:
+    for a, b, mark in rows:
         box(d, [90, y, W - 90, y + 135])
         d.text((130, y + 40), a, font=font(FB, 44), fill=TITLE)
         d.text((720, y + 44), b, font=font(F, 40), fill=TXT)
-        d.text((W - 160, y + 30), "✗", font=font(FB, 60), fill=RED)
+        d.text((W - 160, y + 30), mark, font=font(FB, 60), fill=(252, 211, 77) if mark == "~" else RED)
         y += 160
     return im
 
@@ -250,11 +264,17 @@ def s_setup(hi):
     return im
 
 
-def s_terminal(title, step, blocks):
-    """blocks: list of (command, output_text)."""
+def s_terminal(title, step, blocks, note=None):
+    """blocks: list of (command, output_text); note: tag shown at the terminal's top right."""
     im = frame(title, step)
     d = ImageDraw.Draw(im)
     box(d, [90, 180, W - 90, 850], fill=(12, 14, 24), outline=(55, 60, 110), r=18)
+    if note:
+        f = font(FB, 28)
+        x1 = W - 120
+        x0 = x1 - d.textlength(note, font=f) - 40
+        box(d, [x0, 196, x1, 240], fill=(60, 48, 12), outline=(252, 211, 77), r=20, width=2)
+        d.text((x0 + 20, 201), note, font=f, fill=(252, 211, 77))
     for i, c in enumerate([(255, 95, 87), (254, 188, 46), (40, 200, 64)]):
         d.ellipse([120 + i * 34, 202, 142 + i * 34, 224], fill=c)
     y, f = 250, font(M, 28)
@@ -279,6 +299,9 @@ def s_terminal(title, step, blocks):
 def s_comment():
     im = frame("After: the comment on GitHub", "GitHub Action")
     paste_fit(im, NAACL / "fig_action_comment.png", (90, 230), W - 180, 520)
+    d = ImageDraw.Draw(im)
+    note = "Jinx's own repo, with skip-same-author off so a demo PR by the same author is compared"
+    centered(d, W / 2, 790, note, font(F, 30), MUTED)
     return im
 
 
@@ -287,7 +310,7 @@ def s_results():
     d = ImageDraw.Draw(im)
     cards = [
         ("72%", "right PR ranked first", "341 real duplicates,", "8 large repositories"),
-        ("+7.3", "points over a", "shared-issue/link rule", ""),
+        ("+7.3", "points over a", "shared-issue/link rule", "(mostly human PRs)"),
         ("122 s", "for vLLM's 8,286", "open PRs", "(104 API calls)"),
     ]
     for i, (big, a, b, c) in enumerate(cards):
@@ -297,12 +320,18 @@ def s_results():
         for k, s in enumerate([a, b, c]):
             centered(d, x + 275, 420 + k * 55, s, font(F, 36), TXT)
     box(d, [90, 680, W - 90, 850], outline=(55, 60, 110))
-    d.text((130, 705), "Cautious by default", font=font(FB, 40), fill=TITLE)
+    d.text((130, 700), "Cautious by default", font=font(FB, 40), fill=TITLE)
     d.text(
-        (130, 770),
-        "comments on 30% of duplicates and 1 of 200 non-duplicates · no user study yet",
+        (130, 755),
+        "warns on 30% of duplicates and 1 of 200 non-duplicates · no user study yet",
         font=font(F, 34),
         fill=TXT,
+    )
+    d.text(
+        (130, 805),
+        "On small agent-PR queues (AIDev) the link rule ranks slightly higher: 0.936 vs 0.927",
+        font=font(F, 30),
+        fill=MUTED,
     )
     return im
 
@@ -388,7 +417,7 @@ def terminal_runs(jinx: str, work: Path):
     out_pre, rc = sh(f"{jinx} precheck --base main --open-queue ../open_prs.jsonl --exit-code --top 2", repo)
     out_task, rc2 = sh(
         f"{jinx} precheck --no-diff --title 'Refactor tvp to use capture_outputs' "
-        f"--issue 43979 --open-queue ../open_prs.jsonl --top 3",
+        f"--open-queue ../open_prs.jsonl --top 3",
         repo,
     )
     log = {"check": out_check, "precheck": out_pre, "precheck_rc": rc, "task": out_task, "task_rc": rc2}
@@ -399,68 +428,76 @@ def terminal_runs(jinx: str, work: Path):
 # ---------- narration ----------
 def segments(t):
     img = NAACL / "assets"
-    pip = ("One: pip install rd0-jinx.", "One: pip install R D zero jinx.")
-    agents = (
-        "Three: one line in AGENTS.md tells agents to run precheck.",
-        "Three: one line in agents dot M D tells agents to run pre-check.",
-    )
+
+    def say(x):
+        return (
+            x,
+            x.replace("precheck", "pre-check")
+            .replace("rd0-jinx", "R-D-zero jinx")
+            .replace("AGENTS.md", "agents dot M-D"),
+        )
+
     return [
-        (s_title(), ["Jinx warns you when a new pull request repeats work that is already open."]),
         (
-            s_image("The problem", img / "agents_pick_dark.png", "the story"),
+            s_title(),
             [
-                "Coding agents now open pull requests on their own.",
-                "Bolt, Patch and Nova each pick a task from the same busy repository.",
+                "Good morning everyone. I'm Harshul Jain, with Saurabh Yergattikar, Tanya Sah and Parv Khatri.",
+                "Jinx warns you when a new pull request repeats open work.",
             ],
         ),
         (
-            s_image("The collision", img / "duplicate_collision_dark.png", "the story"),
+            s_image("The problem", img / "agents_pick_dark.png", "the story"),
+            ["Coding agents now open hundreds of thousands of pull requests. Meet Bolt, Patch and Nova."],
+        ),
+        (
+            s_image("The collision", collision_art(img / "duplicate_collision_dark.png"), "the story"),
             [
-                "Bolt and Patch pick the same task. Neither checks what is already open.",
-                "Nothing warns the maintainer, so they review the same change twice.",
+                "Bolt and Patch pick the same task. Neither checks what is already open, so both open nearly identical pull requests.",
+                "Nothing warns the maintainer, and they review the same change twice.",
             ],
         ),
         (
             s_existing(),
             [
-                "Existing tools miss this.",
+                "Existing tools help only in narrow cases.",
                 "Link rules need both pull requests to cite the same issue.",
-                "Text-similarity bots are fooled by agent boilerplate.",
-                "LLM reviewers need API keys, and research detectors are not installable.",
+                "Text bots raise false alarms on look-alike agent boilerplate.",
+                "LLM bots send code to a paid API. Research detectors like INTRUDE are not packaged.",
             ],
         ),
         (
             s_how(),
             [
-                "Jinx asks one question: does this pull request duplicate one that is open right now?",
-                "It strips agent boilerplate, then compares text, changed files and lines, issue links, and timing.",
-                "A small model gives one score, and every warning says why.",
+                "Jinx compares a new pull request with every open one.",
+                "It strips agent boilerplate, scores text, code, links and timing, and lists the reasons for each warning.",
             ],
         ),
         (
             s_moments(),
             [
-                "It runs at two checkpoints.",
-                (
-                    "Before: precheck, run by a developer or an agent before coding, or before opening the pull request.",
-                    "Before: pre-check, run by a developer or an agent before coding, or before opening the pull request.",
-                ),
-                "After: the GitHub Action checks each new or updated pull request, and posts one comment.",
+                "It works at two checkpoints.",
+                say("Before: an agent runs precheck before coding, or before opening a pull request."),
+                "After: our GitHub Action comments on each new or updated pull request.",
             ],
         ),
         (
-            [s_setup(0), s_setup(1), s_setup(2), s_setup(3)],
-            ["Setup takes three steps.", pip, "Two: add this workflow file. No API keys needed.", agents],
+            [s_setup(1), s_setup(2), s_setup(3)],
+            [
+                say("Setup: pip install rd0-jinx,"),
+                "add one workflow file, with no API key,",
+                say("and one line in AGENTS.md, asking agents to run precheck."),
+            ],
         ),
         (
             s_terminal(
                 "Demo: jinx check",
                 "after: a new PR",
                 [("jinx check new_pr.json --open-queue open_prs.jsonl --top 3", t["check"])],
+                note="example from the training data",
             ),
             [
-                "jinx check compares a new pull request with nineteen open ones, in milliseconds.",
-                "The real duplicate scores one point zero: a link, the same file, overlapping lines, and similar text.",
+                "Here is real output on a training example.",
+                "Of nineteen open pull requests, Jinx flags the duplicate, and says why.",
             ],
         ),
         (
@@ -469,15 +506,16 @@ def segments(t):
                 "before: on a branch",
                 [
                     ("git log --oneline -1\n# refactor(tvp): use capture_outputs for output tracing", ""),
-                    ("jinx precheck --exit-code --top 2", t["precheck"] + f"exit code: {t['precheck_rc']}"),
+                    (
+                        "jinx precheck --base main --open-queue ../open_prs.jsonl --exit-code --top 2",
+                        t["precheck"] + f"exit code: {t['precheck_rc']}",
+                    ),
                 ],
+                note="no issue or PR link",
             ),
             [
-                "Now an agent codes the same change on a branch.",
-                (
-                    "precheck flags the open duplicate and exits with code one, so the agent stops.",
-                    "Pre-check flags the open duplicate and exits with code one, so the agent stops.",
-                ),
+                "Now a branch redoes that change, with no issue or link, so a link rule stays silent.",
+                say("precheck still flags it from the code, and exits with code one, so the agent can stop."),
             ],
         ),
         (
@@ -486,33 +524,35 @@ def segments(t):
                 "before: just the task",
                 [
                     (
-                        "jinx precheck --no-diff --title 'Refactor tvp to use capture_outputs' --issue 43979 --top 3",
+                        "jinx precheck --no-diff --title 'Refactor tvp to use capture_outputs'\n"
+                        "  --open-queue ../open_prs.jsonl --top 3",
                         t["task"],
                     )
                 ],
+                note="a reading list, not a verdict",
             ),
             [
-                (
-                    "Before any code exists, precheck uses just the title and issue: a short list of pull requests to look at first.",
-                    "Before any code exists, pre-check uses just the title and issue: a short list of pull requests to look at first.",
+                say(
+                    "Before any code, precheck has only a title. Scores are low, so read it as a short list: the right pull request is first."
                 )
             ],
         ),
         (
             s_comment(),
             [
-                "On GitHub, the Action posts one comment like this.",
-                "It never runs the pull request's code, and never closes anything. A maintainer decides.",
+                "On GitHub, the Action posts one comment.",
+                "It never runs the pull request's code and never closes anything. The maintainer decides.",
             ],
         ),
         (
             s_results(),
             [
-                "On 341 real duplicates in eight large repositories, Jinx ranks the right pull request first 72% of the time.",
-                "By default it is cautious: it comments on fewer duplicates, but rarely on anything else.",
+                "On 341 duplicates in eight large repositories, mostly human, Jinx ranks the right one first 72 percent of the time, seven points above a link rule.",
+                "On small agent queues, the link rule is slightly ahead.",
+                "Jinx is cautious: it warns on 3 in 10 duplicates and 1 in 200 other pull requests. No user study yet.",
             ],
         ),
-        (s_end(), ["Jinx is free and open source. Stop reviewing the same change twice."]),
+        (s_end(), ["Jinx is free and open source. Stop reviewing the same change twice. Thank you."]),
     ]
 
 
