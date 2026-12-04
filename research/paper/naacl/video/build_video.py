@@ -1,15 +1,15 @@
 """Build the narrated NAACL demo video (jinx_demo_final.mp4).
 
 Every terminal frame is the real output of rd0-jinx==0.1.3, captured when this script runs.
-Narration is synthesised per sentence (edge-tts) so captions match the audio exactly;
-replace the audio with a human voice-over by recording over the same captions.
+Each slide is narrated as one paragraph by a local TTS model (tts_kokoro.py, Kokoro-82M);
+its word timestamps place the captions. Record a human voice-over over the same captions to replace it.
 
-    python -m venv venv && venv/bin/pip install rd0-jinx==0.1.3 edge-tts pillow
-    venv/bin/python build_video.py --jinx venv/bin/jinx
+    python -m venv venv && venv/bin/pip install rd0-jinx==0.1.3 pillow
+    python -m venv kvenv && kvenv/bin/pip install "kokoro>=0.9.4" soundfile
+    venv/bin/python build_video.py --jinx venv/bin/jinx --tts-python kvenv/bin/python
 """
 
 import argparse
-import asyncio
 import json
 import os
 import re
@@ -40,7 +40,6 @@ FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 M = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf"
 MB = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf"
 font = ImageFont.truetype
-VOICE, RATE = "en-US-ChristopherNeural", "+20%"
 
 
 def bg():
@@ -178,6 +177,9 @@ def s_how():
     for x0, x1, y in [(400, 460, 460), (720, 790, 460), (1240, 1310, 460), (1530, 1590, 460)]:
         d.line([(x0 + 4, y), (x1 - 8, y)], fill=TEAL, width=5)
         d.polygon([(x1 - 4, y), (x1 - 18, y - 10), (x1 - 18, y + 10)], fill=TEAL)
+    centered(
+        d, W / 2, 845, "GPU re-rankers and LLM judges: no significant gain (paper, §5.1)", font(F, 32), TEAL
+    )
     return im
 
 
@@ -301,7 +303,7 @@ def s_comment():
     paste_fit(im, NAACL / "fig_action_comment.png", (90, 230), W - 180, 520)
     d = ImageDraw.Draw(im)
     note = "Jinx's own repo, with skip-same-author off so a demo PR by the same author is compared"
-    centered(d, W / 2, 790, note, font(F, 30), MUTED)
+    centered(d, W / 2, 785, note, font(F, 34), TXT)
     return im
 
 
@@ -315,24 +317,21 @@ def s_results():
     ]
     for i, (big, a, b, c) in enumerate(cards):
         x = 90 + i * 590
-        box(d, [x, 200, x + 550, 640])
-        centered(d, x + 275, 240, big, font(FB, 110), TEAL)
+        box(d, [x, 175, x + 550, 545])
+        centered(d, x + 275, 200, big, font(FB, 100), TEAL)
         for k, s in enumerate([a, b, c]):
-            centered(d, x + 275, 420 + k * 55, s, font(F, 36), TXT)
-    box(d, [90, 680, W - 90, 850], outline=(55, 60, 110))
-    d.text((130, 700), "Cautious by default", font=font(FB, 40), fill=TITLE)
-    d.text(
-        (130, 755),
-        "warns on 30% of duplicates and 1 of 200 non-duplicates · no user study yet",
-        font=font(F, 34),
-        fill=TXT,
-    )
-    d.text(
-        (130, 805),
-        "On small agent-PR queues (AIDev) the link rule ranks slightly higher: 0.936 vs 0.927",
-        font=font(F, 30),
-        fill=MUTED,
-    )
+            centered(d, x + 275, 370 + k * 52, s, font(F, 34), TXT)
+    box(d, [90, 565, W - 90, 845], outline=(55, 60, 110))
+    lines = [
+        ("Precheck, branch only", "right PR first 66% (link rule 48%)"),
+        ("Cautious by default", "warns on 30% of duplicates, 1 of 200 others (skip-same-author on)"),
+        ("Small agent queues", "AIDev: link rule 0.936 vs Jinx 0.917, fewer false alarms (1.2% vs 1.9%)"),
+        ("Not yet done", "a user study"),
+    ]
+    for k, (a, b) in enumerate(lines):
+        y = 585 + k * 62
+        d.text((130, y), a, font=font(FB, 32), fill=TITLE)
+        d.text((560, y), b, font=font(F, 32), fill=TXT)
     return im
 
 
@@ -433,15 +432,20 @@ def segments(t):
         return (
             x,
             x.replace("precheck", "pre-check")
-            .replace("rd0-jinx", "R-D-zero jinx")
-            .replace("AGENTS.md", "agents dot M-D"),
+            .replace("rd0-jinx", "R D zero jinx")
+            .replace("AGENTS.md", "agents dot M-D")
+            .replace("INTRUDE", "Intrude")
+            .replace("Yergattikar", "Yer-gut-ee-kar")
+            .replace("Khatri", "Khut-ree"),
         )
 
     return [
         (
             s_title(),
             [
-                "Good morning everyone. I'm Harshul Jain, with Saurabh Yergattikar, Tanya Sah and Parv Khatri.",
+                say(
+                    "Good morning everyone. I'm Harshul Jain, with Saurabh Yergattikar, Tanya Sah and Parv Khatri."
+                ),
                 "Jinx warns you when a new pull request repeats open work.",
             ],
         ),
@@ -452,40 +456,45 @@ def segments(t):
         (
             s_image("The collision", collision_art(img / "duplicate_collision_dark.png"), "the story"),
             [
-                "Bolt and Patch pick the same task. Neither checks what is already open, so both open nearly identical pull requests.",
-                "Nothing warns the maintainer, and they review the same change twice.",
+                "Bolt and Patch pick two differently worded issues that need the same change.",
+                "Neither checks what's open, so both open near-identical pull requests.",
+                "Nothing warns the maintainer, who reviews the same change twice.",
             ],
         ),
         (
             s_existing(),
             [
-                "Existing tools help only in narrow cases.",
+                "Why don't today's tools catch this?",
                 "Link rules need both pull requests to cite the same issue.",
-                "Text bots raise false alarms on look-alike agent boilerplate.",
-                "LLM bots send code to a paid API. Research detectors like INTRUDE are not packaged.",
+                "Text bots raise false alarms on agent boilerplate.",
+                say(
+                    "LLM bots send your pull requests to a paid API, and research detectors like INTRUDE aren't packaged."
+                ),
             ],
         ),
         (
             s_how(),
             [
-                "Jinx compares a new pull request with every open one.",
-                "It strips agent boilerplate, scores text, code, links and timing, and lists the reasons for each warning.",
+                "That's where Jinx comes in.",
+                "It strips agent boilerplate, compares text, code, links and timing with every open pull request, and explains each warning.",
+                "Even LLM judges didn't significantly beat it.",
             ],
         ),
         (
             s_moments(),
             [
-                "It works at two checkpoints.",
-                say("Before: an agent runs precheck before coding, or before opening a pull request."),
-                "After: our GitHub Action comments on each new or updated pull request.",
+                say(
+                    "It runs at two checkpoints. Before: an agent runs precheck before coding or opening its pull request."
+                ),
+                "After: our GitHub Action comments on every new or updated pull request.",
             ],
         ),
         (
             [s_setup(1), s_setup(2), s_setup(3)],
             [
-                say("Setup: pip install rd0-jinx,"),
+                say("Setup takes three steps: pip install rd0-jinx,"),
                 "add one workflow file, with no API key,",
-                say("and one line in AGENTS.md, asking agents to run precheck."),
+                say("and one line in AGENTS.md."),
             ],
         ),
         (
@@ -496,8 +505,8 @@ def segments(t):
                 note="example from the training data",
             ),
             [
-                "Here is real output on a training example.",
-                "Of nineteen open pull requests, Jinx flags the duplicate, and says why.",
+                "Here's real output, on a training example.",
+                "Out of nineteen open pull requests, Jinx flags the duplicate, and says why.",
             ],
         ),
         (
@@ -514,8 +523,10 @@ def segments(t):
                 note="no issue or PR link",
             ),
             [
-                "Now a branch redoes that change, with no issue or link, so a link rule stays silent.",
-                say("precheck still flags it from the code, and exits with code one, so the agent can stop."),
+                "Now back to our story: a branch with the same change, but no shared issue or link, so a link rule stays silent.",
+                say(
+                    "precheck still flags it, mostly from the code, and exits with code one, so the agent can stop."
+                ),
             ],
         ),
         (
@@ -532,40 +543,45 @@ def segments(t):
                 note="a reading list, not a verdict",
             ),
             [
-                say(
-                    "Before any code, precheck has only a title. Scores are low, so read it as a short list: the right pull request is first."
-                )
+                say("Before any code, precheck has just a title."),
+                "Scores are low, so treat it as a reading list, with the right pull request on top.",
             ],
         ),
         (
             s_comment(),
             [
                 "On GitHub, the Action posts one comment.",
-                "It never runs the pull request's code and never closes anything. The maintainer decides.",
+                "It never runs the code or closes anything. The maintainer decides.",
             ],
         ),
         (
             s_results(),
             [
-                "On 341 duplicates in eight large repositories, mostly human, Jinx ranks the right one first 72 percent of the time, seven points above a link rule.",
-                "On small agent queues, the link rule is slightly ahead.",
-                "Jinx is cautious: it warns on 3 in 10 duplicates and 1 in 200 other pull requests. No user study yet.",
+                "On 341 duplicates from eight large repositories, mostly human-written,",
+                "Jinx ranks the right one first 72 percent of the time, seven points above a link rule.",
+                say("From the branch alone, precheck gets it first two times in three."),
+                "On small agent queues, the link rule is slightly ahead, with fewer false alarms.",
+                "By default, Jinx warns on 3 in 10 duplicates, and 1 in 200 other pull requests. No user study yet.",
             ],
         ),
-        (s_end(), ["Jinx is free and open source. Stop reviewing the same change twice. Thank you."]),
+        (s_end(), ["Stop reviewing the same change twice. Thank you."]),
     ]
 
 
-async def tts(text, path):
-    import edge_tts
+def alnum(x):
+    return len(re.sub(r"[^0-9A-Za-z]", "", x))
 
-    for _ in range(4):
-        try:
-            await edge_tts.Communicate(text, VOICE, rate=RATE).save(str(path))
-            return
-        except Exception:
-            await asyncio.sleep(3)
-    raise RuntimeError(f"TTS failed: {text}")
+
+def piece_starts(pieces, words):
+    """Caption k starts at the first spoken word after the letters of captions 0..k-1."""
+    starts, acc, wi, tgt = [0.0], 0, 0, 0
+    for p in pieces[:-1]:
+        tgt += alnum(p)
+        while wi < len(words) and acc < tgt:
+            acc += alnum(words[wi][1])
+            wi += 1
+        starts.append(max(starts[-1], words[wi][0] - 0.05) if wi < len(words) else starts[-1])
+    return starts
 
 
 def dur(p):
@@ -579,6 +595,7 @@ def dur(p):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--jinx", default="jinx")
+    ap.add_argument("--tts-python", default=str(Path.home() / "video_build/kvenv/bin/python"))
     ap.add_argument("--work", default=str(Path.home() / "video_build/work"))
     ap.add_argument("--out", default=str(NAACL / "jinx_demo_final.mp4"))
     a = ap.parse_args()
@@ -587,62 +604,64 @@ def main():
     jinx = os.path.expanduser(a.jinx)
     jinx = str(Path(jinx).resolve()) if os.sep in jinx else jinx
     segs = segments(terminal_runs(jinx, work))
-    clips, script, t = [], [], 0.0
-    k = 0
+    slides = []
     for si, (ims, sents) in enumerate(segs):
         ims = ims if isinstance(ims, list) else [ims] * len(sents)
-        for im, s in zip(ims, sents):
-            s, spoken = s if isinstance(s, tuple) else (s, s)
-            mp3 = work / f"n{k:02d}.mp3"
-            key = work / f"n{k:02d}.txt"
-            if not (mp3.exists() and key.exists() and key.read_text() == VOICE + RATE + spoken):
-                asyncio.run(tts(spoken, mp3))
-                key.write_text(VOICE + RATE + spoken)
-            d = dur(mp3) + (0.5 if s in (sents[-1], sents[-1][0]) else 0.2)
+        pairs = [s if isinstance(s, tuple) else (s, s) for s in sents]
+        slides.append((ims, pairs, {"id": f"s{si:02d}", "text": " ".join(sp for _, sp in pairs)}))
+    req = json.dumps([x[2] for x in slides], indent=1)
+    if (work / "slides.json").exists() and (work / "slides.json").read_text() == req:
+        pass
+    else:
+        (work / "slides.json").write_text(req)
+        subprocess.run(
+            [a.tts_python, str(HERE / "tts_kokoro.py"), str(work / "slides.json"), str(work)], check=True
+        )
+    frames, script, wavs, t, k = [], [], [], 0.0, 0
+    for si, (ims, pairs, meta) in enumerate(slides):
+        wav = work / f"{meta['id']}.wav"
+        total = dur(wav) + (0.9 if si == len(slides) - 1 else 0.35)
+        words = json.loads((work / f"{meta['id']}.json").read_text())
+        starts = piece_starts([sp for _, sp in pairs], words) + [total]
+        for j, (im, (cap, _)) in enumerate(zip(ims, pairs)):
             png = work / f"f{k:02d}.png"
-            caption(im, s).save(png)
+            caption(im, cap).save(png)
             if k == 0:
                 im.save(work / "thumb.png")
-            clip = work / f"c{k:02d}.mp4"
-            subprocess.run(
-                [
-                    "ffmpeg",
-                    "-y",
-                    "-v",
-                    "error",
-                    "-loop",
-                    "1",
-                    "-framerate",
-                    "30",
-                    "-i",
-                    str(png),
-                    "-i",
-                    str(mp3),
-                    "-af",
-                    f"apad=whole_dur={d:.3f}",
-                    "-t",
-                    f"{d:.3f}",
-                    "-c:v",
-                    "libx264",
-                    "-pix_fmt",
-                    "yuv420p",
-                    "-tune",
-                    "stillimage",
-                    "-c:a",
-                    "aac",
-                    "-ar",
-                    "48000",
-                    "-ac",
-                    "2",
-                    str(clip),
-                ],
-                check=True,
-            )
-            clips.append(clip)
-            script.append(f"| {int(t // 60)}:{t % 60:04.1f} | {si + 1} | {s} |")
-            t += d
+            frames.append((png, starts[j + 1] - starts[j]))
+            st = t + starts[j]
+            script.append(f"| {int(st // 60)}:{st % 60:04.1f} | {si + 1} | {cap} |")
             k += 1
-    (work / "list.txt").write_text("".join(f"file '{c}'\n" for c in clips))
+        wavs.append((wav, total))
+        t += total
+    (work / "frames.txt").write_text(
+        "ffconcat version 1.0\n"
+        + "".join(f"file '{p}'\nduration {d:.3f}\n" for p, d in frames)
+        + f"file '{frames[-1][0]}'\n"
+    )
+    ins = sum([["-i", str(w)] for w, _ in wavs], [])
+    pads = "".join(f"[{i}]apad=whole_dur={d:.3f}[a{i}];" for i, (_, d) in enumerate(wavs))
+    cat = (
+        "".join(f"[a{i}]" for i in range(len(wavs)))
+        + f"concat=n={len(wavs)}:v=0:a=1,loudnorm=I=-16:TP=-1.5[a]"
+    )
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-v",
+            "error",
+            *ins,
+            "-filter_complex",
+            pads + cat,
+            "-map",
+            "[a]",
+            "-ar",
+            "48000",
+            str(work / "voice.wav"),
+        ],
+        check=True,
+    )
     subprocess.run(
         [
             "ffmpeg",
@@ -654,9 +673,27 @@ def main():
             "-safe",
             "0",
             "-i",
-            str(work / "list.txt"),
-            "-c",
-            "copy",
+            str(work / "frames.txt"),
+            "-i",
+            str(work / "voice.wav"),
+            "-r",
+            "30",
+            "-c:v",
+            "libx264",
+            "-pix_fmt",
+            "yuv420p",
+            "-tune",
+            "stillimage",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "192k",
+            "-ar",
+            "48000",
+            "-ac",
+            "2",
+            "-t",
+            f"{t:.3f}",
             "-movflags",
             "+faststart",
             a.out,
@@ -668,7 +705,7 @@ def main():
         + "\n".join(script)
         + "\n"
     )
-    print(f"{a.out}: {dur(a.out):.1f} s, {k} sentences")
+    print(f"{a.out}: {dur(a.out):.1f} s, {k} captions")
 
 
 if __name__ == "__main__":
