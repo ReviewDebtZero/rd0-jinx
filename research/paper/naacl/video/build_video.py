@@ -10,6 +10,7 @@ its word timestamps place the captions. Record a human voice-over over the same 
 """
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -610,13 +611,14 @@ def main():
         pairs = [s if isinstance(s, tuple) else (s, s) for s in sents]
         slides.append((ims, pairs, {"id": f"s{si:02d}", "text": " ".join(sp for _, sp in pairs)}))
     req = json.dumps([x[2] for x in slides], indent=1)
-    if (work / "slides.json").exists() and (work / "slides.json").read_text() == req:
-        pass
-    else:
+    tts = HERE / "tts_kokoro.py"
+    key = hashlib.sha256((req + tts.read_text() + a.tts_python).encode()).hexdigest()
+    stamp = work / "tts.done"
+    if not stamp.exists() or stamp.read_text() != key:
+        stamp.unlink(missing_ok=True)
         (work / "slides.json").write_text(req)
-        subprocess.run(
-            [a.tts_python, str(HERE / "tts_kokoro.py"), str(work / "slides.json"), str(work)], check=True
-        )
+        subprocess.run([a.tts_python, str(tts), str(work / "slides.json"), str(work)], check=True)
+        stamp.write_text(key)
     frames, script, wavs, t, k = [], [], [], 0.0, 0
     for si, (ims, pairs, meta) in enumerate(slides):
         wav = work / f"{meta['id']}.wav"
