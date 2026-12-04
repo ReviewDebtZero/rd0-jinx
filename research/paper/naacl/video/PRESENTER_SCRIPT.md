@@ -1,6 +1,6 @@
 # Jinx demo video: script (TTS voice-over and human presenter)
 
-Length: 420 words, 2:19 with the local Kokoro-82M voice (am_michael, speed 1.38). The video cap is 2:30. Each slide is read as one paragraph.
+The final video uses Harshul's own recording (2:28; see `human/` and `narration_timing.md` for the cut and its timings). The table is the reading script; starts are from the earlier synthetic cut.
 Spoken forms: `rd0-jinx` = "R D zero jinx", `AGENTS.md` = "agents dot M-D", `precheck` = "pre-check".
 The narration and captions come from `segments()` in `build_video.py`. The demo is one live run on this repository; `live_demo/` holds what it produced and `live_demo/capture_live.sh` shows how.
 

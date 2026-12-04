@@ -1,14 +1,15 @@
 # NAACL 2027 demo video — final cut
 
-**Final video:** `jinx_demo_final.mp4` (2:19, 1920×1080, narrated, captions burned in), built by
+**Final video:** `jinx_demo_final.mp4` (2:28, 1920×1080, narrated, captions burned in), built by
 `video/build_video.py`. The demo is one live run on this repository: Patch's `jinx precheck --exit-code`
 flags Bolt's PR [#51](https://github.com/ReviewDebtZero/rd0-jinx/pull/51), and the Jinx GitHub Action
 comments on Patch's PR [#52](https://github.com/ReviewDebtZero/rd0-jinx/pull/52). The recorded output is in
 `video/live_demo/`; the script, with timings, is `video/PRESENTER_SCRIPT.md`.
 
-The narration is a local synthetic voice (Kokoro-82M, am_michael). To use your own voice, play
-`jinx_demo_final_muted.mp4` and read `video/PRESENTER_SCRIPT.md`; each line is shown as the on-screen
-caption at the time listed in `video/narration_timing.md`.
+The narration is Harshul's own recording, cut to the edit list in `video/human/voice_edit.json` by
+`video/human/human_voice.py` (which drops off-script lines, tightens pauses and speeds the result by 1.17×
+to fit 2:30). Rebuild with `python video/build_video.py --voice video/human`; captions and slide changes follow
+`video/human/voice_timing.json`, and `video/narration_timing.md` lists them.
 
 Order: problem (story) → how often it happens in 8 large repos → why existing tools miss it → how Jinx works →
 two checkpoints (before: `jinx precheck`; after: the Jinx GitHub Action) → setup in three steps →
