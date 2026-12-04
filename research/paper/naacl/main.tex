@@ -61,7 +61,7 @@ GitHub lets maintainers mark duplicates only by hand. Open-source bots (Table~\r
 \section{System Design}
 \begin{figure*}[t]\centering\renewcommand{\sfdefault}{ptm}\resizebox{0.97\textwidth}{!}{\input{../figures/arch}}
 \caption{How Jinx works. It compares a new PR with each open PR using text, code and context signals, combines them into one score, and explains each likely match in plain words.}\label{fig:arch}\end{figure*}
-Figure~\ref{fig:arch} shows the pipeline.
+Jinx compares a new PR with every open PR in the repository (Figure~\ref{fig:arch}). It first removes agent boilerplate from PR descriptions, then measures how similar each pair is in text, code and context, combines these signals into one score with a small logistic model, and explains each warning with the signals that raised its score. To stay cheap on queues of thousands of PRs, it ranks all open PRs on text and links first and fetches code diffs only for a shortlist.
 
 \textbf{Boilerplate removal.} Agent PR descriptions repeat templates: checklists, test-plan headings, ``Generated with Claude Code'' footers and links to agent sessions. \texttt{jinx learn-templates} learns them from a PR corpus: a PR's agent comes from its author login (e.g.\ \texttt{copilot-swe-agent[bot]}) or a signature in its description (a session link or ``Generated with'' footer), lines are lower-cased with URLs, numbers and hashes masked, and a line is template if it recurs in at least 1\% (and 20) of that agent's PRs and in at least five repositories, so one project's own PR template is not learned as agent text. Lines shared by a fifth of the current open queue, such as that project template, are also treated as template. Both are removed before any text comparison.
 
