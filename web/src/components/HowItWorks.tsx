@@ -25,7 +25,7 @@ const STEPS = [
   {
     id: "s.05",
     title: "Combine, then explain",
-    body: "A small logistic model turns those signals into one score from 0 to 1. The shipped weights were trained on all 4,832 AIDev queue queries. Every reason that fired is printed in the comment.",
+    body: "A small logistic model turns those signals into one score from 0 to 1. The shipped weights were trained on all 4,832 AIDev queue queries. The comment lists only the signals that raised this pair's score, so a reason never argues against the warning.",
   },
 ];
 

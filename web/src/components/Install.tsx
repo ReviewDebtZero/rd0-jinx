@@ -1,5 +1,5 @@
 import data from "@/data/jinx.json";
-import { ACTION_YAML, PAPERS, PIP_INSTALL, REPO } from "@/data/site";
+import { ACTION_YAML, DOI, PAPERS, PIP_INSTALL, REPO, VIDEO } from "@/data/site";
 import { CopyLine } from "./CopyLine";
 import { Frame, Heading, Section } from "./ui";
 
@@ -67,6 +67,15 @@ export function Install() {
           <div className="mt-3 space-y-2">
             <CopyLine command={PIP_INSTALL} />
             <CopyLine command="jinx check new_pr.json --open-queue open_prs.jsonl" />
+          </div>
+          <p className="mt-3 text-[13px] leading-relaxed text-fg-dim">
+            Before opening a PR, an agent or a pre-push hook can run the same check on the local branch
+            against the repository&rsquo;s open PRs. It exits with code 1 on a likely duplicate. It reads open PRs
+            from the <code className="text-fg">origin</code> remote and diffs against <code className="text-fg">origin/main</code>;
+            in a fork, pass <code className="text-fg">--repo owner/name</code> and <code className="text-fg">--base</code>.
+          </p>
+          <div className="mt-2">
+            <CopyLine command="jinx precheck --exit-code" />
           </div>
 
           <div className="mt-4 border border-line">
@@ -144,10 +153,12 @@ export function Research() {
         the two tie. The benchmark design was doing the work. We report both, and we pre-registered a
         kill rule that our own method then failed on cross-author Recall@5.
       </p>
-      <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {[
+          { t: "Tool paper (NAACL 2027 Demos, submitted)", d: "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents.", href: PAPERS.naacl },
+          { t: "Demo video", d: "2:28 live demo on this repository: precheck, then the GitHub Action comment.", href: VIDEO },
+          { t: "Software archive", d: `v0.1.4 on Zenodo, DOI ${DOI}.`, href: `https://doi.org/${DOI}` },
           { t: "Empirical study", d: "Re-evaluating duplicate PR detection on coding-agent PRs, 66 strategies.", href: PAPERS.empirical },
-          { t: "Tool demo paper", d: "Jinx: explainable duplicate warnings for agent pull requests.", href: PAPERS.tooldemo },
           { t: "Full report", d: "Every strategy, per-class results, CIs, latency and cost.", href: PAPERS.report },
           { t: "Data card", d: "How the benchmark was built, and its known gaps.", href: PAPERS.dataCard },
         ].map((x) => (

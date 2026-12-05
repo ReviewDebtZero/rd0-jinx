@@ -23,6 +23,13 @@ export function Benchmark() {
         would. Intervals are 95% bootstrap CIs clustered by repository.
       </p>
 
+      <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-fg-dim">
+        On large repositories too: across 341 duplicates that maintainers labelled in 8 large
+        open-source projects, mostly human-written, Jinx ranks the true duplicate first for 72% and in
+        its top five for 92%, 7.3 points (95% CI 3.2 to 11.4) above a rule that matches shared issues
+        and links.
+      </p>
+
       <FarChart />
       <ResultsTable />
       <OperatingPoint />

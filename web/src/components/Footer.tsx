@@ -1,4 +1,4 @@
-import { AIDEV, PAPERS, PIP_INSTALL, REPO } from "@/data/site";
+import { AIDEV, PAPERS, PIP_INSTALL, REPO, VIDEO } from "@/data/site";
 import { CopyLine } from "./CopyLine";
 
 export function Footer() {
@@ -52,8 +52,13 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href={PAPERS.tooldemo} className="hover:text-accent">
-                  Tool demo paper
+                <a href={PAPERS.naacl} className="hover:text-accent">
+                  Tool paper (NAACL Demos)
+                </a>
+              </li>
+              <li>
+                <a href={VIDEO} className="hover:text-accent">
+                  Demo video
                 </a>
               </li>
               <li>
