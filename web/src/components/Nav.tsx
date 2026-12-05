@@ -1,4 +1,4 @@
-import { REPO } from "@/data/site";
+import { REPO, VERSION } from "@/data/site";
 import { ThemeToggle } from "./ThemeToggle";
 
 const LINKS = [
@@ -17,7 +17,7 @@ export function Nav() {
           <span className="font-mono text-[17px] font-bold tracking-tight text-accent">rd0</span>
           <span className="font-mono text-[17px] text-fg-faint">/</span>
           <span className="font-mono text-[17px] font-bold tracking-tight">jinx</span>
-          <span className="font-mono text-[12.5px] text-fg-faint">v0.1.0</span>
+          <span className="font-mono text-[12.5px] text-fg-faint">{VERSION}</span>
         </a>
 
         <nav className="ml-auto hidden items-center gap-5 font-mono text-[13px] text-fg-dim md:flex">

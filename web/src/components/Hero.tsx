@@ -1,5 +1,5 @@
 import data from "@/data/jinx.json";
-import { AGENTS, PIP_INSTALL, REPO } from "@/data/site";
+import { AGENTS, PIP_INSTALL, REPO, VIDEO } from "@/data/site";
 import { CopyLine } from "./CopyLine";
 import { CountUp } from "./motion/CountUp";
 import { Typewriter } from "./motion/Typewriter";
@@ -8,7 +8,8 @@ import { Pill } from "./ui";
 const WAYS = [
   { cmd: PIP_INSTALL, what: "the library and the CLI" },
   { cmd: "jinx check pr.json --open-queue q.jsonl", what: "check one PR locally" },
-  { cmd: "uses: ReviewDebtZero/rd0-jinx@main", what: "comment on every new PR" },
+  { cmd: "jinx precheck --exit-code", what: "check a branch before opening a PR" },
+  { cmd: "uses: ReviewDebtZero/rd0-jinx@v0.1.4", what: "comment on every new PR" },
 ];
 
 export function Hero() {
@@ -73,6 +74,12 @@ export function Hero() {
             className="border border-line px-4 py-2 font-mono text-[15px] text-fg-dim transition-colors hover:border-line-bright hover:text-fg"
           >
             See the benchmark →
+          </a>
+          <a
+            href={VIDEO}
+            className="border border-line px-4 py-2 font-mono text-[15px] text-fg-dim transition-colors hover:border-line-bright hover:text-fg"
+          >
+            Watch the 2:28 demo →
           </a>
         </div>
 

@@ -1,18 +1,18 @@
 "use client";
 
-import { CLI_OUTPUT, REPO } from "@/data/site";
+import { PRECHECK_OUTPUT, REPO, VIDEO } from "@/data/site";
 import { ScanBar, useReplay } from "./motion/Replay";
 import { Frame, Heading, Section } from "./ui";
 
 /**
- * The real queue from the live Action run on ReviewDebtZero/rd0-jinx, issue #11.
- * Titles and outcomes are as they happened: Jinx commented on #15, stayed quiet
- * on #13, and missed #14 (0.30, under the 0.5 threshold).
+ * The live demo from the NAACL video, on ReviewDebtZero/rd0-jinx with rd0-jinx 0.1.3.
+ * Issues #49 and #50 ask, in different words, for the same README Privacy section.
+ * PR #51 fixes #49. A second agent working on #50 ran `jinx precheck`, which flagged #51;
+ * PR #52 was then opened anyway, and the Jinx GitHub Action commented on it.
  */
 const QUEUE = [
-  { n: 12, title: "feat(cli): add --version flag", when: "17:14", verdict: null },
-  { n: 13, title: "docs: explain how to choose the threshold", when: "17:14", verdict: "quiet" },
-  { n: 14, title: "Print installed package version with jinx -V", when: "17:16", verdict: "missed" },
+  { n: 48, title: "NAACL paper: larger-model result and two-checkpoint framing", link: null },
+  { n: 51, title: "docs: add a Privacy section to the README", link: "fixes #49" },
 ];
 
 export function Demo() {
@@ -22,9 +22,11 @@ export function Demo() {
     <Section id="demo" index="01" label="what it looks like">
       <Heading lead="One comment." accent="With its reasons attached." />
       <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-fg-dim">
-        A real Action run on our own repository, where four PRs were opened against issue #11. Jinx
-        commented on #15, stayed quiet on the unrelated #13, and missed #14. It never closes, blocks
-        or labels anything — a maintainer still decides.
+        A real run on our own repository. Issues #49 and #50 ask, in different words, for the same
+        README change. PR #51 already fixes #49. A second agent working on #50 runs{" "}
+        <code className="font-mono text-fg">jinx precheck</code> before opening its PR: it finds #51
+        and exits with code 1. When PR #52 is opened anyway, the Jinx GitHub Action comments on it.
+        Jinx never closes, blocks or labels anything; a maintainer still decides.
       </p>
 
       <div ref={ref} className="mt-8 grid gap-5 lg:grid-cols-2">
@@ -32,7 +34,7 @@ export function Demo() {
           title="ReviewDebtZero/rd0-jinx · pull requests"
           right={
             <span className="flex shrink-0 items-center gap-2">
-              <span className="text-accent">issue #11</span>
+              <span className="text-accent">issues #49, #50</span>
               {canReplay && (
                 <button
                   type="button"
@@ -52,27 +54,21 @@ export function Demo() {
               <li key={p.n} className="flex items-baseline gap-3 px-3 py-2.5 font-mono text-[13px]">
                 <span className="text-fg-faint">#{p.n}</span>
                 <span className="min-w-0 flex-1 truncate text-fg-dim">{p.title}</span>
-                {p.verdict === "quiet" && <span className="shrink-0 text-fg-faint">no comment</span>}
-                {p.verdict === "missed" && (
-                  <span className="shrink-0 text-note" title="scored 0.30, below the 0.5 threshold">
-                    missed · 0.30
-                  </span>
-                )}
-                <span className="w-10 shrink-0 text-right text-fg-faint">{p.when}</span>
+                {p.link && <span className="shrink-0 text-fg-faint">{p.link}</span>}
               </li>
             ))}
 
             {/* The PR that gets the warning. */}
             <li className="bg-panel-2 px-3 py-2.5">
               <div className="flex items-baseline gap-3 font-mono text-[13px]">
-                <span className="text-accent">#15</span>
-                <span className="min-w-0 flex-1 truncate text-fg">feat(cli): add --version flag</span>
-                <span className="w-10 shrink-0 text-right text-accent">17:18</span>
+                <span className="text-accent">#52</span>
+                <span className="min-w-0 flex-1 truncate text-fg">docs: add Privacy section to the README</span>
+                <span className="shrink-0 text-accent">fixes #50</span>
               </div>
 
               {stage === "scanning" ? (
                 <div className="mt-3 border border-line bg-panel">
-                  <ScanBar label="jinx scanning 3 open PRs" />
+                  <ScanBar label="jinx scanning 2 open PRs" />
                 </div>
               ) : (
               <div className="animate-land glow-accent mt-3 border border-accent/30 bg-accent/[0.04]">
@@ -84,14 +80,12 @@ export function Demo() {
                 <div className="px-3 py-2.5">
                   <p className="text-[13px] text-fg">
                     This PR may duplicate{" "}
-                    <span className="font-mono text-accent">#12 feat(cli): add --version flag</span>
+                    <span className="font-mono text-accent">#51 docs: add a Privacy section to the README</span>
                   </p>
                   <ul className="mt-2 space-y-1 font-mono text-[12.5px] text-fg-dim">
-                    <li>· same linked issue (#11)</li>
-                    <li>· shares 2 of 2 changed files (src/jinx_pr/cli.py, tests/test_cli_version.py)</li>
+                    <li>· shares 1 of 1 changed files (README.md)</li>
                     <li>· 100% of changed line ranges overlap</li>
-                    <li>· 56% of added lines are identical</li>
-                    <li>· similar title/description after removing agent template text (0.73)</li>
+                    <li>· similar title/description after removing agent template text (0.92)</li>
                     <li>· same author (possible re-opened or replacement PR)</li>
                   </ul>
                   <p className="mt-2.5 border-t border-accent/20 pt-2 text-[12.5px] italic text-fg-faint">
@@ -105,24 +99,27 @@ export function Demo() {
         </Frame>
 
         <Frame
-          title="the same check, from the CLI"
+          title="before opening the PR: jinx precheck"
           right={
-            <a href={`${REPO}/tree/main/packages/rd0-jinx/examples`} className="hover:text-accent">
-              examples →
+            <a href={`${REPO}/blob/main/docs/USERS_GUIDE.md`} className="hover:text-accent">
+              guide →
             </a>
           }
         >
-          <pre tabIndex={0} role="region" aria-label="Jinx CLI output" className="overflow-x-auto px-3 py-3 font-mono text-[12px] leading-relaxed text-fg-dim">
-            {CLI_OUTPUT}
+          <pre tabIndex={0} role="region" aria-label="jinx precheck output" className="overflow-x-auto px-3 py-3 font-mono text-[12px] leading-relaxed text-fg-dim">
+            {PRECHECK_OUTPUT}
           </pre>
         </Frame>
       </div>
 
       <p className="mt-4 font-mono text-[12.5px] text-fg-faint">
-        The CLI example is a real queue from AIDev: huggingface/transformers #44134 and the 19 PRs that
-        were open when it was created.{" "}
-        <a href={`${REPO}/pull/15`} className="text-fg-dim underline underline-offset-2 hover:text-accent">
-          See the original comment on #15 →
+        Both demo PRs came from one account, so &ldquo;same author&rdquo; also fired. Precheck scores lower (0.88)
+        than the Action (1.00) because it has only the commit subject and description, not the PR title.{" "}
+        <a href={`${REPO}/pull/52`} className="text-fg-dim underline underline-offset-2 hover:text-accent">
+          See the original comment on #52 →
+        </a>{" "}
+        <a href={VIDEO} className="text-fg-dim underline underline-offset-2 hover:text-accent">
+          Watch the video →
         </a>
       </p>
     </Section>
