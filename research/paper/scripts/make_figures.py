@@ -217,12 +217,13 @@ fig, ax = plt.subplots(figsize=(W, 2.25))
 for f, c in FC.items():
     d = rl[rl.fam == f]
     ax.scatter(d["random-pair AUC"], d["live-queue R@1 (cross-author)"], s=12, color=c, label=f, alpha=0.85, edgecolor="none")
-comb = rl[rl.method.str.contains("LR|Cascade|avg|boosting", regex=True)]
-hi = comb[comb["random-pair AUC"] > 0.98]
-ax.axvspan(0.98, 1.0, color=OK["yellow"], alpha=0.25, lw=0)
+hi = rl[rl["random-pair AUC"] >= 0.95]
+ax.axvspan(0.95, 1.0, color=OK["yellow"], alpha=0.22, lw=0)
 pathlib.Path(OUT, "randlive_band.tex").write_text(
-    f"\\newcommand{{\\bandN}}{{{len(hi)}}}\\newcommand{{\\bandLo}}{{{hi.iloc[:, 2].min():.2f}}}\\newcommand{{\\bandHi}}{{{hi.iloc[:, 2].max():.2f}}}\n")
-for m, lab, dx, dy in [(JINX, "Jinx", -22, 4), (INTR, "INTRUDE + time", -70, -22), ("Recency only (newest open PR first)", "recency", 4, 0)]:
+    f"\\newcommand{{\\bandN}}{{{len(hi)}}}\\newcommand{{\\bandLo}}{{{hi.iloc[:, 2].min():.3f}}}\\newcommand{{\\bandHi}}{{{hi.iloc[:, 2].max():.3f}}}\n")
+for m, lab, dx, dy in [(JINX, "Jinx", -22, 4), (INTR, "INTRUDE + time", -70, -22),
+                       ("LLM judge Qwen2.5-14B re-rank top-5", "Qwen-14B alone", -74, -14),
+                       ("Recency only (newest open PR first)", "recency", 4, 0)]:
     r = rl[rl.method == m].iloc[0]
     ax.annotate(lab, (r["random-pair AUC"], r["live-queue R@1 (cross-author)"]), xytext=(dx, dy), textcoords="offset points",
                 fontsize=6.5, arrowprops={"arrowstyle": "-", "lw": 0.5})
