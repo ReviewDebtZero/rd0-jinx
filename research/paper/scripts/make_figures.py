@@ -119,7 +119,7 @@ for i in range(A.shape[0]):
         ax.text(j, i, f"{A[i, j]:.2f}".lstrip("0") if A[i, j] < 1 else "1.0", ha="center", va="center", fontsize=6.5,
                 color="white" if A[i, j] > 0.75 else "black",
                 fontweight="bold" if ns[i] >= 30 and round(A[i, j], 3) == round(np.nanmax(A[i]), 3) else "normal")
-ax.set_yticks(range(len(G)), [f"{lab} (n={n}{', small' if n < 30 else ''})" for (_, lab), n in zip(G, ns)], fontsize=7)
+ax.set_yticks(range(len(G)), [f"{lab} (n={n:,}{', small' if n < 30 else ''})" for (_, lab), n in zip(G, ns)], fontsize=7)
 ax.set_xticks(range(len(MM)), [m[1] for m in MM], fontsize=7, rotation=40, ha="right", rotation_mode="anchor")
 ax.add_patch(plt.Rectangle((-0.5, -0.5), 1, len(G), fill=False, ec=OK["red"], lw=1.6))
 for s in ax.spines.values():
@@ -138,7 +138,7 @@ pts = [("Jinx without MiniLM", "Jinx lexical, LR", lex, "CPU"), ("Jinx (with Min
        ("+ Qwen 7B (top-5)", "LLM judge Qwen2.5-7B + Jinx (avg) top-5", mini + 5 * LAT["gpu_qwen7"]["ms_per_pair_gpu_batched"], "GPU"),
        ("+ Qwen 14B (top-5)", "LLM judge Qwen2.5-14B + Jinx (avg) top-5", mini + 5 * LAT["gpu_qwen14"]["ms_per_pair_gpu_batched"], "GPU")]
 sty = {"CPU": (OK["blue"], "o"), "GPU": (OK["orange"], "s")}
-fig, ax = plt.subplots(figsize=(W, 2.0))
+fig, ax = plt.subplots(figsize=(W, 2.15))
 ys = []
 for k, (lab, m, ms, hw) in enumerate(pts):
     c, mk = sty[hw]
@@ -149,26 +149,31 @@ for k, (lab, m, ms, hw) in enumerate(pts):
     ax.plot([ms, ms], [rr["R@1 lo"], rr["R@1 hi"]], color=c, lw=0.8, alpha=0.5, zorder=2)
     ax.scatter(ms, y, color=c, marker=mk, s=38 if big else 22, zorder=3, edgecolor="black" if big else "none")
     pts[k] = (lab, m, ms, hw, y, big)
-order = sorted(range(len(pts)), key=lambda k: pts[k][4])
-lo_y, hi_y = 0.875, 0.965
-for rank, k in enumerate(order):
-    lab, m, ms, hw, y, big = pts[k]
-    ty = lo_y + (hi_y - lo_y) * rank / (len(order) - 1)
-    ax.annotate(lab, (ms, y), xytext=(2.5e4, ty), ha="left", va="center", fontsize=6, fontweight="bold" if big else "normal",
+# Place left-side lexical Jinx near its point; stagger the 300-1000ms cluster cleanly on the right
+left_pt = pts[0]
+ax.annotate(left_pt[0], (left_pt[2], left_pt[4]), xytext=(16, 0.878), ha="left", va="center",
+            fontsize=6, fontweight="bold",
+            arrowprops={"arrowstyle": "-", "color": OK["grey"], "lw": 0.5, "shrinkA": 0, "shrinkB": 3})
+right_pts = sorted(pts[1:], key=lambda p: p[4])
+lo_y, hi_y = 0.868, 0.968
+for rank, (lab, m, ms, hw, y, big) in enumerate(right_pts):
+    ty = lo_y + (hi_y - lo_y) * rank / (len(right_pts) - 1)
+    ax.annotate(lab, (ms, y), xytext=(2.8e3, ty), ha="left", va="center", fontsize=6, fontweight="bold" if big else "normal",
                 arrowprops={"arrowstyle": "-", "color": OK["grey"], "lw": 0.5, "shrinkA": 0, "shrinkB": 3})
-for m, lab, ls, va, dy in [(INTR, "INTRUDE + time", ":", "top", -0.001), (LINKS, "link rule", "--", "bottom", 0.001)]:
-    ax.axhline(r1(CA, m), color=mcol("INTRUDE + time" if m == INTR else "Link rule"), ls=ls, lw=0.9)
-    ax.text(3, r1(CA, m) + dy, lab, fontsize=6, color=OK["grey"], va=va)
+ax.axhline(r1(CA, LINKS), color=mcol("Link rule"), ls="--", lw=0.9)
+ax.text(2.8, r1(CA, LINKS) + 0.0025, "link rule (0.936)", fontsize=5.8, color=OK["green"], va="bottom")
+ax.axhline(r1(CA, INTR), color=mcol("INTRUDE + time"), ls=":", lw=0.9)
+ax.text(14, r1(CA, INTR) - 0.0025, "INTRUDE + time (0.914)", fontsize=5.8, color=OK["orange"], va="top")
 ax.set_xscale("log")
-ax.set_xlim(2.5, 1.2e6)
-ax.set_xlabel("time per new PR in ms (log scale)")
+ax.set_xlim(2.2, 8e4)
+ax.set_xlabel("median scoring time per new PR in ms (log scale)")
 ax.set_ylim(0.85, 0.98)
 ax.set_xticks([10, 100, 1000, 10000])
 ax.set_ylabel("cross-author Recall@1")
 ax.grid(alpha=0.3, which="major", lw=0.4)
 for hw, (c, mk) in sty.items():
-    ax.scatter([], [], color=c, marker=mk, s=22, label=hw)
-ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.2), frameon=False, ncol=3, title=None, fontsize=6.3)
+    ax.scatter([], [], color=c, marker=mk, s=22, label=f"{hw} (4 threads)" if hw == "CPU" else hw)
+ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.2), frameon=False, ncol=2, title=None, fontsize=6.3)
 save(fig, "fig_pareto.pdf")
 
 # 4. Operating curves at fixed false-alarm budgets
@@ -192,17 +197,19 @@ jr = RP[(RP.method == JINX) & (RP.group == "cross-author")]
 if len(jr):
     jr = jr.iloc[0]
     ax.scatter(jr["false alarms per 100 PRs without duplicate"], jr["correct warning at open"], marker="*", s=70, color=OK["blue"],
-               edgecolor="black", lw=0.5, zorder=5, label="Jinx shipped threshold")
+               edgecolor="black", lw=0.5, zorder=5, label="Jinx (train-fold median)")
 ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.28), fontsize=6.3, ncol=4, columnspacing=0.8, handletextpad=0.3)
 save(fig, "fig_operating.pdf")
 
-# 5. Random-pair AUC vs. live-queue Recall@1, coloured by strategy family
+# 5. Random-pair AUC vs. live-queue Recall@1 (standalone full-queue strategies only, avoiding top-k +10 shortlist offset)
+from scipy.stats import kendalltau
 rl = pd.read_csv(os.path.join(RES, "random_pair_vs_live_queue.csv"))
+is_rerank = rl.method.str.contains("re-rank top-|top-10|top-5|Cascade:", regex=True)
+st = rl[~is_rerank].copy()
 
 
 def fam(m):
-    for key, f in [("LLM judge", "LLM judge"), ("Cascade", "cascade / re-ranker"), ("Cross-encoder", "cascade / re-ranker"),
-                   ("contrib-guard", "existing bot"), ("Simili", "existing bot"), ("PRSense", "existing bot"), ("PRism", "existing bot"),
+    for key, f in [("contrib-guard", "existing bot"), ("Simili", "existing bot"), ("PRSense", "existing bot"), ("PRism", "existing bot"),
                    ("vector-triage", "existing bot"), ("doppel", "existing bot"), (", LR", "learned (LR / GBDT)"), ("boosting", "learned (LR / GBDT)"),
                    ("MiniLM", "embedding"), ("BGE", "embedding"), ("UniXcoder", "embedding"), ("CodeBERT", "embedding"), ("Jina", "embedding")]:
         if key in m:
@@ -210,26 +217,42 @@ def fam(m):
     return "simple rule"
 
 
-rl["fam"] = rl.method.map(fam)
-FC = {"simple rule": OK["grey"], "embedding": OK["sky"], "existing bot": OK["red"], "learned (LR / GBDT)": OK["blue"],
-      "cascade / re-ranker": OK["green"], "LLM judge": OK["purple"]}
+st["fam"] = st.method.map(fam)
+FC = {"simple rule": OK["grey"], "embedding": OK["sky"], "existing bot": OK["red"], "learned (LR / GBDT)": OK["blue"]}
 fig, ax = plt.subplots(figsize=(W, 2.25))
 for f, c in FC.items():
-    d = rl[rl.fam == f]
-    ax.scatter(d["random-pair AUC"], d["live-queue R@1 (cross-author)"], s=12, color=c, label=f, alpha=0.85, edgecolor="none")
-hi = rl[rl["random-pair AUC"] >= 0.95]
+    d = st[st.fam == f]
+    ax.scatter(d["random-pair AUC"], d["live-queue R@1 (cross-author)"], s=16, color=c, label=f, alpha=0.88, edgecolor="none")
+hi = st[st["random-pair AUC"] >= 0.95]
 ax.axvspan(0.95, 1.0, color=OK["yellow"], alpha=0.22, lw=0)
+ax.text(0.975, 0.32, "AUC ≥ 0.95", ha="center", va="bottom", fontsize=5.8, color="#7A6000", rotation=90)
+tau_all = kendalltau(st["random-pair AUC"], st["live-queue R@1 (cross-author)"]).statistic
+tau_hi = kendalltau(hi["random-pair AUC"], hi["live-queue R@1 (cross-author)"]).statistic
+spread = (hi.iloc[:, 2].max() - hi.iloc[:, 2].min()) * 100
 pathlib.Path(OUT, "randlive_band.tex").write_text(
-    f"\\newcommand{{\\bandN}}{{{len(hi)}}}\\newcommand{{\\bandLo}}{{{hi.iloc[:, 2].min():.3f}}}\\newcommand{{\\bandHi}}{{{hi.iloc[:, 2].max():.3f}}}\n")
-for m, lab, dx, dy in [(JINX, "Jinx", -22, 4), (INTR, "INTRUDE + time", -70, -22),
-                       ("LLM judge Qwen2.5-14B re-rank top-5", "Qwen-14B alone", -74, -14),
-                       ("Recency only (newest open PR first)", "recency", 4, 0)]:
-    r = rl[rl.method == m].iloc[0]
-    ax.annotate(lab, (r["random-pair AUC"], r["live-queue R@1 (cross-author)"]), xytext=(dx, dy), textcoords="offset points",
-                fontsize=6.5, arrowprops={"arrowstyle": "-", "lw": 0.5})
-ax.set_xlabel("AUC on random PR pairs (the usual evaluation)")
+    f"\\newcommand{{\\standaloneN}}{{{len(st)}}}"
+    f"\\newcommand{{\\standaloneTau}}{{{tau_all:.2f}}}"
+    f"\\newcommand{{\\bandN}}{{{len(hi)}}}"
+    f"\\newcommand{{\\bandLo}}{{{hi.iloc[:, 2].min():.3f}}}"
+    f"\\newcommand{{\\bandHi}}{{{hi.iloc[:, 2].max():.3f}}}"
+    f"\\newcommand{{\\bandSpread}}{{{spread:.1f}}}"
+    f"\\newcommand{{\\bandTau}}{{{tau_hi:.2f}}}\n"
+)
+for m, lab, xy_t in [
+    (LINKS, "Link rule (0.936)", (0.76, 0.955)),
+    (JINX, "Jinx (0.927)", (0.76, 0.895)),
+    (INTR, "INTRUDE + time (0.914)", (0.70, 0.825)),
+    ("Simili-bot (bot, re-impl)", "Simili-bot (0.879)", (0.74, 0.745)),
+    ("Recency only (newest open PR first)", "recency", (0.61, 0.305)),
+]:
+    r = st[st.method == m].iloc[0]
+    ax.annotate(lab, (r["random-pair AUC"], r["live-queue R@1 (cross-author)"]), xytext=xy_t, textcoords="data",
+                fontsize=6.0, arrowprops={"arrowstyle": "-", "lw": 0.5, "color": OK["grey"]})
+ax.set_xlim(0.55, 1.005)
+ax.set_ylim(0.25, 1.00)
+ax.set_xlabel("AUC on random PR pairs (standalone strategies)")
 ax.set_ylabel("open-only queue Recall@1\n(cross-author)")
 ax.grid(alpha=0.3, lw=0.4)
-ax.legend(frameon=False, fontsize=6.3, loc="upper center", bbox_to_anchor=(0.45, -0.25), ncol=3, handletextpad=0.2, columnspacing=0.6)
+ax.legend(frameon=False, fontsize=6.3, loc="upper center", bbox_to_anchor=(0.48, -0.25), ncol=2, handletextpad=0.2, columnspacing=1.0)
 save(fig, "fig_randlive.pdf")
 print("figures written")

@@ -3,6 +3,7 @@ import json
 import os
 import pathlib
 
+import numpy as np
 import pandas as pd
 
 H = os.path.dirname(os.path.abspath(__file__))
@@ -210,13 +211,47 @@ pathlib.Path(OUT, "tab_negresults.tex").write_text(
     + "\n\\midrule\n".join(neg_blocks) + "\n\\bottomrule\\end{tabular}\n"
 )
 
-# 4. Table tab_audit.tex: RQ4 silver-label audit counts
+# 4. Table tab_audit.tex: RQ4 silver-label audit counts + 2,000 repo-cluster bootstrap CIs
 arand = json.loads(pathlib.Path(AUD, "audit_random200_summary.json").read_text())
 across = json.loads(pathlib.Path(AUD, "audit_cross_summary.json").read_text())
+lab_rand = pd.read_json(os.path.join(AUD, "audit_random200_labels.jsonl"), lines=True)
+pairs_rand = pd.read_parquet(os.path.join(AUD, "audit_random200_pairs.parquet"))[["qi", "repo"]]
+lab_rand = lab_rand.merge(pairs_rand, on="qi", how="left")
+
 lab = pd.read_json(os.path.join(AUD, "audit_cross_labels.jsonl"), lines=True)
+pairs_cross = pd.read_parquet(os.path.join(AUD, "audit_cross_pairs.parquet"))[["qi", "repo"]]
+lab = lab.merge(pairs_cross, on="qi", how="left")
 ranks = pd.read_parquet(os.path.join(RES, "ranks.parquet"))
-lab_open = lab[lab.qi.isin(ranks.index)]
+lab_open = lab[lab.qi.isin(ranks.index)].copy()
 oc_counts = lab_open.label.value_counts().to_dict()
+
+
+def cluster_boot_ci(df, labels_ok, nb=2000, seed=42):
+    rng = np.random.default_rng(seed)
+    ok = df["label"].isin(labels_ok).astype(int).to_numpy()
+    repos = df["repo"].to_numpy()
+    uniq = sorted(set(repos))
+    groups = [ok[repos == r] for r in uniq]
+    k = len(groups)
+    vals = np.empty(nb)
+    for b in range(nb):
+        idx = rng.integers(0, k, size=k)
+        s = sum(groups[i].sum() for i in idx)
+        n = sum(len(groups[i]) for i in idx)
+        vals[b] = s / n
+    lo, hi = np.percentile(vals, [2.5, 97.5])
+    return 100.0 * ok.mean(), 100.0 * lo, 100.0 * hi
+
+
+r_m, r_lo, r_hi = cluster_boot_ci(lab_rand, ["duplicate", "replacement"])
+o_m, o_lo, o_hi = cluster_boot_ci(lab_open, ["duplicate", "replacement"])
+g_m, g_lo, g_hi = cluster_boot_ci(lab, ["duplicate", "replacement"])
+nm("auditRandClustLo", f"{r_lo:.1f}")
+nm("auditRandClustHi", f"{r_hi:.1f}")
+nm("auditOpenClustLo", f"{o_lo:.1f}")
+nm("auditOpenClustHi", f"{o_hi:.1f}")
+nm("auditGsevenClustLo", f"{g_lo:.1f}")
+nm("auditGsevenClustHi", f"{g_hi:.1f}")
 
 
 def audit_row(name, n, counts, strict_pct, loose_pct):
@@ -229,14 +264,11 @@ def audit_row(name, n, counts, strict_pct, loose_pct):
 
 audit_rows = [
     audit_row("Random sample (all relations)", arand["n"], arand["label_counts"],
-              100 * arand["precision_strict (duplicate+replacement) [mean, lo, hi]"][0],
-              100 * arand["precision_loose (+subsumed) [mean, lo, hi]"][0]),
+              r_m, 100 * lab_rand.label.isin(["duplicate", "replacement", "subsumed"]).mean()),
     audit_row("Cross-author, open-only", len(lab_open), oc_counts,
-              100 * lab_open.label.isin(["duplicate", "replacement"]).mean(),
-              100 * lab_open.label.isin(["duplicate", "replacement", "subsumed"]).mean()),
+              o_m, 100 * lab_open.label.isin(["duplicate", "replacement", "subsumed"]).mean()),
     audit_row("Cross-author, 7-day queue", across["n"], across["label_counts"],
-              100 * across["precision_strict (duplicate+replacement) [mean, lo, hi]"][0],
-              100 * across["precision_loose (+subsumed) [mean, lo, hi]"][0]),
+              g_m, 100 * lab.label.isin(["duplicate", "replacement", "subsumed"]).mean()),
 ]
 pathlib.Path(OUT, "tab_audit.tex").write_text(
     "\\begin{tabular}{@{}lrrrrrrrr@{}}\\toprule\n"
@@ -244,16 +276,41 @@ pathlib.Path(OUT, "tab_audit.tex").write_text(
     + "\n".join(audit_rows) + "\n\\bottomrule\\end{tabular}\n"
 )
 
-# 5. Error analysis macros (from errors_cross_author.csv)
+# 5. Error analysis & remaining computed macros (no hand-typed numbers)
 nm("errTotal", len(ERR))
 nm("errRankTwo", int((ERR["rank of true duplicate"] == 2).sum()))
 nm("errTopFive", int((ERR["rank of true duplicate"] <= 5).sum()))
 nm("errOutsideFive", int((ERR["rank of true duplicate"] > 5).sum()))
 nm("errSameAuth", int(ERR["top-1 same author as new PR"].sum()))
+nm("errSameAuthPct", f"{round(100 * ERR['top-1 same author as new PR'].mean())}")
 nm("errClassA", int(ERR["class"].str.startswith("A.").sum()))
 nm("errClassB", int(ERR["class"].str.startswith("B.").sum()))
 nm("errClassC", int(ERR["class"].str.startswith("C.").sum()))
 nm("errClassD", int(ERR["class"].str.startswith("D.").sum()))
+
+# Cost / replay / ablation derived macros
+ca_ru = DC_DF[(DC_DF["self"] == 0) & (DC_DF["real_use"] == 1)]
+nm("dupCrossClosedOld", f"{round(100 * (1 - ca_ru['closed_is_new'].mean()))}")
+rp_ca = RP[RP.group == CA].set_index("method")
+for suf, m in [("", JINX), ("Intrude", INTR), ("Cg", CG)]:
+    w_ok = rp_ca.loc[m, "correct warning at open"]
+    w_bad = rp_ca.loc[m, "wrong-PR warning at open"]
+    nm(f"replayWrongOfWarn{suf}", f"{round(100 * w_bad / (w_ok + w_bad))}")
+
+ab_base = AB[AB.setting == "benchmark queues (as in paper)"].set_index("method")
+ab_j_drop = 100 * (ab_base.loc["Jinx without cand_open", "R@1"] - ab_base.loc["Jinx", "R@1"])
+ab_i_gain = 100 * (ab_base.loc["INTRUDE + time + cand_open", "R@1"] - ab_base.loc["INTRUDE + time", "R@1"])
+nm("abJinxDropPts", f"{ab_j_drop:+.1f}")
+nm("abIntrudeGainPts", f"{ab_i_gain:+.1f}")
+nm("abJinxBaseFA", f"{100 * ab_base.loc['Jinx', 'FAR']:.1f}")
+nm("abJinxNoOpenFA", f"{100 * ab_base.loc['Jinx without cand_open', 'FAR']:.1f}")
+nm("abIntrudeBaseFA", f"{100 * ab_base.loc['INTRUDE + time', 'FAR']:.1f}")
+nm("abIntrudeOpenFA", f"{100 * ab_base.loc['INTRUDE + time + cand_open', 'FAR']:.1f}")
+nm("nGraceCandPct", f"{100 * 18 / 342:.1f}")
+nm("nPairsFmt", "1{,}767")
+nm("nSelfFmt", "1{,}454")
+nm("nNegFmt", "2{,}965")
+nm("nPairsGsevenFmt", "1{,}867")
 
 # Judge coverage macros
 nm("covQwenFive", f"{100 * SUM['judge_coverage']['LLM judge Qwen2.5-14B + Jinx (avg) top-5']:.1f}")
