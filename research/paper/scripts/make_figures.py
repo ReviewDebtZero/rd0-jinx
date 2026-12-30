@@ -156,7 +156,7 @@ ax.annotate(left_pt[0], (left_pt[2], left_pt[4]), xytext=(16, 0.878), ha="left",
             arrowprops={"arrowstyle": "-", "color": OK["grey"], "lw": 0.5, "shrinkA": 0, "shrinkB": 3})
 right_pts = sorted(pts[1:], key=lambda p: p[4])
 lo_y, hi_y = 0.868, 0.968
-for rank, (lab, m, ms, hw, y, big) in enumerate(right_pts):
+for rank, (lab, _m, ms, _hw, y, big) in enumerate(right_pts):
     ty = lo_y + (hi_y - lo_y) * rank / (len(right_pts) - 1)
     ax.annotate(lab, (ms, y), xytext=(2.8e3, ty), ha="left", va="center", fontsize=6, fontweight="bold" if big else "normal",
                 arrowprops={"arrowstyle": "-", "color": OK["grey"], "lw": 0.5, "shrinkA": 0, "shrinkB": 3})
@@ -203,6 +203,7 @@ save(fig, "fig_operating.pdf")
 
 # 5. Random-pair AUC vs. live-queue Recall@1 (standalone full-queue strategies only, avoiding top-k +10 shortlist offset)
 from scipy.stats import kendalltau
+
 rl = pd.read_csv(os.path.join(RES, "random_pair_vs_live_queue.csv"))
 is_rerank = rl.method.str.contains("re-rank top-|top-10|top-5|Cascade:", regex=True)
 st = rl[~is_rerank].copy()
